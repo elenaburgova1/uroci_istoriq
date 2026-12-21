@@ -533,5 +533,19 @@ window.go=go;addEventListener('hashchange',()=>{const n=parseInt(location.hash.s
 const h=parseInt((location.hash||'').slice(1));go(h>0?h-1:0);
 }
 </script>
-<a id="all-lessons" href="../" style="position:fixed;left:12px;bottom:12px;z-index:2147483647;font:15px/1 Georgia,serif;color:#fff;background:rgba(122,31,31,.88);padding:9px 15px;border-radius:20px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:.8" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=.8">← Всички уроци</a></body>
+<a id="all-lessons" href="../" style="position:fixed;left:12px;bottom:12px;z-index:2147483647;font:15px/1 Georgia,serif;color:#fff;background:rgba(122,31,31,.88);padding:9px 15px;border-radius:20px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:.8" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=.8">← Всички уроци</a><script>/* скрива шаблонните (египетски) снимки в рамките */
+window.addEventListener('load',()=>{document.querySelectorAll('img[src*="frame"],img[src*="band.webp"]').forEach(async f=>{
+ try{await f.decode()}catch(e){}
+ const W=f.naturalWidth,H=f.naturalHeight,fw=parseFloat(f.style.width);if(!W||!fw)return;
+ const k=W/fw,fl=parseFloat(f.style.left),ft=parseFloat(f.style.top),fh=H/k;
+ const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');x.drawImage(f,0,0);x.fillStyle='#ebe2cf';let n=0;
+ [...f.parentElement.children].filter(p=>p.classList.contains('photo')).forEach(p=>{
+  const l=parseFloat(p.style.left),t=parseFloat(p.style.top),w=parseFloat(p.style.width),h=parseFloat(p.style.height);
+  if(isNaN(l+t+w+h)||l+w<fl||l>fl+fw||t+h<ft||t>ft+fh)return;
+  const r=((p.style.transform||'').match(/rotate(([-d.]+)deg/)||[0,0])[1]*Math.PI/180;
+  x.save();x.translate((l+w/2-fl)*k,(t+h/2-ft)*k);x.rotate(r);x.fillRect(-(w/2+6)*k,-(h/2+6)*k,(w+12)*k,(h+12)*k);x.restore();n++});
+ if(n)f.src=c.toDataURL('image/webp');
+})});
+</script>
+</body>
 </html>
