@@ -1,27 +1,111 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Уроци по история</title>
-  <style>
-    body { font-family: Georgia, "Times New Roman", serif; max-width: 640px; margin: 0 auto; padding: 3rem 1.25rem; color: #2b2b2b; background: #faf8f3; line-height: 1.6; }
-    h1 { font-size: 2rem; margin: 0 0 .25rem; }
-    p.sub { margin: 0 0 2rem; color: #6b6458; }
-    ul { list-style: none; padding: 0; margin: 0; }
-    li { border-top: 1px solid #e3ddd0; }
-    li:last-child { border-bottom: 1px solid #e3ddd0; }
-    a { display: block; padding: 1rem .25rem; color: #7a2e1d; text-decoration: none; font-size: 1.15rem; }
-    a:hover { background: #f1ece1; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уроци по история · Елена Бургова</title>
+<meta name="description" content="Интерактивни уроци по история и цивилизации – Елена Бургова, ЕГ „Пловдив“.">
+<style>
+:root{--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#5a4d3e;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;color:var(--ink);font:18px/1.6 Georgia,"Times New Roman",serif;background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.22);z-index:0}
+.wrap{position:relative;z-index:1;max-width:1080px;margin:auto;padding:0 20px}
+
+header{text-align:center;padding:clamp(48px,9vw,96px) 0 clamp(28px,5vw,44px)}
+.kicker{color:var(--wine);font-style:italic;font-size:16px;letter-spacing:.04em}
+h1{font-weight:normal;font-size:clamp(40px,7vw,68px);line-height:1.05;margin:.2em 0 .15em}
+.orn{color:var(--gold);font-size:22px;letter-spacing:.5em;margin:6px 0 10px}
+.by{color:var(--soft);font-style:italic;margin:0}
+
+.tools{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 22px}
+.count{color:var(--soft);font-size:15px;font-style:italic}
+.search{position:relative;flex:1 1 260px;max-width:380px}
+.search input{width:100%;font:inherit;font-size:16px;padding:11px 16px 11px 42px;border:1.5px solid var(--line);border-radius:30px;background:#fff9ea;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.search input:focus{border-color:var(--wine);box-shadow:0 0 0 3px rgba(122,31,31,.12)}
+.search svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--soft)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:24px;list-style:none;margin:0;padding:0}
+.card{display:flex;flex-direction:column;height:100%;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;color:inherit;text-decoration:none;box-shadow:0 2px 0 #e6d6b0,0 10px 28px rgba(90,60,20,.10);transition:transform .25s ease,box-shadow .25s ease}
+.card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:0 2px 0 #e6d6b0,0 18px 40px rgba(90,60,20,.20)}
+.card:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+.pic{position:relative;aspect-ratio:16/9;overflow:hidden;background:#2a1a10}
+.pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.card:hover .pic img{transform:scale(1.05)}
+.pic:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,12,6,.55))}
+.era{position:absolute;z-index:1;left:14px;bottom:12px;color:#fff;font-size:14px;background:rgba(122,31,31,.92);padding:4px 12px;border-radius:14px}
+.body{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+.subj{font-size:13px;color:var(--wine);font-style:italic;letter-spacing:.03em}
+.card h2{font-weight:normal;font-size:24px;line-height:1.2;margin:4px 0 10px}
+.card p{margin:0 0 18px;color:var(--soft);font-size:16px;line-height:1.5}
+.go{margin-top:auto;color:var(--wine);font-size:16px;display:flex;align-items:center;gap:8px}
+.go span{transition:transform .25s}
+.card:hover .go span{transform:translateX(5px)}
+.empty{display:none;text-align:center;color:var(--soft);font-style:italic;padding:40px 0}
+
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:56px 0 40px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
 <body>
-  <h1>Уроци по история</h1>
-  <p class="sub">Елена Бургова</p>
-  <ul>
-    <!-- Нов урок: копирай реда отдолу и смени папката и заглавието -->
-    <li><a href="nova-darzhava/">Раждането на една нова държава</a></li>
-    <li><a href="asenevtsi/">Династията на Асеневци</a></li>
+<div class="wrap">
+  <header>
+    <div class="kicker">История и цивилизации</div>
+    <h1>Уроци по история</h1>
+    <div class="orn">✦ ✦ ✦</div>
+    <p class="by">Елена Бургова · ЕГ „Пловдив“</p>
+  </header>
+
+  <div class="tools">
+    <span class="count" id="count"></span>
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Търси урок…" aria-label="Търси урок">
+    </label>
+  </div>
+
+  <ul class="grid" id="list">
+    <!-- НОВ УРОК: копирай един <li> блок и смени папката, картинката, периода, заглавието и описанието.
+         Уроците са подредени хронологично. -->
+    <li>
+      <a class="card" href="asenevtsi/">
+        <div class="pic"><img src="asenevtsi/adrianople.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">1185 – 1277</span></div>
+        <div class="body">
+          <span class="subj">Средновековна България</span>
+          <h2>Династията на Асеневци</h2>
+          <p>Възраждането и триумфът на Второто българско царство – от въстанието на Асен и Петър до Иван Асен II.</p>
+          <span class="go">Отвори урока <span>→</span></span>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="nova-darzhava/">
+        <div class="pic"><img src="nova-darzhava/declaration.jpg" alt="" style="object-position:50% 55%" loading="lazy"><span class="era">1607 – 1791</span></div>
+        <div class="body">
+          <span class="subj">Нова история</span>
+          <h2>Раждането на една нова държава</h2>
+          <p>От 13 разпокъсани колонии до първата модерна президентска република – Съединените американски щати.</p>
+          <span class="go">Отвори урока <span>→</span></span>
+        </div>
+      </a>
+    </li>
   </ul>
+  <p class="empty" id="empty">Няма урок с това име.</p>
+
+  <footer>Материалите са за учебна употреба.</footer>
+</div>
+<script>
+const items=[...document.querySelectorAll('#list > li')],q=document.getElementById('q'),
+      count=document.getElementById('count'),empty=document.getElementById('empty');
+const word=n=>n===1?'1 урок':n+' урока';
+function filter(){
+  const s=q.value.trim().toLowerCase();let n=0;
+  items.forEach(li=>{const hit=!s||li.textContent.toLowerCase().includes(s);li.hidden=!hit;if(hit)n++});
+  count.textContent=s?`Намерени: ${word(n)}`:word(items.length);
+  empty.style.display=n?'none':'block';
+}
+q.addEventListener('input',filter);filter();
+</script>
 </body>
 </html>
