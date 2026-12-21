@@ -542,7 +542,7 @@ window.addEventListener('load',()=>{document.querySelectorAll('img[src*="frame"]
  [...f.parentElement.children].filter(p=>p.classList.contains('photo')).forEach(p=>{
   const l=parseFloat(p.style.left),t=parseFloat(p.style.top),w=parseFloat(p.style.width),h=parseFloat(p.style.height);
   if(isNaN(l+t+w+h)||l+w<fl||l>fl+fw||t+h<ft||t>ft+fh)return;
-  const r=((p.style.transform||'').match(/rotate(([-d.]+)deg/)||[0,0])[1]*Math.PI/180;
+  const r=((p.style.transform||'').match(/rotate\(([-\d.]+)deg/)||[0,0])[1]*Math.PI/180;
   x.save();x.translate((l+w/2-fl)*k,(t+h/2-ft)*k);x.rotate(r);x.fillRect(-(w/2+6)*k,-(h/2+6)*k,(w+12)*k,(h+12)*k);x.restore();n++});
  if(n)f.src=c.toDataURL('image/webp');
 })});
