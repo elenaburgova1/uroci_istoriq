@@ -46,6 +46,27 @@ h1{font-weight:normal;font-size:clamp(40px,7vw,68px);line-height:1.05;margin:.2e
 
 footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:56px 0 40px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.sec{margin:0 0 44px}
+.sec-t{display:flex;align-items:center;gap:16px;font-weight:normal;font-size:clamp(26px,4vw,34px);color:var(--wine);margin:0 0 20px}
+.sec-t:before,.sec-t:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.card h3{font-weight:normal;font-size:24px;line-height:1.2;margin:4px 0 10px}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{color:var(--wine)}
+.pic{display:block}
+.acts{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:22px;background:var(--wine);color:#fff;text-decoration:none;font-size:15px;transition:background .2s}
+.btn:hover{background:#5c1414}.btn span{transition:transform .25s}.btn:hover span{transform:translateX(4px)}
+.btn.alt{background:transparent;color:var(--wine);border:1.5px solid var(--wine)}.btn.alt:hover{background:rgba(122,31,31,.08)}
+.qr{margin-left:auto;font:inherit;font-size:13px;letter-spacing:.08em;padding:7px 12px;border-radius:8px;border:1.5px solid var(--line);background:#fff9ea;color:var(--soft);cursor:pointer}
+.qr:hover,.qr:focus-visible{border-color:var(--gold);color:var(--ink)}
+dialog{border:none;border-radius:14px;background:var(--paper);padding:28px 32px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.4);max-width:94vw}
+dialog::backdrop{background:rgba(26,22,18,.7)}
+dialog h3{font-weight:normal;font-size:28px;margin:0 0 18px}
+.qrs{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+.qrs figure{margin:0}.qrs img{width:min(320px,70vw);height:auto;display:block;background:#fff;padding:10px;border-radius:8px}
+.qrs figcaption{margin-top:8px;color:var(--wine);font-style:italic}
+.qurl{color:var(--soft);font-size:13px;word-break:break-all;margin:6px 0 0}
+dialog .x{margin-top:20px;font:inherit;padding:8px 22px;border-radius:22px;border:1.5px solid var(--wine);background:transparent;color:var(--wine);cursor:pointer}
 </style>
 </head>
 <body>
@@ -65,60 +86,57 @@ footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padd
     </label>
   </div>
 
-  <ul class="grid" id="list">
-    <li><a class="card" href="drevna-elada/"><div class="pic"><img src="drevna-elada/s01_934702.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">VIII – IV в. пр.Хр.</span></div><div class="body"><span class="subj">Стар свят</span><h2>Древна Елада</h2><p>Полиси, богове, философия и театър – светът на древните гърци.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="polis-atina-sparta/"><div class="pic"><img src="polis-atina-sparta/i/agora.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">VIII – V в. пр.Хр.</span></div><div class="body"><span class="subj">Стар свят</span><h2>Обществото на елинския полис</h2><p>Атина и Спарта – два модела на живот, власт и възпитание.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="drevna-trakia/"><div class="pic"><img src="drevna-trakia/s02_2665e1.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">XII в. пр.Хр. – I в.</span></div><div class="body"><span class="subj">Стар свят</span><h2>Древна Тракия</h2><p>Траките – царства, съкровища, вяра и култура по нашите земи.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="dreven-rim/"><div class="pic"><img src="dreven-rim/s01_f6287c.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">753 пр.Хр. – 476</span></div><div class="body"><span class="subj">Стар свят</span><h2>Древен Рим</h2><p>От основаването на Вечния град до падането на Западната империя.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="dreven-rim-obobshtenie/"><div class="pic"><img src="dreven-rim-obobshtenie/cover.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">753 пр.Хр. – 476</span></div><div class="body"><span class="subj">Стар свят · обобщение</span><h2>Древният Рим – обобщение</h2><p>Обобщителен урок: царство, република, империя.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="dreven-rim-podrobno/"><div class="pic"><img src="dreven-rim-podrobno/cover.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">753 пр.Хр. – 476</span></div><div class="body"><span class="subj">Стар свят</span><h2>Древният Рим – подробно</h2><p>Подробен преглед на римската история, институции и общество.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="rimska-imperia/"><div class="pic"><img src="rimska-imperia/cover.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">I – V в.</span></div><div class="body"><span class="subj">Стар свят</span><h2>Римската империя</h2><p>Принципат, доминат, разцвет и упадък на империята.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="rimska-kultura/"><div class="pic"><img src="rimska-kultura/s-1.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">Античност</span></div><div class="body"><span class="subj">Стар свят · култура</span><h2>Древноримската култура</h2><p>Право, архитектура, литература и бит на римляните.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="vizantia/"><div class="pic"><img src="vizantia/s-1.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">330 – 1453</span></div><div class="body"><span class="subj">Средновековие</span><h2>Византийската империя</h2><p>Наследницата на Рим – Константинопол, Юстиниан и православието.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li>
-      <a class="card" href="asenevtsi/">
-        <div class="pic"><img src="asenevtsi/adrianople.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">1185 – 1277</span></div>
-        <div class="body">
-          <span class="subj">Средновековна България</span>
-          <h2>Династията на Асеневци</h2>
-          <p>Възраждането и триумфът на Второто българско царство – от въстанието на Асен и Петър до Иван Асен II.</p>
-          <span class="go">Отвори урока <span>→</span></span>
-        </div>
-      </a>
-    </li>
-    <li><a class="card" href="prosveshtenie/"><div class="pic"><img src="prosveshtenie/s-1.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">XVIII в.</span></div><div class="body"><span class="subj">Нова история</span><h2>Просвещението</h2><p>Лок, Монтескьо, Волтер, Русо – идеите, които променят света.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="prosveshtenie-prezentacia/"><div class="pic"><img src="prosveshtenie-prezentacia/i/s01_0.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">XVIII в.</span></div><div class="body"><span class="subj">Нова история · презентация</span><h2>Просвещението – презентация</h2><p>Интерактивна презентация за епохата на разума.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="prosveten-absolyutizam/"><div class="pic"><img src="prosveten-absolyutizam/hero.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">XVIII в.</span></div><div class="body"><span class="subj">Нова история</span><h2>Просветеният абсолютизъм</h2><p>Фридрих II, Екатерина II, Йосиф II – монарсите реформатори.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="prosveten-absolyutizam-prezentacia/"><div class="pic"><img src="prosveten-absolyutizam-prezentacia/i/s03_1.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">XVIII в.</span></div><div class="body"><span class="subj">Нова история · презентация</span><h2>Просветеният абсолютизъм – презентация</h2><p>Интерактивна презентация за реформите на просветените монарси.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li>
-      <a class="card" href="nova-darzhava/">
-        <div class="pic"><img src="nova-darzhava/declaration.jpg" alt="" style="object-position:50% 55%" loading="lazy"><span class="era">1607 – 1791</span></div>
-        <div class="body">
-          <span class="subj">Нова история</span>
-          <h2>Раждането на една нова държава</h2>
-          <p>От 13 разпокъсани колонии до първата модерна президентска република – Съединените американски щати.</p>
-          <span class="go">Отвори урока <span>→</span></span>
-        </div>
-      </a>
-    </li>
-    <li><a class="card" href="frenska-revolyutsia/"><div class="pic"><img src="frenska-revolyutsia/cover_fr.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">1789 – 1799</span></div><div class="body"><span class="subj">Нова история</span><h2>Френската революция</h2><p>От Генералните щати до Термидор – краят на Стария режим.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-    <li><a class="card" href="frenska-revolyutsia-prezentacia/"><div class="pic"><img src="frenska-revolyutsia-prezentacia/i/bastille.jpg" alt="" style="object-position:50% 35%" loading="lazy"><span class="era">1789 – 1799</span></div><div class="body"><span class="subj">Нова история · презентация</span><h2>Френската революция – презентация</h2><p>Интерактивна презентация с комикси, карикатури и източници.</p><span class="go">Отвори урока <span>→</span></span></div></a></li>
-  </ul>
+  <section class="sec"><h2 class="sec-t"><span>Стар свят</span></h2>
+    <ul class="grid">
+      <li><article class="card"><a class="pic" href="drevna-elada/" tabindex="-1" aria-hidden="true"><img src="drevna-elada/s01_934702.jpg" alt="" loading="lazy"><span class="era">VIII – IV в. пр.Хр.</span></a><div class="body"><span class="subj">Древна Гърция</span><h3><a href="drevna-elada/">Древна Елада</a></h3><p>Полиси, богове, философия и театър – светът на древните гърци.</p><div class="acts"><a class="btn" href="drevna-elada/">Урок <span>→</span></a><button class="qr" type="button" data-t="Древна Елада" data-u="drevna-elada" data-p="" aria-label="QR код за Древна Елада">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="polis-atina-sparta/" tabindex="-1" aria-hidden="true"><img src="polis-atina-sparta/i/agora.jpg" alt="" loading="lazy"><span class="era">VIII – V в. пр.Хр.</span></a><div class="body"><span class="subj">Древна Гърция</span><h3><a href="polis-atina-sparta/">Обществото на елинския полис</a></h3><p>Атина и Спарта – два модела на живот, власт и възпитание.</p><div class="acts"><a class="btn" href="polis-atina-sparta/">Урок <span>→</span></a><button class="qr" type="button" data-t="Обществото на елинския полис" data-u="polis-atina-sparta" data-p="" aria-label="QR код за Обществото на елинския полис">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="drevna-trakia/" tabindex="-1" aria-hidden="true"><img src="drevna-trakia/s02_2665e1.jpg" alt="" loading="lazy"><span class="era">XII в. пр.Хр. – I в.</span></a><div class="body"><span class="subj">Нашите земи</span><h3><a href="drevna-trakia/">Древна Тракия</a></h3><p>Траките – царства, съкровища, вяра и култура по нашите земи.</p><div class="acts"><a class="btn" href="drevna-trakia/">Урок <span>→</span></a><button class="qr" type="button" data-t="Древна Тракия" data-u="drevna-trakia" data-p="" aria-label="QR код за Древна Тракия">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="dreven-rim/" tabindex="-1" aria-hidden="true"><img src="dreven-rim/s01_f6287c.jpg" alt="" loading="lazy"><span class="era">753 пр.Хр. – 476</span></a><div class="body"><span class="subj">Древен Рим</span><h3><a href="dreven-rim/">Древен Рим</a></h3><p>От основаването на Вечния град до падането на Западната империя.</p><div class="acts"><a class="btn" href="dreven-rim/">Урок <span>→</span></a><button class="qr" type="button" data-t="Древен Рим" data-u="dreven-rim" data-p="" aria-label="QR код за Древен Рим">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="dreven-rim-podrobno/" tabindex="-1" aria-hidden="true"><img src="dreven-rim-podrobno/cover.jpg" alt="" loading="lazy"><span class="era">753 пр.Хр. – 476</span></a><div class="body"><span class="subj">Древен Рим</span><h3><a href="dreven-rim-podrobno/">Древният Рим – подробно</a></h3><p>Подробен преглед на римската история, институции и общество.</p><div class="acts"><a class="btn" href="dreven-rim-podrobno/">Урок <span>→</span></a><button class="qr" type="button" data-t="Древният Рим – подробно" data-u="dreven-rim-podrobno" data-p="" aria-label="QR код за Древният Рим – подробно">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="dreven-rim-obobshtenie/" tabindex="-1" aria-hidden="true"><img src="dreven-rim-obobshtenie/cover.jpg" alt="" loading="lazy"><span class="era">753 пр.Хр. – 476</span></a><div class="body"><span class="subj">Древен Рим · обобщение</span><h3><a href="dreven-rim-obobshtenie/">Древният Рим – обобщение</a></h3><p>Обобщителен урок: царство, република, империя.</p><div class="acts"><a class="btn" href="dreven-rim-obobshtenie/">Урок <span>→</span></a><button class="qr" type="button" data-t="Древният Рим – обобщение" data-u="dreven-rim-obobshtenie" data-p="" aria-label="QR код за Древният Рим – обобщение">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="rimska-imperia/" tabindex="-1" aria-hidden="true"><img src="rimska-imperia/cover.jpg" alt="" loading="lazy"><span class="era">I – V в.</span></a><div class="body"><span class="subj">Древен Рим</span><h3><a href="rimska-imperia/">Римската империя</a></h3><p>Принципат, доминат, разцвет и упадък на империята.</p><div class="acts"><a class="btn" href="rimska-imperia/">Урок <span>→</span></a><button class="qr" type="button" data-t="Римската империя" data-u="rimska-imperia" data-p="" aria-label="QR код за Римската империя">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="rimska-kultura/" tabindex="-1" aria-hidden="true"><img src="rimska-kultura/s-1.jpg" alt="" loading="lazy"><span class="era">Античност</span></a><div class="body"><span class="subj">Древен Рим · култура</span><h3><a href="rimska-kultura/">Древноримската култура</a></h3><p>Право, архитектура, литература и бит на римляните.</p><div class="acts"><a class="btn" href="rimska-kultura/">Урок <span>→</span></a><button class="qr" type="button" data-t="Древноримската култура" data-u="rimska-kultura" data-p="" aria-label="QR код за Древноримската култура">QR</button></div></div></article></li>
+    </ul>
+  </section>
+  <section class="sec"><h2 class="sec-t"><span>Средновековие</span></h2>
+    <ul class="grid">
+      <li><article class="card"><a class="pic" href="vizantia/" tabindex="-1" aria-hidden="true"><img src="vizantia/s-1.jpg" alt="" loading="lazy"><span class="era">330 – 1453</span></a><div class="body"><span class="subj">Византия</span><h3><a href="vizantia/">Византийската империя</a></h3><p>Наследницата на Рим – Константинопол, Юстиниан и православието.</p><div class="acts"><a class="btn" href="vizantia/">Урок <span>→</span></a><button class="qr" type="button" data-t="Византийската империя" data-u="vizantia" data-p="" aria-label="QR код за Византийската империя">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="asenevtsi/" tabindex="-1" aria-hidden="true"><img src="asenevtsi/adrianople.jpg" alt="" loading="lazy"><span class="era">1185 – 1277</span></a><div class="body"><span class="subj">Средновековна България</span><h3><a href="asenevtsi/">Династията на Асеневци</a></h3><p>Възраждането и триумфът на Второто българско царство – от въстанието на Асен и Петър до Иван Асен II.</p><div class="acts"><a class="btn" href="asenevtsi/">Урок <span>→</span></a><button class="qr" type="button" data-t="Династията на Асеневци" data-u="asenevtsi" data-p="" aria-label="QR код за Династията на Асеневци">QR</button></div></div></article></li>
+    </ul>
+  </section>
+  <section class="sec"><h2 class="sec-t"><span>Нова история</span></h2>
+    <ul class="grid">
+      <li><article class="card"><a class="pic" href="prosveshtenie/" tabindex="-1" aria-hidden="true"><img src="prosveshtenie/s-1.jpg" alt="" loading="lazy"><span class="era">XVIII в.</span></a><div class="body"><span class="subj">Епохата на разума</span><h3><a href="prosveshtenie/">Просвещението</a></h3><p>Лок, Монтескьо, Волтер, Русо – идеите, които променят света.</p><div class="acts"><a class="btn" href="prosveshtenie/">Урок <span>→</span></a><a class="btn alt" href="prosveshtenie-prezentacia/">Презентация <span>→</span></a><button class="qr" type="button" data-t="Просвещението" data-u="prosveshtenie" data-p="prosveshtenie-prezentacia" aria-label="QR код за Просвещението">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="prosveten-absolyutizam/" tabindex="-1" aria-hidden="true"><img src="prosveten-absolyutizam/hero.jpg" alt="" loading="lazy"><span class="era">XVIII в.</span></a><div class="body"><span class="subj">Епохата на разума</span><h3><a href="prosveten-absolyutizam/">Просветеният абсолютизъм</a></h3><p>Фридрих II, Екатерина II, Йосиф II – монарсите реформатори.</p><div class="acts"><a class="btn" href="prosveten-absolyutizam/">Урок <span>→</span></a><a class="btn alt" href="prosveten-absolyutizam-prezentacia/">Презентация <span>→</span></a><button class="qr" type="button" data-t="Просветеният абсолютизъм" data-u="prosveten-absolyutizam" data-p="prosveten-absolyutizam-prezentacia" aria-label="QR код за Просветеният абсолютизъм">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="nova-darzhava/" tabindex="-1" aria-hidden="true"><img src="nova-darzhava/declaration.jpg" alt="" loading="lazy"><span class="era">1607 – 1791</span></a><div class="body"><span class="subj">Революции</span><h3><a href="nova-darzhava/">Раждането на една нова държава</a></h3><p>От 13 разпокъсани колонии до първата модерна президентска република – Съединените американски щати.</p><div class="acts"><a class="btn" href="nova-darzhava/">Урок <span>→</span></a><button class="qr" type="button" data-t="Раждането на една нова държава" data-u="nova-darzhava" data-p="" aria-label="QR код за Раждането на една нова държава">QR</button></div></div></article></li>
+      <li><article class="card"><a class="pic" href="frenska-revolyutsia/" tabindex="-1" aria-hidden="true"><img src="frenska-revolyutsia/cover_fr.jpg" alt="" loading="lazy"><span class="era">1789 – 1799</span></a><div class="body"><span class="subj">Революции</span><h3><a href="frenska-revolyutsia/">Френската революция</a></h3><p>От Генералните щати до Термидор – краят на Стария режим.</p><div class="acts"><a class="btn" href="frenska-revolyutsia/">Урок <span>→</span></a><a class="btn alt" href="frenska-revolyutsia-prezentacia/">Презентация <span>→</span></a><button class="qr" type="button" data-t="Френската революция" data-u="frenska-revolyutsia" data-p="frenska-revolyutsia-prezentacia" aria-label="QR код за Френската революция">QR</button></div></div></article></li>
+    </ul>
+  </section>
   <p class="empty" id="empty">Няма урок с това име.</p>
 
   <footer>Материалите са за учебна употреба.</footer>
 </div>
+<dialog id="dlg" aria-labelledby="dt"><h3 id="dt"></h3><div class="qrs" id="qrs"></div><button class="x" type="button" onclick="dlg.close()">Затвори</button></dialog>
 <script>
-const items=[...document.querySelectorAll('#list > li')],q=document.getElementById('q'),
+const items=[...document.querySelectorAll('.grid > li')],secs=[...document.querySelectorAll('.sec')],q=document.getElementById('q'),
       count=document.getElementById('count'),empty=document.getElementById('empty');
 const word=n=>n===1?'1 урок':n+' урока';
 function filter(){
   const s=q.value.trim().toLowerCase();let n=0;
   items.forEach(li=>{const hit=!s||li.textContent.toLowerCase().includes(s);li.hidden=!hit;if(hit)n++});
+  secs.forEach(sc=>sc.hidden=![...sc.querySelectorAll('li')].some(li=>!li.hidden));
   count.textContent=s?`Намерени: ${word(n)}`:word(items.length);
   empty.style.display=n?'none':'block';
 }
 q.addEventListener('input',filter);filter();
+const dlg=document.getElementById('dlg'),qrs=document.getElementById('qrs');
+const fig=(rel,cap)=>{const u=new URL(rel,location.href).href;
+  return `<figure><img alt="QR код: ${cap}" src="https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=0&data=${encodeURIComponent(u)}"><figcaption>${cap}</figcaption><p class="qurl">${u}</p></figure>`};
+document.addEventListener('click',e=>{const b=e.target.closest('.qr');if(!b)return;
+  document.getElementById('dt').textContent=b.dataset.t;
+  qrs.innerHTML=fig(b.dataset.u+'/','Урок')+(b.dataset.p?fig(b.dataset.p+'/','Презентация'):'');
+  dlg.showModal();});
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 </script>
 </body>
 </html>
