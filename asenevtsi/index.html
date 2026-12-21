@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Династията на Асеневци</title>
+<style>
+:root{color-scheme:light;--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#4a3f33;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{animation:none!important}}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip;background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.28);z-index:0}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--wine);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,233,210,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--wine);color:#fff}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:0 18px 60px}
+h1{font-size:clamp(36px,6.5vw,66px);line-height:1.05;margin:.15em 0;font-weight:normal}
+.orn{color:var(--gold);font-size:26px;letter-spacing:.4em;margin:14px 0}
+.start{display:inline-block;margin-top:18px;padding:12px 26px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;border-radius:30px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,46px);margin:28px 0;box-shadow:0 2px 0 #e6d6b0,0 10px 30px rgba(90,60,20,.1)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:normal;margin:0 0 .6em;text-wrap:balance}
+h2 .n{display:block;font-size:16px;color:var(--wine);font-style:italic;margin-bottom:6px}
+h3{font-size:23px;font-weight:normal;font-style:italic;color:var(--wine);margin:1.4em 0 .5em;clear:both}
+b,strong{color:#000}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}
+.goals{background:#f1e4c3;border-left:4px solid var(--gold);padding:14px 20px;margin-top:18px;border-radius:0 6px 6px 0}
+figure{margin:26px 0}
+figure img{width:100%;height:auto;display:block;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);cursor:zoom-in;border-radius:2px;background:#fff}
+figcaption{font-size:15px;color:var(--soft);text-align:center;font-style:italic;margin-top:10px}
+.big{margin-left:clamp(-60px,-6vw,0px);margin-right:clamp(-60px,-6vw,0px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0;clear:both}
+.card{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card .t{font-size:13px;color:var(--wine);font-style:italic}
+.card .h{font-size:20px;margin:2px 0 6px}
+.card p{margin:0;font-size:16px}
+button{font:inherit;cursor:pointer}
+.stage{position:relative;aspect-ratio:1344/756;background:#111;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;cursor:zoom-in}
+.stage img.on{opacity:1}
+.deck{margin:26px 0;clear:both}
+.deck .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.deck .hd b{font-weight:normal;font-size:20px;font-style:italic;color:var(--wine)}
+.ctr{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.ctr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);background:#fff;color:var(--wine);font-size:20px}
+.ctr button:hover{background:var(--wine);color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots button{width:13px;height:13px;padding:0;border-radius:50%;border:1px solid var(--wine);background:transparent}
+.dots button.on{background:var(--wine)}
+.qa{margin:14px 0;border:1px solid var(--line);border-radius:6px;background:#fff9ea;overflow:hidden;clear:both}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:14px 18px;font-size:17px;color:var(--ink);display:flex;gap:12px;align-items:flex-start;min-height:44px}
+.qa button .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:14px}
+.qa button:after{content:"＋";margin-left:auto;color:var(--wine)}
+.qa.open button:after{content:"－"}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;padding:0 18px 0 58px;font-size:16px;color:#2b2016}
+.qa.open .ans{max-height:500px;padding-bottom:16px}
+.qa .ans i{color:var(--wine)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0}
+.qt{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:18px;text-align:left;font-size:17px;font-style:italic;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.qt .who{font-style:normal;color:var(--wine);margin-top:12px;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{flex:1 1 220px;display:block;padding:16px 18px;border:1.5px solid var(--wine);border-radius:8px;color:var(--wine);text-decoration:none;background:#fff9ea}
+.links a:hover{background:var(--wine);color:#fff}
+.links a span{display:block;font-size:14px;font-style:italic;opacity:.85}
+.top{display:block;text-align:right;font-size:15px;margin-top:20px;clear:both}.top a{color:var(--wine)}
+.rev{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;box-shadow:0 0 40px #000}
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:10px 0 40px}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#2a1a10}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%,rgba(20,12,6,.25) 45%,rgba(20,12,6,.9) 100%)}
+.hero .box{position:relative;z-index:1;padding:0 20px clamp(26px,5vw,56px);max-width:960px}
+.hero .k{color:#f6e3b4;text-shadow:0 1px 6px #000;font-size:16px}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{color:#f3e6c8;text-shadow:0 1px 8px #000;font-size:19px;font-style:italic;max-width:680px;margin:10px auto 0}
+.hero .orn{color:#d9b36a}
+.hero .start{color:#fff;border-color:#f0d9a0}.hero .start:hover{background:#f0d9a0;color:#2a1a10}
+.hero .cap{position:absolute;z-index:1;right:12px;top:10px;font-size:13px;font-style:italic;color:#f3e6c8;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:12px;max-width:70%}
+.hero .who{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hero .who span{font-size:14px;border:1px solid rgba(240,217,160,.6);border-radius:16px;padding:3px 12px;color:#f3e6c8}
+figure.side{float:right;width:min(40%,320px);margin:4px 0 16px 24px}
+figure.side.l{float:left;margin:4px 24px 16px 0}
+section:after{content:"";display:block;clear:both}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:22px 0;clear:both;align-items:start}
+.pair figure{margin:0}.pair img{height:auto;width:100%}
+.doc{clear:both;background:#efe2bf;border:1px solid #cdb37a;border-radius:6px;padding:22px clamp(16px,3vw,30px);margin:28px 0;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.doc .dh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.doc .dh img{width:72px;height:88px;object-fit:cover;border-radius:50%/42%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none;cursor:zoom-in;background:#fff}
+.doc .lbl{display:block;font-size:13px;color:var(--wine);font-style:italic}
+.doc .dh b{display:block;font-size:21px;font-weight:normal;line-height:1.25}
+.doc .who2{font-size:15px;color:var(--soft)}
+.doc blockquote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--wine);font-size:17px;line-height:1.7;font-style:italic}
+.doc .src{text-align:right;font-size:14px;font-style:italic;color:var(--soft);margin:8px 0 14px}
+.doc .qh{font-weight:bold;margin:0 0 4px}
+.doc .qa{background:#fbf5e3}
+.tw{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;background:#fff9ea}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+th{background:#efe2bf;font-weight:normal;color:var(--wine);font-style:italic}
+td:first-child{font-weight:bold;width:24%}
+.cpt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:18px 0}
+.cpt button{text-align:left;background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:14px 16px;color:var(--ink);min-height:44px}
+.cpt button b{display:block;color:var(--wine);font-weight:normal;font-size:19px}
+.cpt button span{display:block;font-size:15px;color:var(--soft);font-style:italic}
+.cpt button em{display:none;font-style:normal;font-size:16px;margin-top:6px}
+.cpt button.open em{display:block}.cpt button.open span{display:none}
+/* интерактивна карта */
+.hmap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start;margin:22px 0;clear:both}
+.hm{position:relative;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);background:#fff}
+.hm img{display:block;width:100%;height:auto}
+.pin{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;border:2px solid #fff;background:var(--wine);color:#fff;font-size:14px;padding:0;box-shadow:0 2px 6px rgba(0,0,0,.45);display:grid;place-items:center}
+.pin:hover,.pin.on{background:#c48a1a;transform:translate(-50%,-50%) scale(1.15)}
+.pin.on{animation:pulse 1.2s infinite}@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(196,138,26,.35)}}
+.mi{background:#fff9ea;border:1px solid var(--line);border-left:4px solid var(--wine);border-radius:6px;padding:16px 18px;min-height:200px}
+.mi .t{font-size:13px;color:var(--wine);font-style:italic}
+.mi .h{font-size:22px;margin:2px 0 8px}
+.mi p{margin:0;font-size:16px}
+.ml{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ml button{font-size:14px;border:1px solid var(--line);background:#fff;border-radius:14px;padding:4px 10px;color:var(--soft)}
+.ml button.on{background:var(--wine);color:#fff;border-color:var(--wine)}
+.tl{position:relative;margin:24px 0;padding-left:28px;clear:both}
+.tl:before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--gold)}
+.tl div{position:relative;margin:0 0 14px}
+.tl div:before{content:"";position:absolute;left:-25px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--wine);border:2px solid #fff;box-shadow:0 0 0 1px var(--gold)}
+.tl b{color:var(--wine)}
+@media(max-width:700px){body{font-size:17px}figure.side,figure.side.l{float:none;width:100%;max-width:360px;margin:16px auto}.big{margin:20px 0}section{padding:20px 16px}.hmap{grid-template-columns:1fr}.pin{width:26px;height:26px;font-size:12px}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="top" class="hero">
+ <img src="adrianople.jpg" alt="Битката при Одрин (1205). Худ. Цвятко Димчевски" style="object-position:50% 35%">
+ <span class="cap">Битката при Одрин (1205). Худ. Цвятко Димчевски</span>
+ <div class="box">
+  <div class="k">История и цивилизации</div>
+  <h1>Възраждането и триумфът на Второто българско царство</h1>
+  <div class="k" style="font-size:18px;font-style:italic;margin-top:6px">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="orn">✦ ✦ ✦</div>
+  <p>От Асеневци до Иван Асен II – династията на Асеневци (1185 – 1277)</p>
+  <div class="who"><span>Петър</span><span>Асен</span><span>Калоян</span><span>Борил</span><span>Иван Асен II</span><span>Константин Тих Асен</span></div>
+  <a class="start" href="#vavedenie">Започваме ↓</a>
+ </div>
+</header>
+<nav><div class="in" id="nav">
+ <a href="#vavedenie">Въведение</a><a href="#vizantia">Под византийска власт</a><a href="#vastanie">Въстанието 1185</a><a href="#kaloyan">Цар Калоян</a><a href="#boril">Цар Борил</a><a href="#ivanasen">Иван Асен II</a><a href="#naslednici">Наследниците</a><a href="#karta">Карта</a><a href="#kraj">Обобщение</a><a href="#vaprosi">Въпроси</a>
+</div></nav>
+<main>
+
+<section id="vavedenie" class="rev">
+ <h2><span class="n">I.</span>Въведение</h2>
+ <figure class="side"><img src="monument.jpg" width="934" height="1400" alt="Монументът „Асеневци“ във Велико Търново" loading="lazy"><figcaption>Монументът „Асеневци“ във Велико Търново</figcaption></figure>
+ <p>Представете си държава, която след близо <b>два века чуждо владичество</b> не просто възкръсва от пепелта, но и се превръща във водеща империя на Балканите, простираща се на <b>три морета</b>. Как двама братя боляри успяват да превърнат един местен бунт в повратна точка за цяла Югоизточна Европа?</p>
+ <p>В този урок ще разгледаме драматичния период на византийското владичество и последвалото освободително дело на династията на <b>Асеневци</b>.</p>
+ <div class="goals"><p><b>След урока ще можете да:</b></p><ul>
+  <li><b>Анализирате</b> административните, църковните и социално-икономическите промени в българските земи под византийска власт (1018 – 1185 г.).</li>
+  <li><b>Обяснявате</b> причините, хода и историческото значение на въстанието на Петър и Асен от 1185 г.</li>
+  <li><b>Оценявате</b> военните и дипломатическите действия на цар Калоян в отношенията му с Рим и Латинската империя.</li>
+  <li><b>Проследявате</b> възхода и апогея на Второто българско царство при цар Иван Асен II и съдбата на неговите наследници.</li>
+ </ul></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="vizantia" class="rev">
+ <h2><span class="n">II.</span>Българските земи под византийска власт (1018 – 1185)</h2>
+ <figure class="side"><img src="byz_rule_map.jpg" width="800" height="590" alt="Българските земи под византийска власт" loading="lazy"><figcaption>Българските земи под византийска власт</figcaption></figure>
+ <p>След падането на Първото българско царство през <b>1018 г.</b> Византия налага нов административен и социален ред. Българските територии са обособени в <b>теми</b> (военно-административни области), а в градовете са разположени византийски гарнизони. За да интегрира българския елит, империята дава титли на някои аристократи и насърчава бракове с византийци.</p>
+ <h3>Църквата</h3>
+ <p>Българската патриаршия е понижена в ранг <b>архиепископия с център Охрид</b>. Първият архиепископ, Йоан, е българин, но всички негови наследници са византийци, а богослужението постепенно започва да се извършва на <b>гръцки език</b>.</p>
+ <h3>Стопанство и общество</h3>
+ <p>Земите на българските боляри са предадени на византийци под формата на <b>условно земевладение</b> – в замяна на въоръжени сили по време на война. Населението е натоварено с тежки данъци и безплатен труд (<b>ангария</b>). Увеличава се броят на обезземлените селяни, които изпадат в зависимост от аристократ или от църква. Охридският архиепископ <b>Теофилакт</b> пише, че българите са ограбвани „до голо“. Това засилва напрежението и води до разпространение на <b>богомилството</b> – през 1111 г. в Константинопол е изгорен богомилският водач Василий Врач.</p>
+ <div class="pair"><figure><img src="nobles.jpg" width="1022" height="467" alt="Византийска аристокрация" loading="lazy"><figcaption>Византийска аристокрация</figcaption></figure><figure><img src="bogomils.jpg" width="672" height="372" alt="Богомили" loading="lazy"><figcaption>Богомилите – „ерес“ срещу църквата и властта</figcaption></figure></div>
+ <p>Земите са опустошавани и от чужди нашествия – на <b>печенеги</b>, <b>кумани</b> и участниците в <b>Първия и Втория кръстоносен поход</b>.</p>
+ <h3>Въстанията срещу византийската власт</h3>
+ <div class="cards">
+  <div class="card"><div class="t">1040 – 1041 г.</div><div class="h">Петър Делян</div><p>С център <b>Белград</b>. Делян се обявява за внук на цар Самуил и приема името <b>Петър</b>. Алусиян, син на Иван Владислав, го ослепява след пир и бяга във Византия; въстанието е потушено.</p></div>
+  <div class="card"><div class="t">1072 г.</div><div class="h">Георги Войтех</div><p>Въстаниците привличат <b>Константин Бодин</b>, син на сръбския жупан Михаил, който също приема името Петър. Охрид е освободен, но армията е разбита при <b>Косово поле</b>.</p></div>
+ </div>
+ <div class="pair"><figure><img src="delyan.jpg" width="665" height="598" alt="Българите вдигат Петър Делян на щит – Хрониката на Скилица" loading="lazy"><figcaption>Българите вдигат Петър Делян на щит – Хрониката на Скилица</figcaption></figure><figure><img src="bodin.jpg" width="640" height="762" alt="Константин Бодин" loading="lazy"><figcaption>Константин Бодин</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо и двамата водачи приемат името Петър?</span></button><div class="ans">За да покажат, че са наследници на <i>цар Петър I</i> – първия официално признат български цар (927 г.).</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо въстанията не успяват?</span></button><div class="ans">Обхващат само отделни части от българските земи, не са добре организирани, а между водачите има разногласия.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="vastanie" class="rev">
+ <h2><span class="n">III.</span>Въстанието на Асен и Петър и Търновското царство</h2>
+ <figure class="side"><img src="isaac.jpg" width="571" height="757" alt="Император Исак II Ангел" loading="lazy"><figcaption>Император Исак II Ангел</figcaption></figure>
+ <p>Втората половина на XII в. носи дълбока криза във Византия – войни с <b>нормани</b>, <b>селджукски турци</b> и <b>Унгария</b>. През <b>1185 г.</b> император <b>Исак II Ангел</b> налага извънреден данък заради предстоящата си сватба, което прелива чашата на народното недоволство.</p>
+ <p>Двамата братя боляри от Северна България – <b>Теодор-Петър</b> и <b>Иван Асен Белгун</b> – оглавяват недоволството. Най-вероятно Асеневци имат смесен <b>българо-кумански произход</b>, но проявяват изявено <b>българско самосъзнание</b>. Третият брат е <b>Йоаница (Калоян)</b>.</p>
+ <div class="doc"><div class="dh"><div><span class="lbl">Повече за…</span><b>Произходът на Асеневци</b></div></div><p style="margin:0">Предвид куманския произход на името Асен и прозвището „Белгун“ се допуска, че болярската фамилия има родствени връзки с този степен народ. Румънски историци пишат за „влашки произход“. Първите Асеневци обаче демонстрират ясно българско самосъзнание – „старите наши царе“ Симеон, Петър и Самуил са техни „прародители“. Не е изключено Асеневци да имат родствени връзки с елита на Първото българско царство.</p></div>
+ <h3>Есента на 1185 г. в Търново</h3>
+ <p>Братята използват превземането на Солун от норманите и пускат слуха, че покровителят на града, <b>св. Димитър</b>, е изоставил ромеите и е станал закрилник на българите. При откриването на църквата <b>„Св. Димитър“</b> в Търново:</p>
+ <ol>
+  <li>монахът <b>Василий</b> е избран за български архиепископ;</li>
+  <li>Василий коронясва най-големия брат Теодор за цар под името <b>Петър</b> – със златна корона и червени обувки, символи на царската власт;</li>
+  <li>войските веднага насочват първия си удар към древната столица <b>Преслав</b>, за да покажат приемственост с Първото българско царство.</li>
+ </ol>
+ <div class="pair"><figure><img src="uprising.jpg" width="853" height="899" alt="Обявяването на въстанието в Търново. Худ. Димитър Гюдженов" loading="lazy"><figcaption>Обявяването на въстанието в Търново. Худ. Димитър Гюдженов</figcaption></figure><figure><img src="dimitar_church.jpg" width="658" height="899" alt="Църквата „Св. Димитър Солунски“ във Велико Търново" loading="lazy"><figcaption>Църквата „Св. Димитър Солунски“ във Велико Търново</figcaption></figure></div>
+ <div class="doc"><div class="dh"><img src="isaac.jpg" alt="Исак II Ангел"><div><span class="lbl">Документ</span><b>Началото на въстанието</b><span class="who2">Никита Хониат</span></div></div><blockquote>„Поради скъперничеството си император Исак II Ангел незабелязано въоръжил срещу себе си и срещу ромеите варварите от Стара планина… намерили повод – отвличането на стадата им и насилственото вземане на пари (за сватбата на императора)… Двамата еднородни братя… построили храм на великомъченик Димитрий и внушили… че Бог е решил да подари свободата на българския и влашкия народ… Единият от братята, Петър, поставил на главата си златна корона и обул на краката си червени сандали.“</blockquote><p class="src">Никита Хониат, „История“</p><p class="qh">Въпроси към документа:</p>
+  <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Какъв повод за въстанието посочва авторът?</span></button><div class="ans">отвличането на стадата и насилственото вземане на пари за сватбата на императора</div></div>
+  <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Каква роля изиграва култът към св. Димитър?</span></button><div class="ans">внушава, че Бог е на страната на българите, и им дава смелост да въстанат</div></div>
+  <div class="qa"><button aria-expanded="false"><span class="num">3</span><span>Кой израз показва, че Петър се обявява за цар?</span></button><div class="ans">„поставил на главата си златна корона и обул… червени сандали“ – знаци на царската власт</div></div>
+ </div>
+ <h3>Куманите, Ловеч и Тревненският проход</h3>
+ <figure class="side l"><img src="cumans.jpg" width="512" height="375" alt="Кумански конници" loading="lazy"><figcaption>Кумански конници</figcaption></figure>
+ <p>Асеневци привличат за съюзници <b>куманите</b>, чиято бърза и лека конница се превръща в решаващ фактор във военните действия.</p>
+ <p>През <b>1187 г.</b>, след неуспешната обсада на <b>Ловеч</b>, Византия е принудена да подпише <b>Ловешкия мир</b> – тя практически признава властта на Асеневци над земите на север от Стара планина с главен град <b>Търново</b>. Най-малкият брат, <b>Йоаница (Калоян)</b>, е изпратен в Константинопол като заложник. Там получава прозвището <b>Кало Йоан</b> – „хубавият Йоан“.</p>
+ <figure class="big"><img src="lovech.jpg" width="1200" height="766" alt="Ловешката крепост днес" loading="lazy"><figcaption>Ловешката крепост днес</figcaption></figure>
+ <figure class="side"><img src="barbarossa.jpg" width="1200" height="799" alt="Паметник на Фридрих I Барбароса" loading="lazy"><figcaption>Паметник на Фридрих I Барбароса</figcaption></figure>
+ <p>През <b>1189 г.</b> през Балканите минават войските на Третия кръстоносен поход, водени от император <b>Фридрих I Барбароса</b>. Асеневци му предлагат <b>40 000 войници</b> срещу признаване на царската титла, но кръстоносците отказват.</p>
+ <p>През <b>1190 г.</b> Исак II Ангел обсажда Търново, но градът е силно укрепен. На връщане българите устройват засада в <b>Тревненския проход</b> и разгромяват византийската армия. Императорът едва спасява живота си.</p>
+ <figure class="big"><img src="info_vastanie.jpg" width="2000" height="1125" alt="Инфографика: Освободителното въстание на Асен и Петър (1185 – 1190). Натиснете, за да увеличите." loading="lazy"><figcaption>Инфографика: Освободителното въстание на Асен и Петър (1185 – 1190). Натиснете, за да увеличите.</figcaption></figure>
+ <h3>Краят на първите Асеневци</h3>
+ <p>След превземането на <b>Средец</b> (1194 г.) мощите на св. Иван Рилски са пренесени в Търново, а Белград и Браничево са върнати. Държавата обаче е разтърсена от болярски заговори: цар <b>Асен I</b> е убит от братовчед си <b>Иванко</b> през 1196 г., а през 1197 г. и цар <b>Петър</b> пада жертва на заговор. На престола идва най-малкият брат – <b>Калоян</b>.</p>
+ <figure class="big"><img src="tsarevets.jpg" width="800" height="493" alt="Царевец – укрепената столица Търново" loading="lazy"><figcaption>Царевец – укрепената столица Търново</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо първият удар на въстаниците е насочен към Преслав?</span></button><div class="ans">Преслав е древната столица – така Асеневци показват, че продължават <i>Първото българско царство</i>.</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво признава Византия с Ловешкия мир?</span></button><div class="ans">Властта на Асеневци над земите на север от Стара планина с главен град <i>Търново</i>.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="kaloyan" class="rev">
+ <h2><span class="n">IV.</span>Цар Калоян (1197 – 1207): триумф, дипломация и уния с Рим</h2>
+ <div class="pair"><figure><img src="kal_face.jpg" width="750" height="1000" alt="Възстановка на лицето на цар Калоян (проф. Йордан Йорданов)" loading="lazy"><figcaption>Възстановка на лицето на цар Калоян (проф. Йордан Йорданов)</figcaption></figure><figure><img src="kaloyan.jpg" width="645" height="837" alt="Цар Калоян – художествена интерпретация" loading="lazy"><figcaption>Цар Калоян – художествена интерпретация</figcaption></figure></div>
+ <p>След идването си на власт Калоян решава проблемите с болярите и започва решително териториално разширение. Привлича на своя страна <b>Иванко</b> (управител на Пловдивската област) и <b>Добромир Хриз</b> (владетел в Македония). Превзема крепостта <b>Констанция</b>, а през <b>1201 г.</b> – с щурм и <b>Варна</b>, последната византийска крепост на север от Стара планина, като разрушава стените ѝ. През <b>1202 г.</b> Византия е принудена да сключи нов мирен договор.</p>
+ <div class="pair"><figure><img src="konstantsia.jpg" width="600" height="663" alt="Крепостта Констанция" loading="lazy"><figcaption>Крепостта Констанция</figcaption></figure><figure><img src="varna.jpg" width="400" height="495" alt="Варна 1201 г." loading="lazy"><figcaption>Варна, 1201 г.</figcaption></figure></div>
+ <h3>Унията с Римската църква (1204)</h3>
+ <figure class="side"><img src="innocent.jpg" width="250" height="376" alt="Папа Инокентий III" loading="lazy"><figcaption>Папа Инокентий III</figcaption></figure>
+ <p>За да получи международно признание на царската си титла и самостоятелна църква, Калоян започва дипломатическа игра с папа <b>Инокентий III</b>. Папството разчита чрез България да разшири влиянието си сред православния свят. През 1203 г. Калоян настоява не само за царска корона, но и за <b>патриаршеска титла</b> на търновския архиепископ.</p>
+ <div class="tl">
+  <div><b>15 октомври 1204 г.</b> – кардинал Лъв пристига в Търново.</div>
+  <div><b>7 ноември 1204 г.</b> – архиепископ Василий е миропомазан за <b>примас</b> на Българската църква.</div>
+  <div><b>8 ноември 1204 г.</b> – Калоян е провъзгласен за <b>крал</b> („rex“; в българските документи – цар) и получава корона и скиптър от името на папата.</div>
+ </div>
+ <p>С това е сключена <b>унията</b> (от лат. – съюз, обединение) с Римската църква, която осигурява легитимност на българския владетел в Европа.</p>
+ <figure class="big"><img src="register.jpg" width="652" height="241" alt="Регистърът на папа Инокентий III – писмо до „Калоян, славния цар на българите и власите“" loading="lazy"><figcaption>Регистърът на папа Инокентий III – писмо до „Калоян, славния цар на българите и власите“</figcaption></figure>
+ <div class="doc"><div class="dh"><img src="kal_face.jpg" alt="Цар Калоян"><div><span class="lbl">Документ</span><b>Писмото на Калоян до папата</b><span class="who2">цар Калоян, 1202 г.</span></div></div><blockquote>„…като любим син, искаме от нашата майка, Римската църква, царска корона и достойнство според както са ги имали нашите стари императори. Както намираме записано в нашите книги, един е бил Петър, втори – Самуил, и други, които са ги предхождали по царуване.“</blockquote><p class="src">Писмо на цар Калоян до папа Инокентий III</p><p class="qh">Въпроси към документа:</p>
+  <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Какво иска Калоян от папата?</span></button><div class="ans">царска корона и достойнство, каквито са имали старите български царе</div></div>
+  <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Как е изразена идеята за приемственост?</span></button><div class="ans">Калоян се позовава на царете Петър и Самуил от Първото българско царство</div></div>
+ </div>
+ <h3>Калоян и Латинската империя</h3>
+ <p>През <b>1204 г.</b> рицарите от <b>Четвъртия кръстоносен поход</b> превземат Константинопол и основават <b>Латинската империя</b> начело с император <b>Балдуин I Фландърски</b>. Рицарите отхвърлят предложението на Калоян за мир и изявяват претенции към българските земи. Тракийската византийска аристокрация се обръща за помощ към българския цар.</p>
+ <figure class="big"><img src="sack1204.jpg" width="1160" height="985" alt="Превземането на Константинопол през 1204 г. – Тинторето" loading="lazy"><figcaption>Превземането на Константинопол през 1204 г. – Тинторето</figcaption></figure>
+ <p>На <b>14 април 1205 г.</b> в <b>битката при Адрианопол (Одрин)</b> Калоян нанася катастрофално поражение на кръстоносците. Леката куманска конница увлича рицарите в преследване и те попадат в засада. Император Балдуин I е <b>пленен</b> и отведен в Търново – в т.нар. <b>Балдуинова кула</b> на Царевец. Това е първото голямо поражение на рицарите в Източна Европа.</p>
+ <div class="pair"><figure><img src="adrianople.jpg" width="1224" height="899" alt="Битката при Одрин. Худ. Цвятко Димчевски" loading="lazy"><figcaption>Битката при Одрин. Худ. Цвятко Димчевски</figcaption></figure><figure><img src="baldwin_tower.jpg" width="963" height="899" alt="Балдуиновата кула на Царевец" loading="lazy"><figcaption>Балдуиновата кула на Царевец</figcaption></figure></div>
+ <p>Когато ромейската аристокрация се отмята от съюза с българите, Калоян започва сурова война в Тракия – Пловдив е разрушен, превзет е Сяр. Той приема прозвището <b>„Ромеоубиец“</b> – като огледален отговор на византийския император Василий II Българоубиец. През <b>1207 г.</b>, при обсадата на <b>Солун</b>, Калоян умира внезапно – най-вероятно жертва на заговор между византийци и кумани. Погребан е в църквата <b>„Св. 40 мъченици“</b> в Търново.</p>
+ <div class="pair"><figure><img src="ring.jpg" width="927" height="899" alt="Пръстен-печат „Калоянов пръстен“ от гроба в „Св. 40 мъченици“" loading="lazy"><figcaption>„Калояновият пръстен“ от гроба в „Св. 40 мъченици“</figcaption></figure><figure><img src="kal_seal.jpg" width="968" height="891" alt="Оловен печат „Калоян цар български“" loading="lazy"><figcaption>Оловен печат „Калоян цар български“</figcaption></figure></div>
+ <div class="deck" id="deck">
+  <div class="hd"><b>Корона от Рим и триумф над рицарите</b><span id="cnt" style="font-size:15px;color:var(--soft)">1 / 8</span></div>
+  <div class="stage" id="stage"></div>
+  <div class="ctr"><button id="prev" aria-label="Предишен слайд">‹</button><div class="dots" id="dots"></div><button id="next" aria-label="Следващ слайд">›</button></div>
+ </div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво печели България от унията с Рим?</span></button><div class="ans">Международно признание на владетеля и църквата – <i>легитимност в Европа</i>, без да губи независимостта си.</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо битката при Одрин има значение за цяла Европа?</span></button><div class="ans">Разрушава мита за <i>непобедимостта на рицарите</i> и утвърждава България като първостепенна сила.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="boril" class="rev">
+ <h2><span class="n">V.</span>Цар Борил (1207 – 1218)</h2>
+ <figure class="side"><img src="boril.jpg" width="220" height="284" alt="Цар Борил" loading="lazy"><figcaption>Цар Борил</figcaption></figure>
+ <p>След смъртта на Калоян властта е узурпирана от неговия племенник <b>Борил</b>, което води до териториални загуби и вътрешна нестабилност. Законните наследници – синовете на Асен I, <b>Иван Асен и Александър</b> – бягат в Галичкото княжество.</p>
+ <ul>
+  <li>Неуспешна война срещу Латинската империя и поражение при <b>Пловдив (Филипополис)</b> през 1208 г.</li>
+  <li>Борил дава доведената си дъщеря за съпруга на латинския император <b>Хенрих (Анри)</b>.</li>
+  <li>Засилва се <b>богомилството</b>; през <b>1211 г.</b> в Търново е свикан събор срещу богомилите, описан в <b>Бориловия синодик</b>.</li>
+ </ul>
+ <div class="pair"><figure><img src="synodik.jpg" width="602" height="501" alt="Бориловият синодик" loading="lazy"><figcaption>Бориловият синодик</figcaption></figure><figure><img src="henri.jpg" width="420" height="423" alt="Латинският император Хенрих (Анри) Фландърски" loading="lazy"><figcaption>Латинският император Хенрих (Анри) Фландърски</figcaption></figure></div>
+ <figure class="big"><img src="boril_map.jpg" width="587" height="485" alt="Второто българско царство при цар Борил – териториални загуби" loading="lazy"><figcaption>Второто българско царство при цар Борил – териториални загуби</figcaption></figure>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Сватбата на дъщерята на Борил</b><span class="who2">Робер дьо Клари</span></div></div><blockquote>„Тогава цар Борил нареди да стъкмят неговата (доведена) дъщеря като много богато и много знатно момиче… Така той я изпрати на императора, като нареди да ѝ дадат шестдесет коня, натоварени с богатство, злато и сребро, с копринени платове и разкошни накити…“</blockquote><p class="src">Робер дьо Клари, „Завладяването на Константинопол“</p>
+  <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Каква е целта на този брак?</span></button><div class="ans">съюз и мир с Латинската империя след поражението при Пловдив</div></div>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="ivanasen" class="rev">
+ <h2><span class="n">VI.</span>Политическият апогей при цар Иван Асен II (1218 – 1241)</h2>
+ <figure class="side"><img src="ia2.jpg" width="352" height="462" alt="Цар Иван Асен II. Картина от Георги Данчов" loading="lazy"><figcaption>Цар Иван Асен II. Картина от Георги Данчов</figcaption></figure>
+ <p>През <b>1218 г.</b> Иван Асен се завръща от Русия с наемници и обсажда Търново. Населението го приема въодушевено като законен наследник; Борил е заловен и ослепен. Новият цар издига България до невиждан апогей чрез изключителна <b>династична дипломация</b> и <b>военна гениалност</b>.</p>
+ <h3>Династичните бракове</h3>
+ <figure class="side l"><img src="andrew.jpg" width="512" height="553" alt="Унгарският крал Андрей II" loading="lazy"><figcaption>Унгарският крал Андрей II</figcaption></figure>
+ <p>Иван Асен II дава пропуск през българските земи на унгарския крал <b>Андрей II</b>, който се връща от Петия кръстоносен поход, срещу брак с дъщеря му <b>Ана-Мария</b>. В зестра България получава обратно областите <b>Белград и Браничево</b> (1221 г.). Дъщерите на царя се омъжват за сръбския крал и за никейския престолонаследник, а латинците предлагат брак между дъщеря му Елена и малолетния император <b>Балдуин II</b>.</p>
+ <figure class="big"><img src="balkans1204.jpg" width="1130" height="1296" alt="Балканите след 1204 г.: България, Латинската империя, Епир, Никея" loading="lazy"><figcaption>Балканите след 1204 г.: България, Латинската империя, Епир, Никея</figcaption></figure>
+ <h3>Битката при Клокотница – 9 март 1230 г.</h3>
+ <p>Владетелят на Епирското деспотство <b>Теодор Комнин</b> нарушава съюзния договор и нахлува в българските земи. Иван Асен II забива потъпкания мирен договор на копието си и смазва епирската войска край с. <b>Клокотница</b> (Хасковско). Теодор Комнин е пленен заедно с болярите си, но обикновените войници са пуснати по домовете си – акт на нетипично за Средновековието <b>милосърдие</b>.</p>
+ <div class="pair"><figure><img src="klok2.jpg" width="719" height="960" alt="Иван Асен II в битката при Клокотница" loading="lazy"><figcaption>Иван Асен II в битката при Клокотница</figcaption></figure><figure><img src="theodore_capt.jpg" width="779" height="485" alt="Пленяването на Теодор Комнин. Гравюра от Николай Павлович" loading="lazy"><figcaption>Пленяването на Теодор Комнин. Гравюра от Николай Павлович</figcaption></figure></div>
+ <figure class="big"><img src="ia2_campaigns.jpg" width="1388" height="900" alt="Походите на цар Иван Асен II" loading="lazy"><figcaption>Походите на цар Иван Асен II</figcaption></figure>
+ <div class="doc"><div class="dh"><img src="ia2.jpg" alt="Иван Асен II"><div><span class="lbl">Документ</span><b>Търновският надпис (1230 г.)</b><span class="who2">цар Иван Асен II</span></div></div><blockquote>„В лето 6738 (1230), аз, Иван Асен, в Христа Бога верен цар и самодържец на българите, син на стария цар Асен, издигнах из основи и с живопис украсих докрай тази пречестна църква в името на светите 40 мъченици, с помощта на които… разбих гръцката войска, а самия владетел Теодор Комнин взех в плен с всичките му боляри. И цялата земя от Одрин и до Драч превзех, гръцка, още и арбанашка, и сръбска, а пък градовете, които се намират около Цариград, а и самия този град владееха фръзите (латинците), но и те се покоряваха под скиптъра на моето царство…“</blockquote><p class="src">Надпис в църквата „Св. 40 мъченици“, Търново</p><p class="qh">Въпроси към документа:</p>
+  <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>С каква цел е създаден надписът?</span></button><div class="ans">да прослави победата при Клокотница и да утвърди властта на царя</div></div>
+  <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Докъде стигат земите на царството според надписа?</span></button><div class="ans">„от Одрин и до Драч“ – гръцка, албанска и сръбска земя</div></div>
+ </div>
+ <figure class="big"><img src="martyrs_aerial.jpg" width="1200" height="921" alt="Църквата „Св. 40 мъченици“ във Велико Търново" loading="lazy"><figcaption>Църквата „Св. 40 мъченици“ във Велико Търново – издигната в чест на победата</figcaption></figure>
+ <h3>Последици от победата</h3>
+ <div class="cards">
+  <div class="card"><div class="t">Територия</div><div class="h">Три морета</div><p>България излиза на <b>Черно, Егейско и Адриатическо море</b>. Царят се титулува „цар на българи и гърци“.</p></div>
+  <div class="card"><div class="t">Икономика</div><div class="h">Монети и търговия</div><p>Секат се първите български <b>златни и медни монети</b>. <b>Дубровнишката грамота</b> дава пълна търговска свобода на дубровнишките търговци.</p></div>
+  <div class="card"><div class="t">Църква</div><div class="h">Патриаршия (1235)</div><p>На събора в <b>Лампсак</b>, след съюз с Никея, църквата отново е патриаршия – с пръв патриарх <b>Йоаким I</b>.</p></div>
+ </div>
+ <div class="pair"><figure><img src="ia2_seal.jpg" width="827" height="819" alt="Златен печат на Иван Асен II" loading="lazy"><figcaption>Златен печат: „цар на българите и гърците“</figcaption></figure><figure><img src="ia2_coin.jpg" width="881" height="874" alt="Златна монета на Иван Асен II със св. Димитър" loading="lazy"><figcaption>Златна монета: св. Димитър подава на царя меча на победата</figcaption></figure><figure><img src="joachim.jpg" width="650" height="866" alt="Патриарх Йоаким I" loading="lazy"><figcaption>Патриарх Йоаким I</figcaption></figure></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Дубровнишката грамота</b><span class="who2">цар Иван Асен II</span></div></div><blockquote>„Моето царство дава тази повеля на Дубровнишката страна, на обичните и всеверни гости на царството ми да ходят по цялата страна на царството ми с каквато и да било стока… до Бдин ли, или Браничево и Белград дойдат, или ходят до Търново и цялото Загоре… или в Одрин и в Димотика… или в Арбанската земя, или отиват в Солун – навсякъде да си купуват и продават свободно, без всякаква щета…“</blockquote><p class="src">Дубровнишката грамота</p>
+  <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Защо царят дава безмитна търговия на дубровничани?</span></button><div class="ans">за да насърчи търговията и да обогати държавата</div></div>
+ </div>
+ <figure class="side"><img src="asen_fortress.jpg" width="926" height="899" alt="Асеновата крепост край Асеновград" loading="lazy"><figcaption>Асеновата крепост край Асеновград</figcaption></figure>
+ <p>Последните години на царя минават в лавиране между Никея и латинците. През 1237 г. епидемия в Търново отнема живота на патриарха, царицата и едно от децата на царя. Последният му брак е с <b>Ирина Комнина</b>, дъщерята на пленения Теодор Комнин. Иван Асен II умира през <b>1241 г.</b></p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво е значението на битката при Клокотница?</span></button><div class="ans">България достига <i>„от море до море“</i>, получава хегемония на Балканите, следва стопански подем и възстановяване на патриаршията.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="naslednici" class="rev">
+ <h2><span class="n">VII.</span>Наследниците на Иван Асен II (1241 – 1277)</h2>
+ <h3>Цар Коломан I Асен (1241 – 1246)</h3>
+ <figure class="side"><img src="mongols.jpg" width="567" height="831" alt="Монголите превземат крепост – миниатюра" loading="lazy"><figcaption>Монголите превземат крепост – миниатюра</figcaption></figure>
+ <p>Иван Асен II оставя двама малолетни наследници – <b>Коломан</b> (от унгарката Ана-Мария) и <b>Михаил</b> (от Ирина Комнина). Коломан управлява с помощта на <b>регентски съвет</b>. Започват <b>татарските нашествия</b> на ордата на хан Бату; България се признава за <b>васална</b> на татарите и им плаща годишен данък. През 1246 г., след дворцов заговор, Коломан е отровен.</p>
+ <figure class="big"><img src="mongol_map.jpg" width="710" height="558" alt="Монголската империя и Златната орда" loading="lazy"><figcaption>Монголската империя и Златната орда</figcaption></figure>
+ <h3>Цар Михаил II Асен (1246 – 1256)</h3>
+ <p>Малкият цар и дворът са под влиянието на <b>царицата-майка Ирина</b>. Съседите посягат на българските земи: <b>Унгария</b> откъсва Белград и Браничево, а <b>Никейската империя</b> присъединява Сяр, Мелник, Скопие, Велбъжд, Прилеп, Велес, Просек, Цепина, Станимака. Войните със Сърбия и Никея не носят успех. През <b>1256 г.</b> младият цар е убит на лов от братовчед си, севастократор Коломан.</p>
+ <div class="pair"><figure><img src="irina.jpg" width="565" height="800" alt="Царица Ирина – стенопис, Кастория" loading="lazy"><figcaption>Царица Ирина – стенопис, „Св. Архангели“, Кастория</figcaption></figure><figure><img src="mihail.jpg" width="600" height="800" alt="Михаил II Асен – стенопис, Кастория" loading="lazy"><figcaption>Михаил II Асен – стенопис, „Св. Архангели“, Кастория</figcaption></figure></div>
+ <figure class="big"><img src="map13.jpg" width="587" height="493" alt="България през втората половина на XIII в." loading="lazy"><figcaption>България през втората половина на XIII в.</figcaption></figure>
+ <h3>Цар Константин Тих Асен (1257 – 1277)</h3>
+ <p>След гражданска война болярите обявяват за цар скопския болярин <b>Константин Тих</b>. Той се жени за внучка на Иван Асен II – <b>Ирина</b>, и приема името <b>Асен</b>. През 1261 г. Михаил VIII Палеолог възстановява Византия, а Мицо Асен предава Анхиало и Месемврия на византийците. Набезите на <b>татарите</b> зачестяват, недоволството расте, а царят окуцява след ловен инцидент. През <b>1277 г.</b> Константин Тих Асен загива в сражение с въстаниците на <b>Ивайло</b>.</p>
+ <div class="pair"><figure><img src="konst_irina.jpg" width="649" height="858" alt="Цар Константин Асен и царица Ирина – Боянската църква" loading="lazy"><figcaption>Цар Константин Асен и царица Ирина – Боянската църква, 1259 г.</figcaption></figure><figure><img src="konst_seal.jpg" width="843" height="854" alt="Златен печат на цар Константин Асен" loading="lazy"><figcaption>Златен печат: „Костандин… цар и самодържец на българите Асен“</figcaption></figure></div>
+ <figure class="side"><img src="kal_desislava.jpg" width="302" height="400" alt="Севастократор Калоян и Десислава" loading="lazy"><figcaption>Ктиторите Калоян и Десислава</figcaption></figure>
+ <p><b>Боянската църква</b> „Св. св. Никола и Пантелеймон“ в подножието на Витоша е паметник на ЮНЕСКО. Ктитори са севастократор Калоян и съпругата му Десислава. Портретите им и тези на цар Константин Асен и царица Ирина се отличават с ярка индивидуалност и психологизъм.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо България отслабва след смъртта на Иван Асен II?</span></button><div class="ans">Малолетни царе, дворцови заговори, <i>татарски нашествия</i> и загуби в полза на Унгария и Никея.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="karta" class="rev">
+ <h2><span class="n">VIII.</span>Интерактивна карта: Българското царство при Асеневци</h2>
+ <p style="color:var(--soft);font-style:italic">Натиснете номерата на картата или имената под описанието.</p>
+ <div class="hmap">
+  <div class="hm" id="hm"><img src="map.jpg" width="1089" height="860" alt="Българското царство при Асеневци (1185 – 1241)"></div>
+  <div><div class="mi" id="mi"><div class="t">Карта</div><div class="h">Изберете място</div><p>Лилаво – България при Петър и Асен I; светло лилаво – разширение при Калоян; щриховано – разширение при Иван Асен II; червена линия – границата на Латинската империя (1205).</p></div><div class="ml" id="ml"></div></div>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="kraj" class="rev">
+ <h2><span class="n">IX.</span>Обобщение</h2>
+ <div class="tw"><table>
+  <tr><th>Година</th><th>Събитие</th></tr>
+  <tr><td>1018</td><td>Падане на Първото българско царство под византийска власт</td></tr>
+  <tr><td>1040 – 1041</td><td>Въстание на Петър Делян</td></tr>
+  <tr><td>1072</td><td>Въстание на Георги Войтех</td></tr>
+  <tr><td>1185</td><td>Въстанието на Асен и Петър; Петър е коронясан в Търново</td></tr>
+  <tr><td>1187</td><td>Ловешкият мир</td></tr>
+  <tr><td>1190</td><td>Победата в Тревненския проход</td></tr>
+  <tr><td>1201</td><td>Калоян превзема Варна</td></tr>
+  <tr><td>8 ноември 1204</td><td>Унията с Рим; Калоян е коронясан</td></tr>
+  <tr><td>14 април 1205</td><td>Битката при Адрианопол (Одрин)</td></tr>
+  <tr><td>1211</td><td>Събор срещу богомилите (Бориловият синодик)</td></tr>
+  <tr><td>9 март 1230</td><td>Битката при Клокотница</td></tr>
+  <tr><td>1235</td><td>Възстановяване на патриаршията (Лампсак)</td></tr>
+  <tr><td>1241</td><td>Смъртта на Иван Асен II</td></tr>
+  <tr><td>1277</td><td>Константин Тих Асен загива в битка с Ивайло</td></tr>
+ </table></div>
+ <h3>Основни понятия</h3>
+ <div class="cpt">
+  <button><b>теми</b><span>Натиснете за обяснение</span><em>военно-административни области във Византия</em></button>
+  <button><b>ангария</b><span>Натиснете за обяснение</span><em>безплатен труд за известен период през годината</em></button>
+  <button><b>богомилство</b><span>Натиснете за обяснение</span><em>религиозно учение (ерес), отхвърлящо църквата и властта</em></button>
+  <button><b>сепаратизъм</b><span>Натиснете за обяснение</span><em>стремеж към отделяне на част от държавна територия</em></button>
+  <button><b>уния</b><span>Натиснете за обяснение</span><em>от лат. – съюз, обединение; признаване на върховенството на Рим</em></button>
+  <button><b>примас</b><span>Натиснете за обяснение</span><em>първенец сред духовниците на една страна</em></button>
+  <button><b>регентски съвет</b><span>Натиснете за обяснение</span><em>управлява вместо малолетния владетел</em></button>
+  <button><b>ктитор</b><span>Натиснете за обяснение</span><em>дарител, който издига или изписва храм</em></button>
+ </div>
+ <h3>Кой го е казал?</h3>
+ <div class="quotes">
+  <button class="qt" data-w="Никита Хониат за цар Петър">„Поставил на главата си златна корона и обул на краката си червени сандали.“<span class="who"></span></button>
+  <button class="qt" data-w="цар Калоян в писмо до папа Инокентий III">„…един е бил Петър, втори – Самуил…“<span class="who"></span></button>
+  <button class="qt" data-w="цар Иван Асен II в Търновския надпис">„И цялата земя от Одрин и до Драч превзех…“<span class="who"></span></button>
+  <button class="qt" data-w="охридският архиепископ Теофилакт">Българите са ограбвани „до голо“.<span class="who"></span></button>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="vaprosi" class="rev">
+ <h2><span class="n">X.</span>Въпроси за проверка</h2>
+ <p style="color:var(--soft);font-style:italic">Отговорете устно, после натиснете въпроса, за да видите отговора.</p>
+ <div id="qs"></div>
+ <h3>Още материали (NotebookLM)</h3>
+ <div class="links">
+  <a href="https://notebook.google.com/notebook/c80a3268-6f3a-40b2-93c6-d1443dacc460/artifact/b4092ee4-f2c9-4da8-94ac-aec7b37584eb" target="_blank" rel="noopener">Материал 1<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/c80a3268-6f3a-40b2-93c6-d1443dacc460/artifact/f99c622a-cdd6-4c59-893a-2c6174b4c2bb" target="_blank" rel="noopener">Материал 2<span>Отваря се в NotebookLM</span></a>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<footer>Династията на Асеневци · урок по История и цивилизации</footer>
+</main>
+<div id="lb"><img alt=""></div>
+
+<script>
+{
+let lock=0;
+const Q=[
+["Какви промени настъпват в българските земи след 1018 г.?","Обособени са <i>теми</i>, патриаршията става <i>архиепископия с център Охрид</i>, земите минават у византийци, данъци и ангария."],
+["Кои са въстанията срещу византийската власт преди 1185 г.?","<i>Петър Делян</i> (1040 – 1041) и <i>Георги Войтех</i> (1072)."],
+["Какъв е поводът за въстанието от 1185 г.?","Извънредният данък заради сватбата на <i>Исак II Ангел</i>."],
+["Какво става при откриването на църквата „Св. Димитър“ в Търново?","Василий става архиепископ и коронясва Теодор за <i>цар Петър</i>."],
+["Какво признава Ловешкият мир?","Властта на Асеневци над земите на север от Стара планина с главен град <i>Търново</i>."],
+["Кога и как Калоян сключва унията с Рим?","На <i>8 ноември 1204 г.</i> кардинал Лъв го коронясва, а Василий става <i>примас</i>."],
+["Какво е значението на битката при Одрин (1205)?","Разгромени са рицарите, <i>Балдуин I е пленен</i> – първото голямо поражение на рицарите в Източна Европа."],
+["Как Иван Асен II връща Белград и Браничево?","Чрез брака с <i>Ана-Мария</i>, дъщерята на унгарския крал Андрей II."],
+["Какви са последиците от Клокотница (1230)?","Излаз на <i>три морета</i>, златни монети, Дубровнишката грамота, <i>патриаршия (1235)</i>."],
+["Как завършва управлението на Асеневци?","След малолетни царе и татарски нашествия <i>Константин Тих Асен</i> загива в битка с Ивайло (1277)."]
+];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="qa"><button aria-expanded="false"><span class="num">${i+1}</span><span>${q[0]}</span></button><div class="ans">${q[1]}</div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.cpt button').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+const HINT='Кой го е казал? Натиснете';
+document.querySelectorAll('.qt').forEach(b=>{const w=b.querySelector('.who');w.textContent=HINT;b.addEventListener('click',()=>{const o=b.classList.toggle('open');w.textContent=o?'— '+b.dataset.w:HINT})});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();lock=Date.now()+1200;scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:document.querySelector('nav').offsetHeight+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+// слайдове
+const N=8,stage=document.getElementById('stage'),dots=document.getElementById('dots'),cnt=document.getElementById('cnt');let cur=0;
+stage.innerHTML=Array.from({length:N},(_,i)=>`<img src="k-${i+1}.jpg" alt="Слайд ${i+1}" loading="lazy"${i?'':' class="on"'}>`).join('');
+dots.innerHTML=Array.from({length:N},(_,i)=>`<button aria-label="Слайд ${i+1}"${i?'':' class="on"'}></button>`).join('');
+const imgs=stage.querySelectorAll('img'),db=dots.querySelectorAll('button');
+const go=i=>{cur=(i+N)%N;imgs.forEach((m,k)=>m.classList.toggle('on',k===cur));db.forEach((d,k)=>d.classList.toggle('on',k===cur));cnt.textContent=(cur+1)+' / '+N};
+document.getElementById('prev').addEventListener('click',()=>go(cur-1));
+document.getElementById('next').addEventListener('click',()=>go(cur+1));
+db.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null});
+// карта
+const P=[
+[745,340,'Търново','1185 г.','Столицата на Асеневци. При откриването на църквата „Св. Димитър“ Петър е коронясан за цар. Тук е затворен плененият император Балдуин.'],
+[845,318,'Преслав','1185 г.','Първият удар на въстаниците е към древната столица – знак за приемственост с Първото българско царство.'],
+[935,322,'Варна','1201 г.','Калоян превзема с щурм последната византийска крепост на север от Стара планина и разрушава стените ѝ.'],
+[560,378,'Средец','1194 г.','Асеневци превземат Средец; мощите на св. Иван Рилски са пренесени в Търново.'],
+[335,140,'Белград','1221 г.','Иван Асен II получава Белград и Браничево като зестра от брака с Ана-Мария; по-късно Унгария ги откъсва отново.'],
+[702,457,'Пловдив','1208 г.','Цар Борил търпи поражение от латинците край Пловдив (Филипополис).'],
+[760,475,'Клокотница','9 март 1230 г.','Иван Асен II разгромява Теодор Комнин и го пленява с болярите му.'],
+[845,525,'Адрианопол (Одрин)','14 април 1205 г.','Калоян разгромява рицарите; император Балдуин I е пленен.'],
+[1035,555,'Константинопол','1204 г.','Рицарите от Четвъртия кръстоносен поход превземат града и създават Латинската империя.'],
+[540,620,'Солун','1207 г.','При обсадата на Солун цар Калоян умира внезапно.'],
+[262,527,'Драч','1230 г.','„Цялата земя от Одрин и до Драч превзех…“ – България излиза на Адриатическо море.'],
+[360,545,'Охрид','1018 г.','Център на архиепископията, в която е понижена Българската патриаршия под византийска власт.']];
+const hm=document.getElementById('hm'),mi=document.getElementById('mi'),ml=document.getElementById('ml');
+P.forEach((p,i)=>{const b=document.createElement('button');b.className='pin';b.textContent=i+1;b.style.left=(p[0]/1089*100)+'%';b.style.top=(p[1]/860*100)+'%';b.setAttribute('aria-label',p[2]);b.onclick=()=>sel(i);hm.appendChild(b);
+const c=document.createElement('button');c.textContent=(i+1)+'. '+p[2];c.onclick=()=>sel(i);ml.appendChild(c)});
+const pins=hm.querySelectorAll('.pin'),chips=ml.querySelectorAll('button');
+function sel(i){const p=P[i];mi.innerHTML=`<div class="t">${p[3]}</div><div class="h">${i+1}. ${p[2]}</div><p>${p[4]}</p>`;pins.forEach((x,k)=>x.classList.toggle('on',k===i));chips.forEach((x,k)=>x.classList.toggle('on',k===i))}
+// лупа
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('figure')||t.closest('.stage')||t.closest('.doc'))){lbi.src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&Date.now()>lock){const n=document.getElementById('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}})}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>navObs.observe(s));
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>
