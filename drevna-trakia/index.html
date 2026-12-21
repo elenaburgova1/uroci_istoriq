@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Древна Тракия</title>
+<style>
+:root{color-scheme:light;--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#4a3f33;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{animation:none!important}}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip;background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.28);z-index:0}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--wine);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,233,210,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--wine);color:#fff}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:0 18px 60px}
+h1{font-size:clamp(36px,6.5vw,66px);line-height:1.05;margin:.15em 0;font-weight:normal}
+.orn{color:var(--gold);font-size:26px;letter-spacing:.4em;margin:14px 0}
+.start{display:inline-block;margin-top:18px;padding:12px 26px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;border-radius:30px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,46px);margin:28px 0;box-shadow:0 2px 0 #e6d6b0,0 10px 30px rgba(90,60,20,.1)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:normal;margin:0 0 .6em;text-wrap:balance}
+h2 .n{display:block;font-size:16px;color:var(--wine);font-style:italic;margin-bottom:6px}
+h3{font-size:23px;font-weight:normal;font-style:italic;color:var(--wine);margin:1.4em 0 .5em;clear:both}
+b,strong{color:#000}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}
+.goals{background:#f1e4c3;border-left:4px solid var(--gold);padding:14px 20px;margin-top:18px;border-radius:0 6px 6px 0}
+figure{margin:26px 0}
+figure img{width:100%;height:auto;display:block;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);cursor:zoom-in;border-radius:2px;background:#fff}
+figcaption{font-size:15px;color:var(--soft);text-align:center;font-style:italic;margin-top:10px}
+.big{margin-left:clamp(-60px,-6vw,0px);margin-right:clamp(-60px,-6vw,0px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0;clear:both}
+.card{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card .t{font-size:13px;color:var(--wine);font-style:italic}
+.card .h{font-size:20px;margin:2px 0 6px}
+.card p{margin:0;font-size:16px}
+button{font:inherit;cursor:pointer}
+.stage{position:relative;aspect-ratio:1344/756;background:#111;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;cursor:zoom-in}
+.stage img.on{opacity:1}
+.deck{margin:26px 0;clear:both}
+.deck .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.deck .hd b{font-weight:normal;font-size:20px;font-style:italic;color:var(--wine)}
+.ctr{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.ctr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);background:#fff;color:var(--wine);font-size:20px}
+.ctr button:hover{background:var(--wine);color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots button{width:13px;height:13px;padding:0;border-radius:50%;border:1px solid var(--wine);background:transparent}
+.dots button.on{background:var(--wine)}
+.qa{margin:14px 0;border:1px solid var(--line);border-radius:6px;background:#fff9ea;overflow:hidden;clear:both}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:14px 18px;font-size:17px;color:var(--ink);display:flex;gap:12px;align-items:flex-start;min-height:44px}
+.qa button .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:14px}
+.qa button:after{content:"＋";margin-left:auto;color:var(--wine)}
+.qa.open button:after{content:"－"}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;padding:0 18px 0 58px;font-size:16px;color:#2b2016}
+.qa.open .ans{max-height:500px;padding-bottom:16px}
+.qa .ans i{color:var(--wine)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0}
+.qt{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:18px;text-align:left;font-size:17px;font-style:italic;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.qt .who{font-style:normal;color:var(--wine);margin-top:12px;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{flex:1 1 220px;display:block;padding:16px 18px;border:1.5px solid var(--wine);border-radius:8px;color:var(--wine);text-decoration:none;background:#fff9ea}
+.links a:hover{background:var(--wine);color:#fff}
+.links a span{display:block;font-size:14px;font-style:italic;opacity:.85}
+.top{display:block;text-align:right;font-size:15px;margin-top:20px;clear:both}.top a{color:var(--wine)}
+.rev{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;box-shadow:0 0 40px #000}
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:10px 0 40px}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#2a1a10}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%,rgba(20,12,6,.25) 45%,rgba(20,12,6,.9) 100%)}
+.hero .box{position:relative;z-index:1;padding:0 20px clamp(26px,5vw,56px);max-width:960px}
+.hero .k{color:#f6e3b4;text-shadow:0 1px 6px #000;font-size:16px}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{color:#f3e6c8;text-shadow:0 1px 8px #000;font-size:19px;font-style:italic;max-width:680px;margin:10px auto 0}
+.hero .orn{color:#d9b36a}
+.hero .start{color:#fff;border-color:#f0d9a0}.hero .start:hover{background:#f0d9a0;color:#2a1a10}
+.hero .cap{position:absolute;z-index:1;right:12px;top:10px;font-size:13px;font-style:italic;color:#f3e6c8;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:12px;max-width:70%}
+.hero .who{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hero .who span{font-size:14px;border:1px solid rgba(240,217,160,.6);border-radius:16px;padding:3px 12px;color:#f3e6c8}
+figure.side{float:right;width:min(40%,320px);margin:4px 0 16px 24px}
+figure.side.l{float:left;margin:4px 24px 16px 0}
+section:after{content:"";display:block;clear:both}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:22px 0;clear:both;align-items:start}
+.pair figure{margin:0}.pair img{height:auto;width:100%}
+.doc{clear:both;background:#efe2bf;border:1px solid #cdb37a;border-radius:6px;padding:22px clamp(16px,3vw,30px);margin:28px 0;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.doc .dh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.doc .dh img{width:72px;height:88px;object-fit:cover;border-radius:50%/42%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none;cursor:zoom-in;background:#fff}
+.doc .lbl{display:block;font-size:13px;color:var(--wine);font-style:italic}
+.doc .dh b{display:block;font-size:21px;font-weight:normal;line-height:1.25}
+.doc .who2{font-size:15px;color:var(--soft)}
+.doc blockquote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--wine);font-size:17px;line-height:1.7;font-style:italic}
+.doc .src{text-align:right;font-size:14px;font-style:italic;color:var(--soft);margin:8px 0 14px}
+.doc .qh{font-weight:bold;margin:0 0 4px}
+.doc .qa{background:#fbf5e3}
+.tw{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;background:#fff9ea}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+th{background:#efe2bf;font-weight:normal;color:var(--wine);font-style:italic}
+td:first-child{font-weight:bold;width:24%}
+.cpt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:18px 0}
+.cpt button{text-align:left;background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:14px 16px;color:var(--ink);min-height:44px}
+.cpt button b{display:block;color:var(--wine);font-weight:normal;font-size:19px}
+.cpt button span{display:block;font-size:15px;color:var(--soft);font-style:italic}
+.cpt button em{display:none;font-style:normal;font-size:16px;margin-top:6px}
+.cpt button.open em{display:block}.cpt button.open span{display:none}
+/* интерактивна карта */
+.hmap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start;margin:22px 0;clear:both}
+.hm{position:relative;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);background:#fff}
+.hm img{display:block;width:100%;height:auto}
+.pin{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;border:2px solid #fff;background:var(--wine);color:#fff;font-size:14px;padding:0;box-shadow:0 2px 6px rgba(0,0,0,.45);display:grid;place-items:center}
+.pin:hover,.pin.on{background:#c48a1a;transform:translate(-50%,-50%) scale(1.15)}
+.pin.on{animation:pulse 1.2s infinite}@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(196,138,26,.35)}}
+.mi{background:#fff9ea;border:1px solid var(--line);border-left:4px solid var(--wine);border-radius:6px;padding:16px 18px;min-height:200px}
+.mi .t{font-size:13px;color:var(--wine);font-style:italic}
+.mi .h{font-size:22px;margin:2px 0 8px}
+.mi p{margin:0;font-size:16px}
+.ml{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ml button{font-size:14px;border:1px solid var(--line);background:#fff;border-radius:14px;padding:4px 10px;color:var(--soft)}
+.ml button.on{background:var(--wine);color:#fff;border-color:var(--wine)}
+.tl{position:relative;margin:24px 0;padding-left:28px;clear:both}
+.tl:before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--gold)}
+.tl div{position:relative;margin:0 0 14px}
+.tl div:before{content:"";position:absolute;left:-25px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--wine);border:2px solid #fff;box-shadow:0 0 0 1px var(--gold)}
+.tl b{color:var(--wine)}
+@media(max-width:700px){body{font-size:17px}figure.side,figure.side.l{float:none;width:100%;max-width:360px;margin:16px auto}.big{margin:20px 0}section{padding:20px 16px}.hmap{grid-template-columns:1fr}.pin{width:26px;height:26px;font-size:12px}}
+</style>
+<style>.pyr{margin:24px auto;max-width:620px;display:flex;flex-direction:column;align-items:center;gap:6px}.pyr button{border:0;color:#fff;padding:12px 16px;text-align:center;font-size:17px;border-radius:4px;min-height:48px}.pyr button small{display:none;font-size:15px;font-style:italic;margin-top:4px}.pyr button.open small{display:block}.pyr .l1{width:30%;background:#7a1f1f}.pyr .l2{width:50%;background:#8a6a2a}.pyr .l3{width:70%;background:#4a5a3a}.pyr .l4{width:85%;background:#4a3f33}.pyr .l5{width:100%;background:#2e2a26}.pyr p{font-size:15px;color:var(--soft);font-style:italic;text-align:center;margin:6px 0 0}</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="top" class="hero">
+ <img src="s27_3e07ee.jpg" alt="Колесници – стенопис от Казанлъшката гробница, III в. пр. Хр." style="object-position:50% 40%">
+ <span class="cap">Колесници – стенопис от Казанлъшката гробница, III в. пр. Хр.</span>
+ <div class="box">
+  <div class="k">История и цивилизации</div>
+  <h1>Древна Тракия</h1>
+  <div class="k" style="font-size:18px;font-style:italic;margin-top:6px">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="orn">✦ ✦ ✦</div>
+  <p>Траките, Одриското царство и тракийската култура</p>
+  <div class="who"><span>Орфей</span><span>Терес</span><span>Ситалк</span><span>Котис I</span><span>Севт III</span><span>Залмоксис</span></div>
+  <a class="start" href="#vavedenie">Започваме ↓</a>
+ </div>
+</header>
+<nav><div class="in" id="nav"><a href="#vavedenie">Въведение</a><a href="#svetat">Светът на траките</a><a href="#elini">Траки и елини</a><a href="#obshtestvo">Обществото</a><a href="#odrisi">Одриското царство</a><a href="#torevtika">Съкровищата</a><a href="#bogove">Богове и гробници</a><a href="#orfei">Орфей</a><a href="#kraj">Обобщение</a><a href="#vaprosi">Въпроси</a></div></nav>
+<main>
+<section id="vavedenie" class="rev">
+ <h2><span class="n">I.</span>Въведение</h2>
+
+ <figure class="side"><img src="s05_abfa85.jpg" width="948" height="684" alt="Орфей свири сред тракийци – старогръцка ваза, V – IV в. пр. Хр." loading="lazy"><figcaption>Орфей свири сред тракийци – старогръцка ваза, V – IV в. пр. Хр.</figcaption></figure>
+ <p>Когато стане дума за траките, първо се сещаме за <b>Орфей</b> от Родопите – невероятния музикант, чиито песни омайвали хора, животни и дори камъни; за <b>Дионис</b> – бога на виното и веселието, роден според митовете в Тракия; за <b>Спартак</b> – най-великия гладиатор, тракиец, който вдигнал въстание на робите в Древен Рим.</p>
+ <p>Но кои са траките всъщност? Нека започнем отначало.</p>
+ <div class="goals"><p><b>След урока ще можете да:</b></p><ul>
+  <li><b>Опишете</b> земите и племената на траките и връзките им с елините.</li>
+  <li><b>Обясните</b> устройството на тракийското общество и ролята на царя.</li>
+  <li><b>Проследите</b> историята на Одриското царство – от Терес до Севт III.</li>
+  <li><b>Разгледате</b> тракийската култура – съкровищата, боговете, гробниците и орфизма.</li>
+ </ul></div>
+ <figure class="big"><img src="s04_262959.jpg" width="1500" height="291" alt="Основните периоди в историята на Древна Тракия (VIII в. пр. Хр. – II в. сл. Хр.)" loading="lazy"><figcaption>Основните периоди в историята на Древна Тракия (VIII в. пр. Хр. – II в. сл. Хр.)</figcaption></figure>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="svetat" class="rev">
+ <h2><span class="n">II.</span>Светът на траките</h2>
+
+ <figure class="side"><img src="s07_e6031c.jpg" width="632" height="600" alt="Тракийски аристократ – Летнишкото съкровище, IV в. пр. Хр." loading="lazy"><figcaption>Тракийски аристократ – Летнишкото съкровище, IV в. пр. Хр.</figcaption></figure>
+ <ul><li>Траките са сред <b>най-древните народи на Европа</b>. Нямат своя писменост – знаем за тях от гръцки и римски автори и от археологията.</li><li>Изучава ги <b>тракологията</b> – интердисциплинарна наука, която тълкува свидетелствата на античните автори и запазените артефакти.</li><li>Населяват югоизточната част на Балканския полуостров и Северозападна Мала Азия: на север – до Днепър и Днестър, на запад – до р. Вардар, на юг – до Егейско и Мраморно море.</li><li>Съседи: на север – скитите, на запад – илирите, на юг – елините. Тракийският етнос се формира през III – II хил. пр. Хр.</li></ul>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Херодот за траките</b><span class="who2">Херодот, „бащата на историята“, V в. пр. Хр.</span></div></div><blockquote>„Тракийският народ е най-многобройният от всички народи след индийския. Ако той се управляваше от един човек и беше единодушен под него, той би бил непобедим и много по-силен от всички народи… Във всяка отделна племенна област те носят отделно име, но нравите и обичаите им са едни и същи.“</blockquote><p class="src">Херодот, „История“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Защо според Херодот траките не са „непобедими“?</span></button><div class="ans">защото са разделени на много племена и не се управляват от един владетел</div></div></div>
+ <h3>Тракийските племена</h3>
+ <figure class="side l"><img src="s08_53eba4.jpg" width="838" height="571" alt="Тракийският конник – оброчна плочка" loading="lazy"><figcaption>Тракийският конник – оброчна плочка</figcaption></figure>
+ <p>Известни са имената на около <b>80 тракийски племена</b>:</p>
+ <ul><li><b>Гети</b> – в Добруджа; през IV в. пр. Хр. побеждават Лизимах.</li><li><b>Трибали</b> – в западната част на Дунавската равнина; отбраняват се срещу самия Александър Велики.</li><li><b>Беси</b> – в Родопите, родината на Орфей.</li><li><b>Меди и едони</b> – между Струма и Вардар.</li><li><b>Одриси</b> – в югоизточните части на полуострова.</li></ul>
+ <h3>Карта: одриската държава</h3>
+ <div class="hmap"><div class="hm" id="hm1"><img src="s10_1fd4de.jpg" width="990" height="756" alt="Карта"></div><div><div class="mi" id="hm1i"><div class="t">Карта</div><div class="h">Изберете място</div><p>Одриската държава – племена, тракийски градове и елински колонии. Натиснете номерата.</p></div><div class="ml" id="hm1l"></div></div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Кои колонии се намират по днешното българско крайбрежие?</span></button><div class="ans">Бизоне (Каварна), Дионисополис (Балчик), Одесос (Варна), Месамбрия (Несебър), Анхиало (Поморие), Аполония (Созопол).</div></div>
+ <h3>Земята на траките</h3>
+ <figure class="side"><img src="s11_d108e1.jpg" width="1031" height="1373" alt="Златото на Тракия – Вълчитрънското съкровище, XIV – XII в. пр. Хр." loading="lazy"><figcaption>Златото на Тракия – Вълчитрънското съкровище, XIV – XII в. пр. Хр.</figcaption></figure>
+ <ul><li>Древна Тракия се слави като плодородна земя – зърнени култури, плодове, лозя.</li><li>В планините развъждат много коне – за работа и за прочутата си конница.</li><li>Земите са богати на сребро, мед и злато.</li><li>През тях минават важни търговски пътища – затова елините основават колонии (VII – VI в. пр. Хр.), които купуват земеделски продукти и продават зехтин и занаятчийски стоки.</li></ul>
+ <h3>Най-ранните свидетелства</h3>
+ <figure class="side l"><img src="s12_4f283c.jpg" width="826" height="756" alt="Одисей и Диомед отвеждат конете на цар Резос – елински съд, IV в. пр. Хр." loading="lazy"><figcaption>Одисей и Диомед отвеждат конете на цар Резос – елински съд, IV в. пр. Хр.</figcaption></figure>
+ <p>Първите сведения са от времето на <b>Троянската война</b>: водени от легендарния цар <b>Резос</b>, траките са съюзници на троянците. Омир в „Илиада“ ги нарича „конелюбивите траки“ – конете на Резос били „по-бели от сняг и бързобеги като вихър“.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво показва описанието на Омир за богатството на тракийските владетели?</span></button><div class="ans">Златните доспехи, колесницата и прочутите коне на Резос показват <i>голямо богатство и власт</i>.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="elini" class="rev">
+ <h2><span class="n">III.</span>Траки и елини</h2>
+
+ <figure class="side"><img src="s13_0d7e59.jpg" width="424" height="756" alt="Тракийски воин (пелтаст) върху атически съд" loading="lazy"><figcaption>Тракийски воин (пелтаст) върху атически съд</figcaption></figure>
+ <ul><li>След Троянската война траките господстват над моретата (<b>таласократия</b>) близо век, но губят това господство пред елинските мореплаватели.</li><li>През VII – VI в. пр. Хр. елините създават колонии по Черноморското крайбрежие; споровете с местното население водят до конфликти.</li><li>С времето контактите благоприятстват търговския и културния обмен – двете общности заимстват взаимно елементи в културата и религията си.</li><li>Контактите с Елада ускоряват създаването на тракийски държави; мнозина знатни траки получават гражданство в колониите.</li></ul>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="obshtestvo" class="rev">
+ <h2><span class="n">IV.</span>Тракийският владетел и обществото</h2>
+
+ <figure class="side"><img src="s15_45658d.jpg" width="1069" height="1033" alt="Схема на тракийското общество" loading="lazy"><figcaption>Схема на тракийското общество</figcaption></figure>
+ <ul><li>Основата на обществото са <b>свободните</b> земеделци, животновъди и занаятчии, които живеят в общини и плащат налози.</li><li>С развитието на държавите част от населението става „<b>царски</b>“ хора – в рудниците, на строежите или като прислуга; други попадат в робство.</li><li>Начело стои <b>царят</b>. Властта се предава от баща на син; понякога царят избира съуправители за граничните области.</li><li>Царят е <b>главнокомандващ</b>, стои начело на <b>съдебната</b> власт и е <b>върховен жрец</b>.</li><li>Той разчита на <b>аристокрацията</b> – командири, лична охрана, данъци, строежи, търговски пътища.</li></ul>
+ <div class="pyr">
+  <button class="l1">Цар<small>главнокомандващ, съдия и върховен жрец</small></button>
+  <button class="l2">Аристокрация<small>командири, охрана, събира данъците</small></button>
+  <button class="l3">Свободни общинници<small>земеделци, животновъди, занаятчии</small></button>
+  <button class="l4">„Царски“ хора<small>в рудниците, на строежите, прислуга</small></button>
+  <button class="l5">Роби<small>най-ниско в обществото</small></button>
+  <p>Натиснете всяко ниво.</p>
+ </div>
+ <h3>Царският син</h3>
+ <figure class="side l"><img src="s16_efffed.jpg" width="1158" height="912" alt="„Царски син“ – апликация от Летнишкото съкровище, IV в. пр. Хр." loading="lazy"><figcaption>„Царски син“ – апликация от Летнишкото съкровище, IV в. пр. Хр.</figcaption></figure>
+ <p>Тракийските престолонаследници били предавани на наставници и жреци вероятно на 14 години. През първата година получавали първата си ризница и две копия. Вдигнатите на темето коси са характерни за воините благородници – за тази прическа свидетелства още Омир. За девет години царският син се превръщал в опитен <b>ловец, воин и жрец</b>, посветен в тайните на безсмъртието.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>За колко години царският син става ловец, воин и жрец?</span></button><div class="ans">За <i>девет години</i> под напътствията на учителите си.</div></div>
+ <h3>Армията на траките</h3>
+ <div class="pair"><figure><img src="s17_997d4d.jpg" width="1200" height="800" alt="Тракийски пелтасти в бой – съвременна илюстрация" loading="lazy"><figcaption>Тракийски пелтасти в бой – съвременна илюстрация</figcaption></figure><figure><img src="s18_32f7c2.jpg" width="686" height="935" alt="Тракийски конници – съвременна илюстрация (А. Макбрайд)" loading="lazy"><figcaption>Тракийски конници – съвременна илюстрация (А. Макбрайд)</figcaption></figure></div>
+ <p>Траките са отлични воини и често са наемани от съседите си. Основата е леката пехота – <b>пелтастите</b>, с копия, кама и лек щит. Аристократите формират <b>тежката конница</b>. Армията на Ситалк достига <b>150 хил. души</b>, една трета от тях – конница (Тукидид).</p>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="odrisi" class="rev">
+ <h2><span class="n">V.</span>Одриското царство</h2>
+
+ <h3>Терес</h3>
+ <figure class="side"><img src="s19_0c8553.jpg" width="1171" height="1000" alt="Златната маска, свързвана с цар Терес, и нейният откривател проф. Георги Китов (2004 г.)" loading="lazy"><figcaption>Златната маска, свързвана с цар Терес, и нейният откривател проф. Георги Китов (2004 г.)</figcaption></figure>
+ <p>Най-мощната и добре документирана тракийска държава е <b>Одриското царство</b> – по Марица и Тунджа и крайбрежието на Черно и Егейско море. По време на Гръко-персийските войни цар <b>Терес</b> разширява владенията си до Стара планина и Дунавската делта, сключва мир със скитите и подчинява тините – чак до Босфора.</p>
+ <h3>Ситалк – апогеят (445 – 424 г. пр. Хр.)</h3>
+ <figure class="side l"><img src="s21_b48afa.jpg" width="1117" height="1000" alt="Тракийски конник с копие – Летнишкото съкровище, IV в. пр. Хр." loading="lazy"><figcaption>Тракийски конник с копие – Летнишкото съкровище, IV в. пр. Хр.</figcaption></figure>
+ <p>Синът на Терес, <b>Ситалк</b>, довежда държавата до апогей. Подкрепя Атина в Пелопонеската война срещу македонския цар Пердикас. Води войни на запад и загива в битка с трибалите.</p>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Из историята на Одриското царство</b><span class="who2">Тукидид, V в. пр. Хр.</span></div></div><blockquote>„Терес бил първият могъщ цар на одрисите… тракийският цар, одрисецът Ситалк, син на Терес, потеглил на поход срещу Пердикас… повикал под оръжие най-напред живеещите между Хемус (Стара планина) и Родопите тракийци… после гетите отвъд Хемус… Гетите… всичките са конни стрелци… Пределите на царството му достигали до реката Стримон (Струма)… От държавите в Европа… това царство е най-голямо по размера на своите приходи и другите си богатства… Цялата му войска достигнала на брой не по-малко от 150 хиляди души… една трета била конница.“</blockquote><p class="src">Тукидид, „История на Пелопонеската война“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Опишете владенията на Одриското царство при Ситалк.</span></button><div class="ans">от Стара планина и Родопите до морето, гетите отвъд Хемус, до р. Струма</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Какво показват независимите планински племена?</span></button><div class="ans">царството не е единно – някои племена не се подчиняват на одриския цар</div></div></div>
+ <h3>Севт I и Котис I</h3>
+ <figure class="side"><img src="s23_64973e.jpg" width="402" height="366" alt="Сребърна монета на цар Котис I" loading="lazy"><figcaption>Сребърна монета на цар Котис I</figcaption></figure>
+ <ul><li><b>Севт I</b> (424 – 405 г. пр. Хр.) се жени за сестрата на македонския цар и увеличава данъците; губи властта над гетите.</li><li><b>Котис I</b> (ок. 383 – 359 г. пр. Хр.) се опитва да контролира Дарданелите → война с Атина. Умел дипломат – съюз с Филип II. Убит е от наемни убийци, изпратени от Атина.</li><li>След смъртта му държавата се разпада и е покорена от Филип II.</li></ul>
+ <figure class="big"><img src="s24_dd0ff0.jpg" width="1043" height="817" alt="Одриското царство при Котис I – градове и светилища" loading="lazy"><figcaption>Одриското царство при Котис I – градове и светилища</figcaption></figure>
+ <h3>Севт III и Севтополис</h3>
+ <div class="pair"><figure><img src="s02_2665e1.jpg" width="508" height="652" alt="Бронзовата глава на Севт III – Голяма Косматка" loading="lazy"><figcaption>Бронзовата глава на Севт III – Голяма Косматка</figcaption></figure><figure><img src="s25_99b856.jpg" width="1200" height="900" alt="Златният дъбов венец от гробницата на Севт III" loading="lazy"><figcaption>Златният дъбов венец от гробницата на Севт III</figcaption></figure></div>
+ <p>След разпадането на империята на Александър одрисите преживяват нов разцвет при цар <b>Севт III</b> (330 – 311 г. пр. Хр.). Резиденцията му <b>Севтополис</b> днес е под водите на язовир „Копринка“. Прочут е некрополът в „<b>Долината на тракийските царе</b>“. През 2004 г. Георги Китов открива в могилата <b>Голяма Косматка</b> край Шипка гробницата на Севт III с бронзовата глава на царя и златен венец.</p>
+ <div class="pair"><figure><img src="s26_5e2f1a.jpg" width="707" height="1000" alt="Коридорът на гробницата в Голяма Косматка" loading="lazy"><figcaption>Коридорът на гробницата в Голяма Косматка</figcaption></figure><figure><img src="s26_4408e1.jpg" width="667" height="1000" alt="Златен венец с фигура на Нике, IV в. пр. Хр." loading="lazy"><figcaption>Златен венец с фигура на Нике, IV в. пр. Хр.</figcaption></figure></div>
+ <h3>Упадъкът</h3>
+ <p>През средата на III в. пр. Хр. нахлуват <b>келтите</b> и създават държава със столица Тиле. Траките защитават независимостта си, но Рим постепенно ги завладява – окончателно през <b>45 – 46 г. сл. Хр.</b></p>
+ <figure class="big"><img src="s28_6d7c47.jpg" width="1500" height="276" alt="Линия на времето на Одриското царство" loading="lazy"><figcaption>Линия на времето на Одриското царство</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо в Древна Тракия не се създава единна централизирана държава?</span></button><div class="ans">Траките са разделени на много племена; някои остават независими, а съседите (Македония, келтите, Рим) не позволяват обединението.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="torevtika" class="rev">
+ <h2><span class="n">VI.</span>Бит и торевтика – съкровищата на траките</h2>
+
+ <p>Тракийската култура е <b>безписмена</b> – знаем за нея от извори и археология. Траките отглеждат ечемик, пшеница, лимец, коноп и лен; добиват мед, злато, по-късно желязо; изнасят зърно, вино, кожи, дървесина и ценени коне.</p>
+ <p><b>Торевтиката</b> е художествена обработка на метали. Златото и среброто означават власт, богатство и връзка с боговете.</p>
+ <figure class="big"><img src="s06_4a95aa.jpg" width="1200" height="798" alt="Панагюрското златно съкровище – царски ритуален сервиз, IV – III в. пр. Хр." loading="lazy"><figcaption>Панагюрското златно съкровище – царски ритуален сервиз, IV – III в. пр. Хр.</figcaption></figure>
+ <div class="tw"><table><tr><th>Съкровище</th><th>Време</th><th>Какво съдържа</th></tr><tr><td>Вълчитрън</td><td>XIV – XII в. пр. Хр.</td><td>13 златни съда, над 12 кг</td></tr><tr><td>Рогозен</td><td>V – IV в. пр. Хр.</td><td>165 сребърни съда; имена на Котис I и Керсеблепт</td></tr><tr><td>Панагюрище</td><td>IV – III в. пр. Хр.</td><td>царски сервиз – над 6 кг злато</td></tr><tr><td>Летница</td><td>IV в. пр. Хр.</td><td>сребърни апликации – конник, „царски син“</td></tr><tr><td>Башова могила</td><td>V – IV в. пр. Хр.</td><td>сребърен съд със състезание с колесници</td></tr></table></div>
+ <div class="pair"><figure><img src="s10_a20a71.jpg" width="900" height="600" alt="Рогозенското сребърно съкровище" loading="lazy"><figcaption>Рогозенското сребърно съкровище</figcaption></figure><figure><img src="s11_68b990.jpg" width="741" height="1000" alt="Кана с богиня – Рогозен" loading="lazy"><figcaption>Кана с богиня – Рогозен</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво е ритон и какво – фиала?</span></button><div class="ans">Ритонът е <i>съд за вино</i>, фиалата – <i>чаша за възлияние</i>.</div></div>
+ <h3>Аристокрацията: лов, пир, война</h3>
+ <figure class="big"><img src="s12_7ba715.jpg" width="1200" height="562" alt="Лов на глиган – стенопис от Александровската гробница, IV в. пр. Хр." loading="lazy"><figcaption>Лов на глиган – стенопис от Александровската гробница, IV в. пр. Хр.</figcaption></figure>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Пир у Севт II</b><span class="who2">Ксенофонт, „Анабазис“</span></div></div><blockquote>„Най-знатните от присъстващите траки насядали в кръг да обядват… Севт взел хлебните пити, разчупил ги на парчета и ги подхвърлял между гостите… имало обичай, щото всеки път, когато Севт канел на обяд, поканените да му поднасят дарове… дошъл трак, който водел бял кон. Той взел рог, напълнен с вино, и рекъл: „Пия наздравица за тебе, Севте, и ти подарявам тоя кон…““</blockquote><p class="src">Ксенофонт, края на V – началото на IV в. пр. Хр.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Защо пирът е общуване между царя и знатните?</span></button><div class="ans">царят храни и дарява гостите си, а те му поднасят дарове – така се скрепява връзката между тях</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Как е показана ролята на царя като хранител?</span></button><div class="ans">той сам разчупва хляба и го раздава на гостите</div></div></div>
+ <div class="pair"><figure><img src="s16_9e7e9e.jpg" width="411" height="495" alt="Бронзов тракийски шлем" loading="lazy"><figcaption>Бронзов тракийски шлем</figcaption></figure><figure><img src="s16_cf6d07.jpg" width="462" height="804" alt="Наколенник – Могиланска могила, Враца" loading="lazy"><figcaption>Наколенник – Могиланска могила, Враца</figcaption></figure></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="bogove" class="rev">
+ <h2><span class="n">VII.</span>Богове, гробници и безсмъртие</h2>
+
+ <div class="pair"><figure><img src="s19_9e9017.jpg" width="750" height="1000" alt="Великата богиня майка – релеф" loading="lazy"><figcaption>Великата богиня майка – релеф</figcaption></figure><figure><img src="s19_53eba4.jpg" width="838" height="571" alt="Тракийският конник – релеф" loading="lazy"><figcaption>Тракийският конник – релеф</figcaption></figure></div>
+ <p>Боговете на траките нямат точни имена – името е свещено. Античните автори ги наричат с имената на своите богове. Херодот пише, че траките почитат <b>Арес, Дионис и Артемида</b>, а царете – <b>Хермес</b>.</p>
+ <div class="tw"><table><tr><th>Бог</th><th>Какво знаем</th><th>Гръцко съответствие</th></tr><tr><td>Дионис (Сабазий)</td><td>„Великия“; змия и орел</td><td>Дионис</td></tr><tr><td>Велика богиня майка</td><td>Бендида, Котито – Майката Земя</td><td>Артемида</td></tr><tr><td>Хермес</td><td>царско божество; водач на душите</td><td>Хермес</td></tr><tr><td>Тракийски конник</td><td>героят ловец; царят като бог</td><td>герой</td></tr></table></div>
+ <div class="pair"><figure><img src="s20_104ddc.jpg" width="970" height="905" alt="Перперикон – най-голямото скално светилище на Балканите" loading="lazy"><figcaption>Перперикон – най-голямото скално светилище на Балканите</figcaption></figure><figure><img src="s21_3a9f84.jpg" width="766" height="704" alt="Пръстенът от Езерово – тракийски текст с гръцки букви, V в. пр. Хр." loading="lazy"><figcaption>Пръстенът от Езерово – тракийски текст с гръцки букви, V в. пр. Хр.</figcaption></figure></div>
+ <h3>Могили и гробници</h3>
+ <p>Траките вярват силно в <b>живота след смъртта</b>. Над кладата или каменната гробница издигат могила и оставят скъпи дарове – дори колесницата и конете на владетеля.</p>
+ <div class="tw"><table><tr><th>Гробница</th><th>Време</th><th>Какво е важното</th></tr><tr><td>Казанлъшка</td><td>ок. 260 – 250 г. пр. Хр.</td><td>открита 1944 г.; царската двойка на трапезата; ЮНЕСКО</td></tr><tr><td>Свещари</td><td>III в. пр. Хр.</td><td>10 кариатиди; героизация на владетеля; ЮНЕСКО</td></tr><tr><td>Александрово</td><td>IV в. пр. Хр.</td><td>ловни сцени в купола</td></tr><tr><td>Голяма Косматка</td><td>IV в. пр. Хр.</td><td>гробницата на Севт III</td></tr></table></div>
+ <figure class="big"><img src="s27_f2782c.jpg" width="1460" height="1470" alt="Куполът на Казанлъшката гробница" loading="lazy"><figcaption>Куполът на Казанлъшката гробница</figcaption></figure>
+ <div class="pair"><figure><img src="s22_bd3b2f.jpg" width="1033" height="943" alt="Царското семейство на трапезата – Казанлъшката гробница" loading="lazy"><figcaption>Царското семейство на трапезата – Казанлъшката гробница</figcaption></figure><figure><img src="s25_88f468.jpg" width="991" height="726" alt="Свещарската гробница – погребалната камера с кариатидите" loading="lazy"><figcaption>Свещарската гробница – погребалната камера с кариатидите</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Обърнете внимание на жеста на ръцете на царската двойка. Какво подсказва той?</span></button><div class="ans">Сбогуване и обич – царицата и царят се държат за ръцете; символ на връзката им след смъртта.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="orfei" class="rev">
+ <h2><span class="n">VIII.</span>Орфей и Залмоксис</h2>
+
+ <figure class="side"><img src="s02_311cf4.jpg" width="1200" height="951" alt="Орфей пред Хадес и Персефона – Шарл Жаксон, 1865 г." loading="lazy"><figcaption>Орфей пред Хадес и Персефона – Шарл Жаксон, 1865 г.</figcaption></figure>
+ <ul><li><b>Орфей</b> – тракийски цар, певец и посветен в мистериите; син на Аполон (и на цар Ойагър).</li><li>С лирата си омагьосва живата и мъртвата природа.</li><li>Слиза при Хадес за <b>Евридика</b>, но се обръща и я губи.</li><li>Разкъсан е от менадите; учи траките на тайните обреди.</li></ul>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Херодот за Залмоксис</b><span class="who2">Херодот, „История“, книга 4</span></div></div><blockquote>„Гетите, които се обезсмъртявали… били най-храбри и справедливи измежду траките… В залата за мъже Залмоксис приемал първенците, угощавайки ги, и ги учел, че нито той, нито сътрапезниците му, нито потомците им ще умрат някога… поръчал да му направят подземно жилище… изчезнал за траките и слязъл долу… където прекарал три години… На четвъртата година той се явил отново на траките и така те се убедили в нещата, за които говорел Залмоксис.“</blockquote><p class="src">Херодот, V в. пр. Хр.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Кои са учениците на Залмоксис? Къде ги събира?</span></button><div class="ans">първенците на гетите – в залата за мъже, на угощение</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Какво значат оттеглянето от света и завръщането?</span></button><div class="ans">смърт и възкресение – доказателство за безсмъртието</div></div></div>
+ <p style="font-style:italic;color:var(--wine)">Орфей + Залмоксис = образът на тракийския цар жрец.</p>
+ <figure class="big"><img src="s35_2bb88d.jpg" width="1024" height="626" alt="Нестинарски танц – Странджа, ЮНЕСКО (2009)" loading="lazy"><figcaption>Нестинарски танц – Странджа, ЮНЕСКО (2009)</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Как нестинарството се свързва с тракийските култове?</span></button><div class="ans">С култа към <i>Слънцето и огъня</i> – наследство от древните траки.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="kraj" class="rev">
+ <h2><span class="n">IX.</span>Обобщение</h2>
+ <div class="tw"><table><tr><th>Година</th><th>Събитие</th></tr><tr><td>XIV – XII в. пр. Хр.</td><td>Вълчитрънското съкровище</td></tr><tr><td>XIII в. пр. Хр.</td><td>Троянската война – цар Резос</td></tr><tr><td>VII – VI в. пр. Хр.</td><td>елински колонии по Черноморието</td></tr><tr><td>499 – 449 г. пр. Хр.</td><td>Терес разширява владенията си</td></tr><tr><td>445 – 424 г. пр. Хр.</td><td>Ситалк – апогей на Одриското царство</td></tr><tr><td>424 – 405 г. пр. Хр.</td><td>Севт I</td></tr><tr><td>ок. 383 – 359 г. пр. Хр.</td><td>Котис I</td></tr><tr><td>330 – 311 г. пр. Хр.</td><td>Севт III – Севтополис</td></tr><tr><td>сер. III в. пр. Хр.</td><td>нашествие на келтите – държавата Тиле</td></tr><tr><td>45 – 46 г. сл. Хр.</td><td>Рим завладява тракийските земи</td></tr></table></div>
+ <h3>Основни понятия</h3>
+ <div class="cpt"><button><b>тракология</b><span>Натиснете за обяснение</span><em>наука, която изучава траките чрез извори и археология</em></button><button><b>таласократия</b><span>Натиснете за обяснение</span><em>господство над моретата</em></button><button><b>пелтаст</b><span>Натиснете за обяснение</span><em>тракийски лек пехотинец с копия и лек щит</em></button><button><b>торевтика</b><span>Натиснете за обяснение</span><em>художествена обработка на метали</em></button><button><b>ритон</b><span>Натиснете за обяснение</span><em>съд за вино, често във форма на животинска глава</em></button><button><b>фиала</b><span>Натиснете за обяснение</span><em>плитка чаша за възлияние</em></button><button><b>орфизъм</b><span>Натиснете за обяснение</span><em>учение за безсмъртието, свързано с Орфей</em></button><button><b>могила</b><span>Натиснете за обяснение</span><em>насип от пръст над гробница</em></button></div>
+ <h3>Кой го е казал?</h3>
+ <div class="quotes"><button class="qt" data-w="Херодот">„Тракийският народ е най-многобройният от всички народи след индийския.“<span class="who"></span></button><button class="qt" data-w="Омир, „Илиада“">„Конелюбивите траки.“<span class="who"></span></button><button class="qt" data-w="тракиец на пира у Севт – Ксенофонт">„Пия наздравица за тебе, Севте, и ти подарявам тоя кон.“<span class="who"></span></button><button class="qt" data-w="Тукидид за царството на Ситалк">„От държавите в Европа това царство е най-голямо по размера на своите приходи.“<span class="who"></span></button></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="vaprosi" class="rev">
+ <h2><span class="n">X.</span>Въпроси за проверка</h2>
+ <p style="color:var(--soft);font-style:italic">Отговорете устно, после натиснете въпроса, за да видите отговора.</p>
+ <div id="qs"></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<footer>Древна Тракия · урок по История и цивилизации · Елена Бургова, ЕГ „Пловдив“</footer>
+</main>
+<div id="lb"><img alt=""></div>
+
+<script>
+{
+let lock=0;
+const Q=[["Откъде знаем за траките?", "От <i>гръцки и римски автори</i> и от <i>археологията</i> – траките нямат писменост."], ["Кои са съседите на траките?", "Скитите на север, илирите на запад, елините на юг."], ["Какви са правомощията на тракийския цар?", "Главнокомандващ, върховен съдия и <i>върховен жрец</i>."], ["Кой е първият могъщ цар на одрисите?", "<i>Терес</i>."], ["Кога Одриското царство достига апогей?", "При <i>Ситалк</i> (445 – 424 г. пр. Хр.) – армия от 150 хил. души."], ["Къде е резиденцията на Севт III?", "<i>Севтополис</i> – днес под водите на язовир „Копринка“."], ["Кои са най-известните тракийски съкровища?", "Вълчитрън, Рогозен, Панагюрище, Летница."], ["Кои тракийски гробници са в списъка на ЮНЕСКО?", "Казанлъшката и Свещарската."], ["Кой е Залмоксис?", "Богочовек, който учи гетите на <i>безсмъртие</i>."], ["Кога Рим завладява окончателно Тракия?", "През <i>45 – 46 г. сл. Хр.</i>"]];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="qa"><button aria-expanded="false"><span class="num">${i+1}</span><span>${q[0]}</span></button><div class="ans">${q[1]}</div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.cpt button,.pyr button').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+const HINT='Кой го е казал? Натиснете';
+document.querySelectorAll('.qt').forEach(b=>{const w=b.querySelector('.who');w.textContent=HINT;b.addEventListener('click',()=>{const o=b.classList.toggle('open');w.textContent=o?'— '+b.dataset.w:HINT})});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();lock=Date.now()+1200;scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:document.querySelector('nav').offsetHeight+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+const MAPS=[["hm1", 990, 756, [[440, 380, "Севтополис", "IV в. пр. Хр.", "Резиденцията на цар Севт III; днес е под водите на язовир „Копринка“ край Казанлък."], [566, 391, "Кабиле", "тракийски град", "Важен тракийски град край днешния Ямбол."], [380, 446, "Пулпудева", "тракийски град", "Тракийският град на мястото на днешния Пловдив."], [400, 330, "Одриси", "V – III в. пр. Хр.", "Най-мощното тракийско племе – по течението на Марица и Тунджа."], [510, 225, "Гети", "IV в. пр. Хр.", "Племе в Добруджа; Ситалк ги вика на поход – „всички са конни стрелци“."], [150, 260, "Трибали", "V – IV в. пр. Хр.", "Ситалк загива в битка с тях; отблъскват и Александър Велики."], [714, 319, "Одесос (Варна)", "VI в. пр. Хр.", "Елинска колония по Черноморието."], [697, 427, "Аполония (Созопол)", "VII в. пр. Хр.", "Елинска колония – търгува със зехтин и занаятчийски стоки."], [418, 598, "Абдера", "V в. пр. Хр.", "Крайбрежието на Ситалк започва „от земята на Абдера“ и стига до Дунав."]]]];
+MAPS.forEach(([id,W,H,P])=>{const hm=document.getElementById(id),mi=document.getElementById(id+'i'),ml=document.getElementById(id+'l');
+P.forEach((p,i)=>{const b=document.createElement('button');b.className='pin';b.textContent=i+1;b.style.left=(p[0]/W*100)+'%';b.style.top=(p[1]/H*100)+'%';b.setAttribute('aria-label',p[2]);b.onclick=()=>sel(i);hm.appendChild(b);
+const c=document.createElement('button');c.textContent=(i+1)+'. '+p[2];c.onclick=()=>sel(i);ml.appendChild(c)});
+const pins=hm.querySelectorAll('.pin'),chips=ml.querySelectorAll('button');
+function sel(i){const p=P[i];mi.innerHTML=`<div class="t">${p[3]}</div><div class="h">${i+1}. ${p[2]}</div><p>${p[4]}</p>`;pins.forEach((x,k)=>x.classList.toggle('on',k===i));chips.forEach((x,k)=>x.classList.toggle('on',k===i))}});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('figure')||t.closest('.doc'))){lbi.src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&Date.now()>lock){const n=document.getElementById('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}})}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>navObs.observe(s));
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>

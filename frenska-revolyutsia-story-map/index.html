@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Френската революция – story map (стил ArcGIS)</title>
+<meta name="claude:search" content="Story map за Френската революция 1789 – 1799 в стила на ArcGIS StoryMaps. Ученикът превърта раздели с лента отгоре, карти на цял екран с плаващи текстови карти и номерирани точки, галерии с картини от епохата, кръгова диаграма на трите съсловия, таблици, интерактивна карта на революционния Париж и задачи. Урок по история с интерактивни карти.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f5ee;--ink:#2b2a27;--soft:#5d574c;--acc:#b06a1e;--red:#a3483a;--beige:#f1eadb;--line:#e3d6b4;--pin:#2e5e8c}
+*{box-sizing:border-box;min-width:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.7 "Source Sans 3","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;color:var(--acc);font-weight:800;line-height:1.12;margin:0}
+.wrap{max-width:780px;margin:auto;padding:0 22px}
+</style>
+</head>
+<body>
+<style>
+.bar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .t{max-width:1100px;margin:auto;padding:12px 22px;font-size:17px;color:var(--soft);display:flex;justify-content:space-between}
+.tabs{position:sticky;top:51px;z-index:29;background:#f3ecdc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs .in{max-width:1100px;margin:auto;display:flex;gap:30px;overflow-x:auto;padding:0 22px;scrollbar-width:none}
+.tabs a{flex:none;color:var(--soft);text-decoration:none;font-size:17px;padding:14px 0 11px;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs a.on{color:var(--ink);border-color:var(--red)}
+.hero{padding:40px 0 0}
+.hero img{display:block;width:min(1100px,100%);margin:auto;aspect-ratio:1125/560;object-fit:cover}
+.tcard{max-width:900px;margin:44px auto 10px;border:1.5px solid var(--line);background:var(--bg);box-shadow:0 6px 18px rgba(80,60,20,.12);text-align:center;padding:40px 28px 34px}
+.tcard h1{font-size:clamp(42px,8vw,78px)}
+.tcard .sub{font-size:clamp(20px,3vw,26px);margin:18px 0 22px}
+.tcard .au{font-weight:700;font-size:18px}.tcard .dt{color:var(--soft);font-size:17px}
+</style>
+<div class="bar"><div class="t"><span>Френската революция</span><span>История и цивилизации</span></div></div>
+<header class="hero" id="top">
+ <img src="cover_fr.jpg" alt="Щурмът на Бастилията – акварел от епохата">
+ <div class="wrap" style="max-width:940px"><div class="tcard">
+  <h1>Френската революция</h1>
+  <div class="sub">„Свобода, равенство, братство“</div>
+  <div class="au">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="dt">17 декември 2026 г.</div>
+ </div></div>
+</header>
+<nav class="tabs" aria-label="Раздели"><div class="in" id="tabs">
+ <a href="#rezhim">Старият режим</a><a href="#g1789">1789 г.</a><a href="#monarhia">Конституционната монархия</a><a href="#republika">Републиката и войната</a><a href="#teror">Терорът</a><a href="#direktoria">Термидор и Директорията</a><a href="#parizh">Карта на Париж</a><a href="#obobshtenie">Обобщение</a>
+</div></nav>
+
+<style>
+section.s{padding:70px 0 20px}
+section.s>.wrap>h2{font-size:clamp(36px,6vw,56px);margin-bottom:24px}
+h3{font-size:clamp(26px,4vw,34px);margin:40px 0 16px}
+p{margin:0 0 18px}
+.lead{font-weight:700;font-style:italic;text-align:center;font-size:21px;margin:30px 0}
+.task{margin:28px 0}.task b{font-weight:700}.task i{font-size:20px}
+.sep{width:200px;margin:46px auto;border-top:4px double #d8ccb0;height:6px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:1000px;margin:26px auto;padding:0 22px}
+.gal figure{margin:0;position:relative;overflow:hidden;background:#ddd;aspect-ratio:1/1}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;transition:transform .5s}
+.gal img:hover{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;color:#fff;font-size:14px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.gcap{text-align:center;color:var(--soft);font-size:16px;margin:-12px 0 24px}
+.fig{max-width:1000px;margin:26px auto;padding:0 22px}.fig img{width:100%;display:block;cursor:zoom-in}.fig div{text-align:center;color:var(--soft);font-size:16px;margin-top:10px}
+table{border-collapse:collapse;width:100%;margin:22px 0;font-size:17px}
+th,td{border:1.5px solid var(--line);padding:16px 18px;text-align:left;vertical-align:top}
+th{background:var(--beige);font-weight:700}
+td i{color:var(--soft)}
+.tcap{text-align:center;color:var(--soft);font-size:16px;margin-top:-8px}
+.tw{overflow-x:auto}
+.emb{display:flex;gap:18px;align-items:center;background:#f1eadb;padding:26px 28px;margin:22px 0;text-decoration:none;color:var(--ink)}
+.emb h4{font:800 24px/1.2 Alegreya,Georgia,serif;color:var(--acc);margin:0 0 8px}
+.emb span{color:var(--red);text-decoration:underline;font-size:16px}
+.emb .ic{flex:none;width:110px;height:80px;background:#fff;display:grid;place-items:center;font:700 15px "Source Sans 3";color:#555;text-align:center}
+.qa{border:1.5px solid var(--line);background:#fffdf7;margin:14px 0}
+.qa button{font:inherit;font-size:18px;width:100%;text-align:left;background:none;border:0;padding:14px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;color:var(--ink);min-height:44px}
+.qa button:after{content:"+";color:var(--red);font-weight:700}.qa.open button:after{content:"–"}
+.qa .a{display:none;padding:0 18px 14px;color:var(--red);font-style:italic}.qa.open .a{display:block}
+blockquote{margin:24px 0;padding:6px 0 6px 22px;border-left:4px solid var(--acc);font-style:italic;font-size:20px}
+blockquote small{display:block;font-style:normal;color:var(--soft);font-size:15px;margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:700px){.two{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;gap:6px;padding:0 6px}}
+</style>
+<style>
+.side{position:relative;margin:40px 0}
+.side .bg{position:sticky;top:104px;height:calc(100vh - 104px);overflow:hidden;background:#dfeaf0}
+.side .bg svg{width:100%;height:100%;display:block}
+.side .cards{position:relative;margin-top:calc(-100vh + 104px);padding:40vh 0 50vh;pointer-events:none}
+.side .card{pointer-events:auto;max-width:440px;margin:0 0 70vh 6vw;background:rgba(248,245,238,.97);box-shadow:0 6px 22px rgba(0,0,0,.18);padding:26px 28px;font-size:18px}
+.side .card .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;margin-bottom:10px}
+.side .card h4{font:800 24px/1.2 Alegreya,Georgia,serif;color:var(--acc);margin:0 0 10px}
+.side .card img{width:100%;display:block;margin:12px 0 4px;cursor:zoom-in}
+.side .card .c{font-size:14px;color:var(--soft)}
+.side .card p{margin:0 0 10px}
+@media(max-width:700px){.side .card{margin:0 auto 70vh;max-width:92%}}
+.sea{fill:#dde9ef}.land{fill:#f7efe3;stroke:#c9b99a;stroke-width:.6}.fr{fill:#f1c7b8;stroke:#a3483a;stroke-width:1.3}.co{fill:#c9d6e6;stroke:#2e5e8c;stroke-width:.9}
+.seine{fill:none;stroke:#9cc3dd;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.route{fill:none;stroke:#a3483a;stroke-width:2.5;stroke-dasharray:7 6}
+.ml{font:700 13px "Source Sans 3",sans-serif;letter-spacing:.25em;fill:#5d574c;text-transform:uppercase;paint-order:stroke;stroke:#f7efe3;stroke-width:3px}
+.nm circle{fill:var(--red);stroke:#fff;stroke-width:2.5}.nm text{fill:#fff;font:700 14px "Source Sans 3";text-anchor:middle;dominant-baseline:central}
+.nm text.lb2{fill:#2b2a27;text-anchor:start;font:700 15px 'Source Sans 3';paint-order:stroke;stroke:#fff;stroke-width:4px}.nm.on circle{r:18}.nm{transition:opacity .4s}.nm.off{opacity:.35}
+</style>
+
+<main>
+<section class="s" id="rezhim"><div class="wrap">
+ <h2>Старият режим</h2>
+ <p>През 1789 г. Франция е най-многолюдната държава в Западна Европа – над 26 милиона души. Кралят <b>Луи XVI</b> управлява като абсолютен монарх от двореца <b>Версай</b>. Обществото е разделено на три съсловия, а хазната е празна.</p>
+ <h3>Кой каква част от населението е?</h3>
+ <div id="donut" style="max-width:560px;margin:auto"></div>
+ <p class="tcap">Трите съсловия във Франция преди 1789 г. Посочете или натиснете част от диаграмата.</p>
+ <div class="task"><b>Задача:</b> <i>Сравнете дела на всяко съсловие от населението с неговите права. Какъв извод правите?</i></div>
+ <div class="tw"><table>
+  <tr><th>Съсловие</th><th>Кои са?</th><th>Данъци</th></tr>
+  <tr><td>Първо</td><td>висше и нисше духовенство</td><td>освободени; събират църковния десятък</td></tr>
+  <tr><td>Второ</td><td>аристокрацията</td><td>освободени; притежават феодални права</td></tr>
+  <tr><td>Трето</td><td>селяни, буржоазия, занаятчии, градска беднота</td><td><i>Попълнете сами</i></td></tr>
+ </table></div>
+ <p class="tcap">Попълнете празната клетка в работния лист.</p>
+</div>
+<div class="gal">
+ <figure><img src="estates_cartoon.jpg" alt="Карикатура на трите съсловия, 1789 г."><figcaption>„Да се надяваме, че тази игра скоро ще свърши“ – карикатура, 1789 г.</figcaption></figure>
+ <figure><img src="estates_general.jpg" alt="Откриването на Генералните щати"><figcaption>Откриването на Генералните щати във Версай</figcaption></figure>
+</div>
+<div class="fig"><img src="info.jpg" alt="Инфографика: Трите съсловия във Франция преди 1789 г."><div>Инфографика: Трите съсловия във Франция преди 1789 г.</div></div>
+<div class="wrap">
+ <div class="task"><b>Задача:</b> <i>Разгледайте карикатурата. Кого носи селянинът на гърба си? Какво символизират зайците и птиците, които ядат реколтата?</i></div>
+ <div class="qa"><button>Проверете отговора си</button><div class="a">Селянинът (третото съсловие) носи духовника и благородника, които не плащат данъци. Дивечът е на господаря – селянинът няма право да ловува, а животните унищожават реколтата му.</div></div>
+</div></section>
+
+<section class="s" id="g1789"><div class="wrap">
+ <h2>1789 г. – годината, която промени света</h2>
+ <p>Превъртете надолу. Картата ще ви отведе от Европа до Версай и Париж.</p>
+</div>
+<div class="side" data-k="a"><div class="bg"><svg></svg></div><div class="cards"></div></div>
+<div class="gal">
+ <figure><img src="oath_num.jpg" alt="Клетвата в залата за тенис – Ж.-Л. Давид"><figcaption>Клетвата в залата за тенис – Жак-Луи Давид</figcaption></figure>
+ <figure><img src="declaration.jpg" alt="Декларацията за правата на човека и гражданина"><figcaption>Декларацията за правата на човека и гражданина</figcaption></figure>
+</div>
+<div class="wrap">
+ <blockquote>„Хората се раждат свободни и равноправни… Тези права са свободата, собствеността, сигурността и съпротивата срещу потисничеството.“<small>Декларация за правата на човека и гражданина, 26 август 1789 г.</small></blockquote>
+ <div class="task"><b>Задача:</b> <i>Открийте в Декларацията идеите на Лок, Русо и Монтескьо.</i></div>
+ <div class="qa"><button>Проверете отговора си</button><div class="a">Естествените права – Лок; законът като израз на общата воля – Русо; разделението на властите – Монтескьо.</div></div>
+</div></section>
+
+<section class="s" id="monarhia"><div class="wrap">
+ <h2>Конституционната монархия</h2>
+ <p>Съсловията и привилегиите са премахнати, всички стават граждани. През септември 1791 г. е приета първата конституция: властта на краля е ограничена от закона, а гласуват само мъжете с имот (<b>имуществен ценз</b>). В събранието привържениците на промените сядат вляво, а умерените – вдясно. Оттук идват понятията „ляво“ и „дясно“ в политиката.</p>
+</div>
+<div class="side" data-k="b"><div class="bg"><svg></svg></div><div class="cards"></div></div>
+<div class="wrap">
+ <div class="task"><b>Задача:</b> <i>Защо бягството на краля към границата е опасно за революцията?</i></div>
+ <div class="qa"><button>Проверете отговора си</button><div class="a">Кралят търси помощ от чуждите монарси и емигрантите срещу собствения си народ – доверието в него е загубено, а войната става неизбежна.</div></div>
+</div></section>
+
+<section class="s" id="republika"><div class="wrap">
+ <h2>Републиката и войната</h2>
+ <p>Монархическа Европа се страхува, че идеите за свобода ще стигнат до нейните поданици. Франция воюва срещу първата антифренска коалиция, а в Париж народът сваля монархията.</p>
+</div>
+<div class="side" data-k="c"><div class="bg"><svg></svg></div><div class="cards"></div></div>
+<div class="gal">
+ <figure><img src="tuileries.jpg" alt="Щурмът на Тюйлери"><figcaption>Щурмът на двореца Тюйлери, 10 август 1792 г.</figcaption></figure>
+ <figure><img src="louis_exec.jpg" alt="Екзекуцията на Луи XVI"><figcaption>Екзекуцията на Луи XVI, 21 януари 1793 г.</figcaption></figure>
+ <figure><img src="marseillaise.jpg" alt="Гражданите пеят „Марсилезата“"><figcaption>Гражданите пеят „Марсилезата“</figcaption></figure>
+ <figure><img src="rude.jpg" alt="„Марсилезата“ – Франсоа Рюд"><figcaption>„Марсилезата“ – Франсоа Рюд, Триумфалната арка</figcaption></figure>
+</div>
+<div class="wrap">
+ <div class="task"><b>Задача:</b> <i>Кой друг владетел преди Луи XVI е съден и екзекутиран от своите поданици? Какво общо имат двете събития?</i></div>
+ <div class="qa"><button>Проверете отговора си</button><div class="a">Чарлз I Стюарт в Англия (1649 г.). И двете събития нанасят удар върху идеята за божественото право на краля.</div></div>
+</div></section>
+
+<section class="s" id="teror"><div class="wrap">
+ <h2>Якобинският терор</h2>
+ <p>През 1793 г. властта поемат <b>якобинците</b> – радикалните революционери, водени от адвоката <b>Максимилиан дьо Робеспиер</b>. Срещу „враговете на революцията“ действат Революционният трибунал и Комитетът за обществено спасение. По присъди са екзекутирани около 17 000 души, а заедно с умрелите в затворите жертвите са 35 – 40 хиляди.</p>
+</div>
+<div class="side" data-k="d"><div class="bg"><svg></svg></div><div class="cards"></div></div>
+<div class="wrap">
+ <h3>Свобода за всички?</h3>
+ <div class="two">
+  <blockquote>„Вашата декларация… не е предназначена за хората изобщо, а само за богатите, за спекулантите и за тираните.“<small>Робеспиер, якобинец, 1793 г.</small></blockquote>
+  <blockquote>„Ние трябва да бъдем управлявани от най-добрите… Ще откриете такива хора само сред тези, които притежават собственост.“<small>Боаси д’Англа, умерен, 1795 г.</small></blockquote>
+ </div>
+ <div class="task"><b>Задача:</b> <i>Сравнете двата възгледа. С кого сте съгласни и защо?</i></div>
+ <div class="qa"><button>Проверете отговора си</button><div class="a">Робеспиер иска социално равенство и граници на собствеността; Боаси – защита на собствеността и право на глас само за имотните. Личното мнение трябва да е обосновано.</div></div>
+</div>
+<div class="gal">
+ <figure><img src="robespierre.jpg" alt="Робеспиер"><figcaption>Максимилиан дьо Робеспиер (1758 – 1794)</figcaption></figure>
+ <figure><img src="robesp_exec.jpg" alt="Екзекуцията на Робеспиер"><figcaption>Екзекуцията на Робеспиер, 28 юли 1794 г.</figcaption></figure>
+</div></section>
+
+<section class="s" id="direktoria"><div class="wrap">
+ <h2>Термидор и Директорията</h2>
+ <p>На <b>9 термидор</b> (27 юли 1794 г.) Робеспиер е свален, а на другия ден е гилотиниран. „Термидор“ е месец от революционния календар, в който годината започва на 22 септември. На власт идва забогатялата буржоазия, а от 1795 г. управлява петчленна <b>Директория</b>. Обществото е уморено от кръвопролития и иска ред – „силна ръка“.</p>
+</div>
+<div class="fig"><img src="thermidor.jpg" alt="Нощта на 9 термидор"><div>Нощта на 9 термидор пред Парижкото кметство</div></div>
+<div class="wrap">
+ <div class="emb" style="background:#2b2a27;color:#f3ecdc"><div class="ic" style="background:#a3483a;color:#fff;font-size:30px">♫</div><div style="flex:1"><h4 style="color:#f3c48a">Как кървавият терор доведе Наполеон на власт</h4><audio controls preload="none" src="terror.mp3" style="width:100%"></audio></div></div>
+ <div class="task"><b>Задача:</b> <i>Кой ще се възползва от желанието на хората за „силна ръка“?</i></div>
+ <div class="qa"><button>Проверете отговора си</button><div class="a">Генерал Наполеон Бонапарт – той взема властта с преврат през 1799 г.</div></div>
+</div></section>
+
+<style>
+.ex{position:relative;max-width:1000px;margin:20px auto;height:min(70vh,560px);background:#f7efe3;border:1px solid var(--line);overflow:hidden}
+.ex svg{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.ex .btns{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:6px}
+.ex .btns button{width:46px;height:46px;background:#fbf6ea;border:1.5px solid var(--line);box-shadow:0 2px 6px rgba(0,0,0,.15);font:400 24px "Source Sans 3";cursor:pointer;color:var(--ink)}
+.pin path{fill:var(--pin);stroke:#fff;stroke-width:1.5}.pin circle{fill:#fff}.pin{cursor:pointer}
+.pin.on path{fill:#d0422f}
+.info{max-width:1000px;margin:0 auto 20px;padding:18px 22px;background:var(--beige);min-height:90px}
+.info h4{font:800 23px/1.2 Alegreya,Georgia,serif;color:var(--acc);margin:0 0 6px}
+.pl{font:italic 14px "Source Sans 3";fill:#5a8db3}
+</style>
+<section class="s" id="parizh"><div class="wrap">
+ <h2>Карта на революционния Париж</h2>
+ <p>Разгледайте картата сами: увеличете с бутоните или с колелцето и натиснете всяка точка.</p>
+</div>
+<div class="ex" id="ex"><svg></svg><div class="btns"><button id="zin" aria-label="Увеличи">+</button><button id="zout" aria-label="Намали">–</button><button id="zhome" aria-label="Начален изглед">⌂</button></div></div>
+<div class="info" id="info"><h4>Изберете място на картата</h4>Натиснете синя точка, за да прочетете какво се е случило там.</div>
+<div class="wrap"><div class="task"><b>Задача:</b> <i>Кои събития са станали на десния и кои на левия бряг на Сена? Защо според вас?</i></div></div>
+</section>
+
+<section class="s" id="obobshtenie"><div class="wrap">
+ <h2>Обобщение: махалото на властта</h2>
+ <p class="lead">Франция преминава от абсолютна монархия през конституционна монархия и република до якобинската диктатура – и обратно към търсене на ред.</p>
+ <div class="tw"><table>
+  <tr><th>Етап</th><th>Кой управлява?</th><th>Какво се случва?</th></tr>
+  <tr><td>Конституционна монархия</td><td>кралят и Законодателното събрание</td><td>първата конституция; гласуват само имотните</td></tr>
+  <tr><td>Република</td><td>Конвентът</td><td><i>Попълнете сами</i></td></tr>
+  <tr><td>Якобинска диктатура</td><td><i>Попълнете сами</i></td><td>терор срещу „враговете на революцията“</td></tr>
+  <tr><td>Директория</td><td>петчленна Директория</td><td><i>Попълнете сами</i></td></tr>
+ </table></div>
+ <p class="tcap">Попълнете отговорите си в работния лист.</p>
+ <div class="sep"></div>
+ <h3>Още материали</h3>
+ <a class="emb" href="https://notebook.google.com/notebook/d2e75055-7755-47ce-b81d-23c281aa4141/artifact/7434ee5c-9d8e-4439-bc9c-54d0a38e7c68" target="_blank" rel="noopener"><div style="flex:1"><h4>Френската революция – материал 1</h4>Допълнителен материал по урока<br><span>notebook.google.com</span></div><div class="ic">NotebookLM</div></a>
+ <a class="emb" href="https://notebook.google.com/notebook/d2e75055-7755-47ce-b81d-23c281aa4141/artifact/d2db1518-4032-43ca-b9e7-51af93feb5fe" target="_blank" rel="noopener"><div style="flex:1"><h4>Френската революция – материал 2</h4>Допълнителен материал по урока<br><span>notebook.google.com</span></div><div class="ic">NotebookLM</div></a>
+ <a class="emb" href="https://notebook.google.com/notebook/d2e75055-7755-47ce-b81d-23c281aa4141/artifact/68c1615d-bd2c-46f4-a2e5-eded450e7690" target="_blank" rel="noopener"><div style="flex:1"><h4>Френската революция – материал 3</h4>Допълнителен материал по урока<br><span>notebook.google.com</span></div><div class="ic">NotebookLM</div></a>
+ <div class="sep"></div>
+ <div class="task"><b>Домашна работа:</b> <i>Представете си, че сте журналист в Париж. Изберете едно място от картата на революционния Париж и напишете кратък репортаж (8 – 10 изречения) за събитието, което се случва там. Включете:</i></div>
+ <ul style="font-style:italic;font-size:20px"><li>кога и къде се случва;</li><li>кои са участниците;</li><li>защо събитието е важно за революцията.</li></ul>
+ <p style="text-align:center;color:var(--soft);font-size:15px;margin-top:50px">Френската революция · Елена Бургова, ЕГ „Пловдив“</p>
+</div></section>
+</main>
+<style>#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:60;padding:16px;cursor:zoom-out}#lb.on{display:flex}#lb img{max-width:100%;max-height:100%}
+.dtip{position:fixed;pointer-events:none;background:#fff;border:2px solid #1d8fc4;border-radius:4px;padding:8px 14px;font-size:16px;box-shadow:0 4px 12px rgba(0,0,0,.2);opacity:0;z-index:50}.dtip b{display:block;font-size:18px}</style>
+<div id="lb"><img alt=""></div><div class="dtip" id="dtip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+{
+const P={paris:[2.3522,48.8566],vers:[2.1204,48.8049],bast:[2.3692,48.8532],tuil:[2.3320,48.8625],conc:[2.3212,48.8656],hdv:[2.3522,48.8566],jac:[2.3315,48.8672],conci:[2.3459,48.8560],varennes:[5.0340,49.2260],valmy:[4.7660,49.0800],mars:[5.3698,43.2965],vendee:[-1.43,46.67],lyon:[4.8357,45.764],toulon:[5.9280,43.1242],champ:[2.2986,48.8556]};
+const SEINE=[[2.395,48.828],[2.382,48.836],[2.368,48.845],[2.357,48.850],[2.351,48.853],[2.343,48.857],[2.334,48.859],[2.323,48.862],[2.312,48.864],[2.302,48.862],[2.293,48.858],[2.284,48.852],[2.276,48.845],[2.268,48.838]];
+const CO=['040','056','203','348','276','826','724','528','380','620','616','703','705'];
+const V={eu:{v:[8,50],z:900},fr:{v:[2.4,46.6],z:2600},idf:{v:[2.24,48.83],z:90000},par:{v:[2.335,48.858],z:240000}};
+const IMG=(s,c)=>`<img src="${s}" alt="${c}"><div class="c">${c}</div>`;
+const SIDES={
+a:[{v:V.eu,fr:1,m:[['paris',1]],h:'Франция в Европа',x:'<p>Франция е в сърцето на Западна Европа. Столицата <b>Париж</b> е огромен град с около 600 000 жители – тук ще се разиграят главните събития.</p>'},
+ {v:V.idf,m:[['vers',2],['paris',1]],route:[P.paris,P.vers],h:'Версай, 5 май 1789 г.',x:'<p>За да одобрят нови данъци, Луи XVI свиква <b>Генералните щати</b> във Версай. На 17 юни третото съсловие се обявява за <b>Национално събрание</b>, а на 20 юни депутатите се заклеват в <b>залата за тенис</b> да не се разотидат без конституция.</p>'+IMG('oath_num.jpg','Клетвата в залата за тенис – Ж.-Л. Давид')},
+ {v:V.par,seine:1,m:[['bast',3]],h:'Бастилията, 14 юли 1789 г.',x:'<p>Парижани се страхуват, че кралят ще разгони събранието, и щурмуват <b>Бастилията</b> – затвор, склад за барут и символ на кралския произвол. Днес 14 юли е националният празник на Франция.</p><p><i>„Но това е бунт!“ – „Не, Ваше Величество, това е революция!“</i></p>'+IMG('bastille.jpg','Превземането на Бастилията')}],
+b:[{v:V.fr,fr:1,m:[['paris',1],['varennes',2]],route:[P.paris,P.varennes],h:'Бягството до Варен, юни 1791 г.',x:'<p>Кралското семейство тайно бяга от Париж към източната граница, където го чакат верни войски. Във <b>Варен</b> кралят е разпознат и върнат в Париж.</p>'},
+ {v:V.par,seine:1,m:[['tuil',3]],h:'Тюйлери',x:'<p>Кралят живее под надзор в двореца <b>Тюйлери</b>. Конституцията го оставя на трона, но доверието в него е загубено.</p>'}],
+c:[{v:V.eu,fr:1,co:1,m:[['valmy',1],['mars',2]],route:[P.mars,P.paris],h:'Франция срещу Европа, 1792 г.',x:'<p>Франция воюва срещу <b>първата антифренска коалиция</b> (в синьо – днешни граници за ориентир). Доброволци от <b>Марсилия</b> идват в Париж с песента „Марсилезата“. При <b>Валми</b> революционната армия спира прусаците.</p>'},
+ {v:V.par,seine:1,m:[['tuil',3]],h:'10 август 1792 г.',x:'<p>Тълпата щурмува <b>Тюйлери</b> и задържа кралското семейство. Конвентът премахва монархията и обявява Франция за <b>република</b>.</p>'+IMG('tuileries.jpg','Щурмът на Тюйлери')},
+ {v:V.par,seine:1,m:[['conc',4],['conci',5]],h:'Площадът на Революцията',x:'<p>На 21 януари 1793 г. Луи XVI е гилотиниран на <b>площада на Революцията</b> (днес „Конкорд“). През октомври от затвора <b>Консиержери</b> там е изведена и Мария-Антоанета.</p>'}],
+d:[{v:V.fr,fr:1,m:[['paris',1],['vendee',2],['lyon',3],['toulon',4]],h:'Бунтове във Франция, 1793 г.',x:'<p>Франция воюва с половин Европа, а вътре избухват бунтове – във <b>Вандея</b>, в <b>Лион</b> и в <b>Тулон</b>. При Тулон се прочува младият офицер <b>Наполеон Бонапарт</b>.</p>'},
+ {v:V.par,seine:1,m:[['jac',5],['hdv',6],['conc',7]],h:'Париж на терора',x:'<p>В <b>клуба на якобинците</b> се събират радикалните революционери. На 9 термидор Робеспиер е задържан в <b>кметството</b>, а на другия ден е гилотиниран на <b>площада на Революцията</b>.</p>'+IMG('robespierre.jpg','Максимилиан дьо Робеспиер')}]};
+const ML={paris:'Париж',vers:'Версай',bast:'Бастилията',tuil:'Тюйлери',conc:'Площадът на Революцията',hdv:'Кметството',jac:'Клубът на якобинците',conci:'Консиержери',varennes:'Варен',valmy:'Валми',mars:'Марсилия',vendee:'Вандея',lyon:'Лион',toulon:'Тулон'};
+let feats=[];
+const lb=document.getElementById('lb');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('.gal')||t.closest('.fig')||t.closest('.card'))){lb.querySelector('img').src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>b.parentElement.classList.toggle('open')));
+
+function sidecar(el,steps){
+ const cards=el.querySelector('.cards'),svg=d3.select(el.querySelector('svg')),bg=el.querySelector('.bg');
+ cards.innerHTML=steps.map((s,i)=>`<div class="card" data-i="${i}"><span class="n">${i+1}</span><h4>${s.h}</h4>${s.x}</div>`).join('');
+ const proj=d3.geoMercator(),path=d3.geoPath(proj);let W,H,cur={v:steps[0].v.v.slice(),z:steps[0].v.z},st=steps[0];
+ svg.append('rect').attr('class','sea').attr('width','100%').attr('height','100%');
+ const gC=svg.append('g'),gS=svg.append('path').attr('class','seine'),gR=svg.append('path').attr('class','route'),gL=svg.append('g'),gM=svg.append('g');
+ const allM=[...new Map(steps.flatMap(s=>s.m).map(m=>[m[0],m])).values()];
+ const size=()=>{W=bg.clientWidth;H=bg.clientHeight;svg.attr('viewBox',`0 0 ${W} ${H}`)};
+ function draw(){
+  proj.scale(cur.z*Math.min(W,H)/700).center(cur.v).translate([W*(W>700?.62:.5),H/2]);
+  gC.selectAll('path').data(feats).join('path').attr('d',path).attr('class',d=>st.fr&&d.id==='250'?'fr':(st.co&&CO.includes(d.id)?'co':'land'));
+  gS.attr('d',cur.z>20000?path({type:'LineString',coordinates:SEINE}):null);
+  gR.attr('d',st.route?path({type:'LineString',coordinates:st.route}):null);
+  const lab=cur.z<1500?[['Северно море',[3,55.5]],['Атлантически океан',[-12,46]],['Средиземно море',[5,40]]]:(cur.z>100000?[['Сена',[2.300,48.8595]]]:[]);
+  gL.selectAll('text').data(lab).join('text').attr('class','ml').attr('text-anchor','middle').attr('x',d=>proj(d[1])[0]).attr('y',d=>proj(d[1])[1]).text(d=>d[0]);
+  const cm=st.m.map(m=>m[0]);
+  const g=gM.selectAll('g.nm').data(allM,d=>d[0]).join(en=>{const g=en.append('g').attr('class','nm');g.append('circle').attr('r',15);g.append('text').text(d=>d[1]);g.append('text').attr('class','lb2').attr('x',22).attr('y',1).text(d=>ML[d[0]]);g.append('title').text(d=>ML[d[0]]);return g});
+  g.attr('transform',d=>{const q=proj(P[d[0]]);return `translate(${q[0]},${q[1]})`}).style('display',d=>cm.includes(d[0])?null:'none');
+ }
+ function go(i){const s=steps[i];if(s===st&&cur.z===s.v.z)return;st=s;const f={v:cur.v.slice(),z:cur.z},t=s.v,a=Math.log(f.z),b=Math.log(t.z);
+  svg.interrupt().transition().duration(matchMedia('(prefers-reduced-motion:reduce)').matches?0:1500).ease(d3.easeCubicInOut).tween('f',()=>k=>{cur.v=[f.v[0]+(t.v[0]-f.v[0])*k,f.v[1]+(t.v[1]-f.v[1])*k];cur.z=Math.exp(a+(b-a)*k);draw()})}
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)go(+e.target.dataset.i)}),{rootMargin:'-40% 0px -40% 0px'});
+ cards.querySelectorAll('.card').forEach(c=>io.observe(c));
+ const ro=new ResizeObserver(()=>{size();draw()});ro.observe(bg);
+ return ()=>{size();draw()};
+}
+
+function donut(){
+ const D=[['Първо съсловие – духовенство',130000,'#2e5e8c'],['Второ съсловие – аристокрация',350000,'#a3483a'],['Трето съсловие',23500000,'#e8b64c']];
+ const tot=d3.sum(D,d=>d[1]),el=document.getElementById('donut'),tip=document.getElementById('dtip');
+ const w=520,h=380,r=150;
+ const svg=d3.select(el).append('svg').attr('viewBox',`0 0 ${w} ${h}`).style('width','100%');
+ const g=svg.append('g').attr('transform',`translate(${w/2},${h/2})`);
+ const arcs=d3.pie().sort(null).value(d=>d[1]).padAngle(.012)(D);
+ const arc=d3.arc().innerRadius(r*.62).outerRadius(r),arcH=d3.arc().innerRadius(r*.62).outerRadius(r+10),lo=d3.arc().innerRadius(r+22).outerRadius(r+22);
+ const pct=d=>(d.data[1]/tot*100).toFixed(1).replace('.',',')+'%';
+ g.selectAll('path').data(arcs).join('path').attr('d',arc).attr('fill',d=>d.data[2]).style('cursor','pointer')
+  .on('mousemove click',(e,d)=>{d3.select(e.currentTarget).attr('d',arcH);tip.innerHTML=`<b>${d.data[0]}</b>${pct(d)} (около ${d.data[1].toLocaleString('bg-BG')} души)`;tip.style.left=(e.clientX+14)+'px';tip.style.top=(e.clientY-10)+'px';tip.style.opacity=1})
+  .on('mouseleave',e=>{d3.select(e.currentTarget).attr('d',arc);tip.style.opacity=0});
+ const lab=[[arcs[0],'Духовенство','end',-60,-120],[arcs[1],'Аристокрация','start',40,-140],[arcs[2],'Трето съсловие','middle',0,0]];
+ g.append('text').attr('text-anchor','middle').attr('y',-6).style('font','700 30px "Source Sans 3"').text('98%');
+ g.append('text').attr('text-anchor','middle').attr('y',20).style('font','15px "Source Sans 3"').attr('fill','#5d574c').text('трето съсловие');
+ svg.append('g').selectAll('g').data(D).join('g').attr('transform',(d,i)=>`translate(${20+i*170},${h-16})`).each(function(d){const s=d3.select(this);s.append('rect').attr('width',14).attr('height',14).attr('y',-12).attr('fill',d[2]);s.append('text').attr('x',20).style('font','14px "Source Sans 3"').text(d[0].split(' – ')[1]||d[0])});
+ svg.append('text').attr('x',w/2+r*0.15).attr('y',30).style('font','15px "Source Sans 3"').text('духовенство и аристокрация: под 2%');
+}
+
+function explorer(){
+ const el=document.getElementById('ex'),svg=d3.select(el.querySelector('svg')),info=document.getElementById('info');
+ const PL=[['bast','Бастилията','14 юли 1789 г. – парижани превземат крепостта, символ на кралския произвол.'],['tuil','Дворецът Тюйлери','Тук живее кралят след 1789 г.; на 10 август 1792 г. тълпата щурмува двореца.'],['conc','Площадът на Революцията','Днес площад „Конкорд“. Тук са гилотинирани Луи XVI (21 януари 1793 г.), Мария-Антоанета и Робеспиер.'],['hdv','Кметството (Отел дьо Вил)','Седалище на революционната община на Париж; тук на 9 термидор е задържан Робеспиер.'],['jac','Клубът на якобинците','В бивш манастир на улица „Сент Оноре“ се събират радикалните революционери.'],['conci','Консиержери','Затворът на Революционния трибунал; тук Мария-Антоанета прекарва последните си дни.'],['champ','Марсово поле','През юли 1790 г. тук се чества първата годишнина от падането на Бастилията – Празникът на федерацията.']];
+ const proj=d3.geoMercator(),path=d3.geoPath(proj);let W,H;
+ svg.append('rect').attr('width','100%').attr('height','100%').attr('fill','#f7efe3');
+ const g=svg.append('g'),gS=g.append('path').attr('class','seine'),gT=g.append('g'),gP=g.append('g');
+ function draw(k=1){
+  W=el.clientWidth;H=el.clientHeight;svg.attr('viewBox',`0 0 ${W} ${H}`);
+  proj.scale(330000*Math.min(W,H)/700).center([2.335,48.859]).translate([W/2,H/2]);
+  gS.attr('d',path({type:'LineString',coordinates:SEINE})).style('stroke-width',8/k);
+  gT.selectAll('text').data([['р. Сена',[2.300,48.8592]],['Десен бряг',[2.345,48.869]],['Ляв бряг',[2.333,48.848]]]).join('text').attr('class','pl').attr('text-anchor','middle').attr('x',d=>proj(d[1])[0]).attr('y',d=>proj(d[1])[1]).style('font-size',(14/k)+'px').text(d=>d[0]);
+  const p=gP.selectAll('g.pin').data(PL).join(en=>{const p=en.append('g').attr('class','pin').attr('tabindex',0).attr('role','button').attr('aria-label',d=>d[1]);p.append('path').attr('d','M0,0 C-4,-10 -12,-14 -12,-24 A12,12 0 1,1 12,-24 C12,-14 4,-10 0,0Z');p.append('circle').attr('cy',-24).attr('r',4.5);
+   p.on('click keydown',(e,d)=>{if(e.type==='keydown'&&e.key!=='Enter')return;gP.selectAll('g.pin').classed('on',x=>x===d);info.innerHTML=`<h4>${d[1]}</h4>${d[2]}`});return p});
+  p.attr('transform',d=>{const q=proj(P[d[0]]);return `translate(${q[0]},${q[1]}) scale(${1/k})`});
+ }
+ const zoom=d3.zoom().scaleExtent([1,6]).on('zoom',e=>{g.attr('transform',e.transform);draw(e.transform.k)});
+ svg.call(zoom);
+ document.getElementById('zin').onclick=()=>svg.transition().call(zoom.scaleBy,1.6);
+ document.getElementById('zout').onclick=()=>svg.transition().call(zoom.scaleBy,1/1.6);
+ document.getElementById('zhome').onclick=()=>svg.transition().call(zoom.transform,d3.zoomIdentity);
+ const ro=new ResizeObserver(()=>draw(d3.zoomTransform(svg.node()).k));ro.observe(el);
+}
+
+const tabs=[...document.querySelectorAll('#tabs a')],tin=document.getElementById('tabs');
+const tio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)tabs.forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on)tin.scrollTo({left:a.offsetLeft-30,behavior:'smooth'})})}),{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('section.s').forEach(s=>tio.observe(s));
+
+donut();explorer();
+const draws=[...document.querySelectorAll('.side')].map(el=>sidecar(el,SIDES[el.dataset.k]));
+fetch('europe.json').then(r=>r.json()).then(j=>{feats=j.features;draws.forEach(f=>f())});
+}
+</script>
+</body>
+</html>

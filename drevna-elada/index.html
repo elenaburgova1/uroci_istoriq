@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Древна Елада</title>
+<style>
+:root{color-scheme:light;--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#4a3f33;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{animation:none!important}}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip;background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.28);z-index:0}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--wine);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,233,210,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--wine);color:#fff}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:0 18px 60px}
+h1{font-size:clamp(36px,6.5vw,66px);line-height:1.05;margin:.15em 0;font-weight:normal}
+.orn{color:var(--gold);font-size:26px;letter-spacing:.4em;margin:14px 0}
+.start{display:inline-block;margin-top:18px;padding:12px 26px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;border-radius:30px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,46px);margin:28px 0;box-shadow:0 2px 0 #e6d6b0,0 10px 30px rgba(90,60,20,.1)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:normal;margin:0 0 .6em;text-wrap:balance}
+h2 .n{display:block;font-size:16px;color:var(--wine);font-style:italic;margin-bottom:6px}
+h3{font-size:23px;font-weight:normal;font-style:italic;color:var(--wine);margin:1.4em 0 .5em;clear:both}
+b,strong{color:#000}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}
+.goals{background:#f1e4c3;border-left:4px solid var(--gold);padding:14px 20px;margin-top:18px;border-radius:0 6px 6px 0}
+figure{margin:26px 0}
+figure img{width:100%;height:auto;display:block;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);cursor:zoom-in;border-radius:2px;background:#fff}
+figcaption{font-size:15px;color:var(--soft);text-align:center;font-style:italic;margin-top:10px}
+.big{margin-left:clamp(-60px,-6vw,0px);margin-right:clamp(-60px,-6vw,0px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0;clear:both}
+.card{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card .t{font-size:13px;color:var(--wine);font-style:italic}
+.card .h{font-size:20px;margin:2px 0 6px}
+.card p{margin:0;font-size:16px}
+button{font:inherit;cursor:pointer}
+.stage{position:relative;aspect-ratio:1344/756;background:#111;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;cursor:zoom-in}
+.stage img.on{opacity:1}
+.deck{margin:26px 0;clear:both}
+.deck .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.deck .hd b{font-weight:normal;font-size:20px;font-style:italic;color:var(--wine)}
+.ctr{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.ctr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);background:#fff;color:var(--wine);font-size:20px}
+.ctr button:hover{background:var(--wine);color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots button{width:13px;height:13px;padding:0;border-radius:50%;border:1px solid var(--wine);background:transparent}
+.dots button.on{background:var(--wine)}
+.qa{margin:14px 0;border:1px solid var(--line);border-radius:6px;background:#fff9ea;overflow:hidden;clear:both}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:14px 18px;font-size:17px;color:var(--ink);display:flex;gap:12px;align-items:flex-start;min-height:44px}
+.qa button .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:14px}
+.qa button:after{content:"＋";margin-left:auto;color:var(--wine)}
+.qa.open button:after{content:"－"}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;padding:0 18px 0 58px;font-size:16px;color:#2b2016}
+.qa.open .ans{max-height:500px;padding-bottom:16px}
+.qa .ans i{color:var(--wine)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0}
+.qt{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:18px;text-align:left;font-size:17px;font-style:italic;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.qt .who{font-style:normal;color:var(--wine);margin-top:12px;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{flex:1 1 220px;display:block;padding:16px 18px;border:1.5px solid var(--wine);border-radius:8px;color:var(--wine);text-decoration:none;background:#fff9ea}
+.links a:hover{background:var(--wine);color:#fff}
+.links a span{display:block;font-size:14px;font-style:italic;opacity:.85}
+.top{display:block;text-align:right;font-size:15px;margin-top:20px;clear:both}.top a{color:var(--wine)}
+.rev{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;box-shadow:0 0 40px #000}
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:10px 0 40px}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#2a1a10}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%,rgba(20,12,6,.25) 45%,rgba(20,12,6,.9) 100%)}
+.hero .box{position:relative;z-index:1;padding:0 20px clamp(26px,5vw,56px);max-width:960px}
+.hero .k{color:#f6e3b4;text-shadow:0 1px 6px #000;font-size:16px}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{color:#f3e6c8;text-shadow:0 1px 8px #000;font-size:19px;font-style:italic;max-width:680px;margin:10px auto 0}
+.hero .orn{color:#d9b36a}
+.hero .start{color:#fff;border-color:#f0d9a0}.hero .start:hover{background:#f0d9a0;color:#2a1a10}
+.hero .cap{position:absolute;z-index:1;right:12px;top:10px;font-size:13px;font-style:italic;color:#f3e6c8;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:12px;max-width:70%}
+.hero .who{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hero .who span{font-size:14px;border:1px solid rgba(240,217,160,.6);border-radius:16px;padding:3px 12px;color:#f3e6c8}
+figure.side{float:right;width:min(40%,320px);margin:4px 0 16px 24px}
+figure.side.l{float:left;margin:4px 24px 16px 0}
+section:after{content:"";display:block;clear:both}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:22px 0;clear:both;align-items:start}
+.pair figure{margin:0}.pair img{height:auto;width:100%}
+.doc{clear:both;background:#efe2bf;border:1px solid #cdb37a;border-radius:6px;padding:22px clamp(16px,3vw,30px);margin:28px 0;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.doc .dh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.doc .dh img{width:72px;height:88px;object-fit:cover;border-radius:50%/42%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none;cursor:zoom-in;background:#fff}
+.doc .lbl{display:block;font-size:13px;color:var(--wine);font-style:italic}
+.doc .dh b{display:block;font-size:21px;font-weight:normal;line-height:1.25}
+.doc .who2{font-size:15px;color:var(--soft)}
+.doc blockquote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--wine);font-size:17px;line-height:1.7;font-style:italic}
+.doc .src{text-align:right;font-size:14px;font-style:italic;color:var(--soft);margin:8px 0 14px}
+.doc .qh{font-weight:bold;margin:0 0 4px}
+.doc .qa{background:#fbf5e3}
+.tw{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;background:#fff9ea}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+th{background:#efe2bf;font-weight:normal;color:var(--wine);font-style:italic}
+td:first-child{font-weight:bold;width:24%}
+.cpt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:18px 0}
+.cpt button{text-align:left;background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:14px 16px;color:var(--ink);min-height:44px}
+.cpt button b{display:block;color:var(--wine);font-weight:normal;font-size:19px}
+.cpt button span{display:block;font-size:15px;color:var(--soft);font-style:italic}
+.cpt button em{display:none;font-style:normal;font-size:16px;margin-top:6px}
+.cpt button.open em{display:block}.cpt button.open span{display:none}
+/* интерактивна карта */
+.hmap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start;margin:22px 0;clear:both}
+.hm{position:relative;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);background:#fff}
+.hm img{display:block;width:100%;height:auto}
+.pin{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;border:2px solid #fff;background:var(--wine);color:#fff;font-size:14px;padding:0;box-shadow:0 2px 6px rgba(0,0,0,.45);display:grid;place-items:center}
+.pin:hover,.pin.on{background:#c48a1a;transform:translate(-50%,-50%) scale(1.15)}
+.pin.on{animation:pulse 1.2s infinite}@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(196,138,26,.35)}}
+.mi{background:#fff9ea;border:1px solid var(--line);border-left:4px solid var(--wine);border-radius:6px;padding:16px 18px;min-height:200px}
+.mi .t{font-size:13px;color:var(--wine);font-style:italic}
+.mi .h{font-size:22px;margin:2px 0 8px}
+.mi p{margin:0;font-size:16px}
+.ml{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ml button{font-size:14px;border:1px solid var(--line);background:#fff;border-radius:14px;padding:4px 10px;color:var(--soft)}
+.ml button.on{background:var(--wine);color:#fff;border-color:var(--wine)}
+.tl{position:relative;margin:24px 0;padding-left:28px;clear:both}
+.tl:before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--gold)}
+.tl div{position:relative;margin:0 0 14px}
+.tl div:before{content:"";position:absolute;left:-25px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--wine);border:2px solid #fff;box-shadow:0 0 0 1px var(--gold)}
+.tl b{color:var(--wine)}
+@media(max-width:700px){body{font-size:17px}figure.side,figure.side.l{float:none;width:100%;max-width:360px;margin:16px auto}.big{margin:20px 0}section{padding:20px 16px}.hmap{grid-template-columns:1fr}.pin{width:26px;height:26px;font-size:12px}}
+</style>
+<style>.pyr{margin:24px auto;max-width:620px;display:flex;flex-direction:column;align-items:center;gap:6px}.pyr button{border:0;color:#fff;padding:12px 16px;text-align:center;font-size:17px;border-radius:4px;min-height:48px}.pyr button small{display:none;font-size:15px;font-style:italic;margin-top:4px}.pyr button.open small{display:block}.pyr .l1{width:30%;background:#7a1f1f}.pyr .l2{width:50%;background:#8a6a2a}.pyr .l3{width:70%;background:#4a5a3a}.pyr .l4{width:85%;background:#4a3f33}.pyr .l5{width:100%;background:#2e2a26}.pyr p{font-size:15px;color:var(--soft);font-style:italic;text-align:center;margin:6px 0 0}</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="top" class="hero">
+ <img src="s01_934702.jpg" alt="Атинският акропол днес" style="object-position:50% 40%">
+ <span class="cap">Атинският акропол днес</span>
+ <div class="box">
+  <div class="k">История и цивилизации</div>
+  <h1>Древна Елада</h1>
+  <div class="k" style="font-size:18px;font-style:italic;margin-top:6px">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="orn">✦ ✦ ✦</div>
+  <p>Люлката на европейската цивилизация – от Егейския свят до елинизма</p>
+  <div class="who"><span>Перикъл</span><span>Солон</span><span>Сократ</span><span>Платон</span><span>Аристотел</span><span>Александър</span></div>
+  <a class="start" href="#vavedenie">Започваме ↓</a>
+ </div>
+</header>
+<nav><div class="in" id="nav"><a href="#vavedenie">Въведение</a><a href="#egeia">Крит и Микена</a><a href="#polis">Полисът</a><a href="#obshtestvo">Атина и Спарта</a><a href="#voini">Войните</a><a href="#bogove">Богове</a><a href="#filosofi">Философите</a><a href="#kultura">Култура</a><a href="#aleksandar">Александър</a><a href="#elinizam">Елинизмът</a><a href="#kraj">Обобщение</a><a href="#vaprosi">Въпроси</a></div></nav>
+<main>
+<section id="vavedenie" class="rev">
+ <h2><span class="n">I.</span>Въведение</h2>
+
+ <figure class="side"><img src="s02_9fb076.jpg" width="1400" height="788" alt="Гражданите на полиса – съвременна илюстрация" loading="lazy"><figcaption>Гражданите на полиса – съвременна илюстрация</figcaption></figure>
+ <p>Демокрация, философия, история, театър, Олимпийски игри – толкова много думи, които използваме всеки ден, идват от <b>Древна Елада</b>. Затова тя е наричана <b>„люлката на европейската цивилизация“</b>.</p>
+ <p>В този урок ще обобщим пътя на елините – от дворците на Крит до огромната империя на Александър Велики и елинистическия свят.</p>
+ <div class="goals"><p><b>След урока ще можете да:</b></p><ul>
+  <li><b>Проследите</b> развитието на държавността – от Крит до атинската демокрация.</li>
+  <li><b>Сравните</b> обществото на Атина и Спарта.</li>
+  <li><b>Обясните</b> причините и последиците от Гръко-персийските и Пелопонеската война.</li>
+  <li><b>Оцените</b> наследството на гръцката култура, философия и наука.</li>
+ </ul></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="egeia" class="rev">
+ <h2><span class="n">II.</span>Егейският свят: Крит и Микена</h2>
+
+ <p><b>Егейският свят</b> – Крит, Континентална Гърция, Мала Азия и Тракия – е светът на героите от митовете, разкрит от археолозите.</p>
+ <h3>Критската (минойска) цивилизация</h3>
+ <figure class="side"><img src="s03_b74a2c.jpg" width="652" height="572" alt="Дворецът в Кносос и ритон с глава на бик" loading="lazy"><figcaption>Дворецът в Кносос и ритон с глава на бик</figcaption></figure>
+ <ul><li>Открита от <b>Артър Евънс</b>; наречена „минойска“ по цар <b>Минос</b>.</li><li>Критяните са „първите европейци“ и „учители на гърците“.</li><li>Дворецът в <b>Кносос</b> и митът за Тезей и Минотавъра.</li><li>Писмо <b>линеар А</b> и <b>линеар Б</b> (разчетено през 1952 г. от М. Вентрис).</li><li>Стенописите показват свят, който цени удоволствието.</li><li>Гибелта – изригването на о. <b>Тера</b> (ок. 1500 г. пр. Хр.).</li></ul>
+ <h3>Микенска Гърция и Троянската война</h3>
+ <div class="pair"><figure><img src="s04_26d251.jpg" width="827" height="759" alt="Лъвската порта в Микена – циклопски строеж" loading="lazy"><figcaption>Лъвската порта в Микена – циклопски строеж</figcaption></figure><figure><img src="s04_03ca2f.jpg" width="740" height="610" alt="„Маската на Агамемнон“ от Микена" loading="lazy"><figcaption>„Маската на Агамемнон“ от Микена</figcaption></figure></div>
+ <p><b>Ахейците</b> създават по-сурова и агресивна цивилизация – на воини, не на търговци. Строят циклопски стени, като Лъвската порта в Микена. През <b>XIII в. пр. Хр.</b> ахейските царе воюват срещу <b>Троя</b>, която препречва пътя към Анатолия и Проливите. Войната е възпята от <b>Омир</b> в „Илиада“ и „Одисея“, а <b>Хайнрих Шлиман</b> открива Троя и Микена.</p>
+ <figure class="side l"><img src="s05_8e5207.jpg" width="756" height="700" alt="Троянският кон – възстановка" loading="lazy"><figcaption>Троянският кон – възстановка</figcaption></figure>
+ <h3>„Тъмните векове“ (XI – IX в. пр. Хр.)</h3>
+ <p>Около 1200 г. пр. Хр. микенските дворци са разрушени, а линеар Б изчезва – няма писмени сведения. Идват <b>дорийците</b> – последната вълна индоевропейци; от сливането им с местното население се ражда елинската народност. Появяват се нови неща: <b>желязото</b> (железен плуг и меч) и <b>азбуката</b>, заета от финикийците, към която гърците добавят гласни звукове.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо „тъмните векове“ се наричат така?</span></button><div class="ans">Няма <i>писмени сведения</i> – дворците са разрушени и линеар Б изчезва.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="polis" class="rev">
+ <h2><span class="n">III.</span>Полисът и пътят към демокрацията</h2>
+
+ <div class="hmap"><div class="hm" id="hm1"><img src="s07_508d25.jpg" width="802" height="700" alt="Карта"></div><div><div class="mi" id="hm1i"><div class="t">Карта</div><div class="h">Изберете място</div><p>Древна Гърция – полиси и области. Натиснете номерата.</p></div><div class="ml" id="hm1l"></div></div></div>
+ <h3>Полисите и колонизацията</h3>
+ <p>Около <b>80 % от Гърция са планини</b> – затова тя е разпокъсана, а морето е път за търговия и колонии. Възниква <b>полисът</b> (VIII – VII в. пр. Хр.) – град държава с акропол, агора и пристанище. Гражданинът е свободен собственик на земя.</p>
+ <p>Липсата на земя и бедността водят до <b>Великата колонизация</b> (VIII – VI в. пр. Хр.) – към Черноморието, Южна Италия („Велика Гърция“) и Сицилия. Метрополията и колонията почитат общ бог покровител.</p>
+ <figure class="big"><img src="s06_9ba128.jpg" width="1400" height="627" alt="Великата гръцка колонизация (VIII – VI в. пр. Хр.)" loading="lazy"><figcaption>Великата гръцка колонизация (VIII – VI в. пр. Хр.)</figcaption></figure>
+ <h3>Тирани и законодатели</h3>
+ <div class="cards"><div class="card"><div class="t">Аристокрацията</div><div class="h">Властта на знатните</div><p>Царете отстъпват властта на знатните и богатите.</p></div><div class="card"><div class="t">Тираните</div><div class="h">Един човек със сила</div><p>Тогава „тиран“ не значи жестокост – строят храмове, театри, водопроводи.</p></div><div class="card"><div class="t">Законодателите</div><div class="h">Писаният закон</div><p>Ликург – в Спарта; Драконт и Солон – в Атина.</p></div></div>
+ <h3>Атина – пътят към демокрацията</h3>
+ <figure class="side"><img src="s08_1f8462.jpg" width="250" height="417" alt="Солон – законодателят на Атина" loading="lazy"><figcaption>Солон – законодателят на Атина</figcaption></figure>
+ <ul><li><b>Аристокрацията</b> – 9 архонти за 1 година, после влизат в Ареопага.</li><li><b>Драконт</b> (VII в. пр. Хр.) – първите писани закони; „драконови мерки“.</li><li><b>Солон</b> (594 г. пр. Хр.) – премахва робството за дългове; правата зависят от имуществото, а не от произхода.</li><li><b>Пизистрат</b> – тиранът (ок. 560 г.): благоустройство и празници.</li><li><b>Клистен</b> (508 г. пр. Хр.) – модел на демокрацията; остракизъм.</li></ul>
+ <h3>Институциите на атинската демокрация</h3>
+ <div class="pair"><figure><img src="s09_568ec8.jpg" width="890" height="530" alt="Народното събрание на хълма Пникс" loading="lazy"><figcaption>Народното събрание на хълма Пникс</figcaption></figure><figure><img src="s09_e0feda.jpg" width="1251" height="700" alt="Остракон с името на Перикъл" loading="lazy"><figcaption>Остракон с името на Перикъл</figcaption></figure></div>
+ <div class="cards"><div class="card"><div class="t">Законодателна</div><div class="h">Еклесия</div><p>Народното събрание на хълма Пникс – всички граждани мъже (ок. 40 000); гласуване с ръка; остракизъм.</p></div><div class="card"><div class="t">Подготовка</div><div class="h">Съветът на 500-те</div><p>Буле – подготвя законите; членовете се избират чрез жребий.</p></div><div class="card"><div class="t">Изпълнителна</div><div class="h">10 стратези</div><p>Перикъл е първи стратег (443 – 429 г. пр. Хр.).</p></div><div class="card"><div class="t">Съдебна</div><div class="h">Хелиея</div><p>Съд със съдебни заседатели.</p></div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво е остракизъм?</span></button><div class="ans">Гласуване с <i>остракон</i> (глинен къс) за изгонване на опасен за демокрацията гражданин.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="obshtestvo" class="rev">
+ <h2><span class="n">IV.</span>Обществото: Атина и Спарта</h2>
+
+ <figure class="big"><img src="s10_e77a08.jpg" width="1024" height="833" alt="Атинската агора – център на обществения живот" loading="lazy"><figcaption>Атинската агора – център на обществения живот</figcaption></figure>
+ <h3>Атинският полис</h3>
+ <div class="pyr">
+  <button class="l2">Граждани<small>мъже, родени от атински родители – Еклесия, съдилища, армия</small></button>
+  <button class="l3">Жените<small>без политически права – домът и семейството</small></button>
+  <button class="l4">Метеки<small>чужденци – занаятчии и търговци; свободни, но без граждански права, плащат данък</small></button>
+  <button class="l5">Роби<small>собственост на господаря – рудниците в Лаврион, домакинството</small></button>
+  <p>Натиснете всяка група.</p>
+ </div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Каква част от населението има политически права?</span></button><div class="ans">Само <i>гражданите мъже</i> – малка част от населението; жените, метеките и робите нямат права.</div></div>
+ <h3>Спарта – държава на воините</h3>
+ <figure class="side"><img src="s11_c6b76e.jpg" width="435" height="700" alt="Спартански воин (хоплит)" loading="lazy"><figcaption>Спартански воин (хоплит)</figcaption></figure>
+ <ul><li><b>Спартиати</b> – пълноправни граждани, воини.</li><li><b>Периеци</b> – свободни, без политически права.</li><li><b>Илоти</b> – зависими земеделци, държавни роби.</li><li><b>Възпитанието</b>: от 7 години – в държавни отряди; дисциплина, издръжливост, послушание.</li><li><b>Устройството</b>: двама царе – военачалници; Герусия – Съвет на старейшините; Апела – Народното събрание; 5 ефори.</li></ul>
+ <div class="tw"><table><tr><th></th><th>Атина</th><th>Спарта</th></tr><tr><td>Власт</td><td>демокрация – Еклесия</td><td>двама царе, Герусия, ефори</td></tr><tr><td>Граждани</td><td>всички мъже атиняни</td><td>само спартиатите</td></tr><tr><td>Възпитание</td><td>за гражданин – образование, изкуство</td><td>за воин – от 7 години в отряди</td></tr><tr><td>Стопанство</td><td>търговия, занаяти, флот</td><td>земеделие с труда на илотите</td></tr></table></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="voini" class="rev">
+ <h2><span class="n">V.</span>Войните: с Персия и Пелопонеската</h2>
+
+ <h3>Гръко-персийските войни (492 – 449 г. пр. Хр.)</h3>
+ <figure class="big"><img src="s12_5abf05.jpg" width="963" height="817" alt="Гръко-персийските войни – походи и битки" loading="lazy"><figcaption>Гръко-персийските войни – походи и битки</figcaption></figure>
+ <p>Поводът е <b>Йонийското въстание</b> (499 г.), на което Атина помага.</p>
+ <div class="cards"><div class="card"><div class="t">490 г. пр. Хр.</div><div class="h">Маратон</div><p>Атиняните, водени от Милтиад, побеждават персите.</p></div><div class="card"><div class="t">480 г. пр. Хр.</div><div class="h">Термопили</div><p>Цар Леонид и 300-те спартанци.</p></div><div class="card"><div class="t">480 г. пр. Хр.</div><div class="h">Саламин</div><p>Темистокъл и атинският флот разгромяват персите.</p></div><div class="card"><div class="t">479 г. пр. Хр.</div><div class="h">Платея</div><p>Последната голяма победа на суша.</p></div></div>
+ <figure class="side l"><img src="s12_5ca9f2.jpg" width="400" height="512" alt="Цар Леонид – паметник при Термопилите" loading="lazy"><figcaption>Цар Леонид – паметник при Термопилите</figcaption></figure>
+ <p>Последици: създаден е <b>Делоският (Атински) морски съюз</b>, Атина става първа морска сила, а през 449 г. е сключен <b>Калиевият мир</b>.</p>
+ <h3>Златният век на Перикъл (443 – 429 г. пр. Хр.)</h3>
+ <figure class="side"><img src="s13_caf356.jpg" width="470" height="540" alt="Перикъл – бюст" loading="lazy"><figcaption>Перикъл – бюст</figcaption></figure>
+ <p>Перикъл е първи стратег, избиран многократно. Въвежда <b>заплащане за обществени длъжности</b>. Атина става „училище на Елада“ – обновен е Акрополът с Партенона, творят Фидий, драматурзите и философите. Делоският съюз се превръща в атинска „империя“.</p>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Надгробното слово на Перикъл</b><span class="who2">Перикъл, по Тукидид</span></div></div><blockquote>„Нашето държавно устройство… се нарича демокрация, защото управлението е в ръцете не на малцина, а на мнозинството.“</blockquote><p class="src">Тукидид, „История на Пелопонеската война“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Защо устройството се нарича демокрация?</span></button><div class="ans">защото властта е в ръцете на мнозинството, а не на малцина</div></div></div>
+ <h3>Пелопонеската война (431 – 404 г. пр. Хр.)</h3>
+ <figure class="side"><img src="s14_da6d06.jpg" width="550" height="700" alt="Атински и спартански хоплити" loading="lazy"><figcaption>Атински и спартански хоплити</figcaption></figure>
+ <ul><li><b>Причини:</b> Атинският морски съюз срещу Пелопонеския съюз; „растящата мощ на Атина“ плаши Спарта (Тукидид).</li><li><b>Ход:</b> 431 г. – начало; чума в Атина, смъртта на Перикъл; Сицилианската експедиция (415 – 413) – катастрофа; Спарта получава персийско злато.</li><li><b>Последици:</b> 404 г. – Атина капитулира, Тридесетте тирани; всички полиси отслабват, а по-късно Македония подчинява Елада.</li></ul>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Как Гръко-персийските войни водят до Пелопонеската война?</span></button><div class="ans">Победата прави Атина <i>първа морска сила</i> начело на Делоския съюз; растящата ѝ мощ плаши Спарта.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="bogove" class="rev">
+ <h2><span class="n">VI.</span>Богове и герои. Олимпийските игри</h2>
+
+ <div class="pair"><figure><img src="s15_5e56ed.jpg" width="437" height="457" alt="Зевс и Хера – релеф" loading="lazy"><figcaption>Зевс и Хера – релеф</figcaption></figure><figure><img src="s15_e1582b.jpg" width="582" height="764" alt="Херакъл – скулптура" loading="lazy"><figcaption>Херакъл – скулптура</figcaption></figure></div>
+ <ul><li><b>Митологията</b> – антропоморфни богове с човешки облик и характер; безсмъртни, но с човешки страсти.</li><li><b>Олимп – 12-те богове</b>: Зевс, Хера, Посейдон, Атина, Аполон, Артемида… Хадес – подземното царство.</li><li><b>Героите</b> – полубогове: Херакъл, Ахил, Тезей, Персей.</li><li><b>Светилища и оракули</b> – храмът е домът на бога; Делфийският оракул – Пития; Елевзинските мистерии.</li></ul>
+ <h3>Олимпийските игри</h3>
+ <figure class="side"><img src="s16_5107fd.jpg" width="787" height="1400" alt="Статуята на Зевс в Олимпия – дело на Фидий (възстановка)" loading="lazy"><figcaption>Статуята на Зевс в Олимпия – дело на Фидий (възстановка)</figcaption></figure>
+ <p>От <b>776 г. пр. Хр.</b> в Олимпия, в чест на Зевс, на всеки 4 години. По време на игрите има <b>свещено примирие</b> – войните спират. Състезанията са бягане, пентатлон, борба, юмручен бой и колесници. Наградата е <b>маслинов венец</b> и слава за целия полис.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо игрите обединяват елините?</span></button><div class="ans">Свещеното примирие спира войните, а всички полиси почитат общия бог Зевс – <i>елинско единство</i>.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="filosofi" class="rev">
+ <h2><span class="n">VII.</span>Философите за властта</h2>
+
+ <div class="pair"><figure><img src="s17_5b5295.jpg" width="250" height="333" alt="Сократ – бюст" loading="lazy"><figcaption>Сократ – бюст</figcaption></figure><figure><img src="s17_318e59.jpg" width="1200" height="600" alt="Платон – паметник пред Академията в Атина" loading="lazy"><figcaption>Платон – паметник пред Академията в Атина</figcaption></figure></div>
+ <div class="cards"><div class="card"><div class="t">469 – 399 г. пр. Хр.</div><div class="h">Сократ</div><p>„Познай себе си!“ – разговор, въпроси. Пита дали трябва да управлява некомпетентното мнозинство. Осъден на смърт (бучиниш).</p></div><div class="card"><div class="t">„Държавата“</div><div class="h">Платон</div><p>Идеалната държава – управляват философите; 3 съсловия: управници, пазители, производители.</p></div><div class="card"><div class="t">„Политика“</div><div class="h">Аристотел</div><p>Критерий: общата полза или интересът на управляващите.</p></div></div>
+ <figure class="side"><img src="s18_01491c.jpg" width="192" height="257" alt="Аристотел – бюст" loading="lazy"><figcaption>Аристотел – бюст</figcaption></figure>
+ <div class="tw"><table><tr><th>Кой управлява</th><th>Правилна форма</th><th>Отклонение</th></tr><tr><td>един</td><td>монархия</td><td>тирания</td></tr><tr><td>малцина</td><td>аристокрация</td><td>олигархия</td></tr><tr><td>мнозинството</td><td>политйя</td><td>демокрация</td></tr></table></div>
+ <p style="font-style:italic;color:var(--wine)">„Човекът е същество, създадено за живот в полиса.“ – Аристотел</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо Платон и Аристотел критикуват демокрацията?</span></button><div class="ans">Смятат, че некомпетентното мнозинство управлява в своя изгода, а не за <i>общата полза</i>.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="kultura" class="rev">
+ <h2><span class="n">VIII.</span>Древногръцката култура</h2>
+
+ <figure class="big"><img src="s19_dce0db.jpg" width="964" height="528" alt="Дорийски, йонийски и коринтски ордер" loading="lazy"><figcaption>Дорийски, йонийски и коринтски ордер</figcaption></figure>
+ <div class="cards"><div class="card"><div class="t">Архитектура</div><div class="h">Трите ордера</div><p>Дорийски – прост капител (Партенонът); йонийски – волути (Ерехтейонът); коринтски – листа от акант.</p></div><div class="card"><div class="t">Атинският акропол</div><div class="h">При Перикъл</div><p>Възстановен под ръководството на Фидий: Партенонът, Ерехтейонът, Пропилеите, храмът на Нике.</p></div><div class="card"><div class="t">Скулптура</div><div class="h">Красивото тяло</div><p>Мирон – „Дискобол“; Поликлет – „Дорифор“; Фидий – Атина Партенос, Зевс Олимпийски.</p></div></div>
+ <p>Живописта е запазена върху <b>вазите</b> – черно- и червенофигурни, със сцени от митовете и бита.</p>
+ <h3>Театърът</h3>
+ <figure class="big"><img src="s21_27d8ba.jpg" width="1280" height="585" alt="Древногръцки театър – представление" loading="lazy"><figcaption>Древногръцки театър – представление</figcaption></figure>
+ <p>Театърът се ражда от празненствата на <b>Дионис</b>. <b>Трагедия</b> – Есхил, Софокъл, Еврипид; <b>комедия</b> – Аристофан. Театрите са на склона на хълм, с орхестра и сцена; играят само мъже с маски, а таксата е нищожна – държавата поощрява.</p>
+ <h3>Литература, история, наука</h3>
+ <figure class="side"><img src="s22_76a1d5.jpg" width="250" height="435" alt="Херодот – „бащата на историята“" loading="lazy"><figcaption>Херодот – „бащата на историята“</figcaption></figure>
+ <ul><li><b>Литература:</b> Омир, Хезиод; лирика – Сапфо, Пиндар; Езоп – басни.</li><li><b>История:</b> Херодот – „бащата на историята“; Тукидид – Пелопонеската война.</li><li><b>Философия и наука:</b> Талес, Питагор, Хераклит, Демокрит – атомите; Хипократ – медицината.</li></ul>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="aleksandar" class="rev">
+ <h2><span class="n">IX.</span>Македония и Александър Велики</h2>
+
+ <figure class="big"><img src="s23_62c0cc.jpg" width="1240" height="900" alt="Македонската фаланга – възстановка" loading="lazy"><figcaption>Македонската фаланга – възстановка</figcaption></figure>
+ <ul><li>Македония е на север от Елада, столица <b>Пела</b>; гърците смятат македонците за „варвари“.</li><li><b>Филип II</b> (359 – 336 г. пр. Хр.) – дипломат и арбитър в споровете на полисите; македонската фаланга (16 реда, сариси над 6 м) и конницата на хетайрите.</li><li>Демостен се бори срещу Филип; <b>338 г. – Херонея</b>, Елада губи свободата си; 337 г. – Коринтският съюз; 336 г. Филип е убит.</li></ul>
+ <h3>Александър Велики (336 – 323 г. пр. Хр.)</h3>
+ <figure class="big"><img src="s24_e2b5b0.jpg" width="1208" height="756" alt="Битката при Исос – римска мозайка" loading="lazy"><figcaption>Битката при Исос – римска мозайка</figcaption></figure>
+ <figure class="big"><img src="s24_10b6d4.jpg" width="1339" height="756" alt="Походът на Александър Велики" loading="lazy"><figcaption>Походът на Александър Велики</figcaption></figure>
+ <div class="cards"><div class="card"><div class="t">334 г.</div><div class="h">Граник</div><p>Първата победа над персите.</p></div><div class="card"><div class="t">333 г.</div><div class="h">Исос</div><p>Цар Дарий бяга.</p></div><div class="card"><div class="t">332 г.</div><div class="h">Египет</div><p>Тир, Египет, основаване на Александрия.</p></div><div class="card"><div class="t">331 г.</div><div class="h">Гавгамела</div><p>Краят на Персийската империя.</p></div><div class="card"><div class="t">327 – 326 г.</div><div class="h">Индия</div><p>Битка с цар Пор.</p></div><div class="card"><div class="t">323 г.</div><div class="h">Вавилон</div><p>Смъртта на Александър; диадохите делят империята.</p></div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>На кои държави се разпада империята?</span></button><div class="ans">Египет (Птолемеи), държавата на Селевкидите и Македония.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="elinizam" class="rev">
+ <h2><span class="n">X.</span>Елинизмът (323 – 31 г. пр. Хр.)</h2>
+
+ <figure class="big"><img src="s25_54e6bb.jpg" width="1128" height="820" alt="Елинистическа Александрия – възстановка" loading="lazy"><figcaption>Елинистическа Александрия – възстановка</figcaption></figure>
+ <p>Понятието <b>„елинизъм“</b> е въведено от Й. Г. Дройзен – синтез на гръцката и източните култури, с общ език <b>койне</b>. Центрове: <b>Александрия</b> (Библиотеката, Мусейонът, Фаросът), Пергам, Антиохия, Родос.</p>
+ <figure class="side"><img src="s25_3135ae.jpg" width="800" height="487" alt="Светът според Ератостен" loading="lazy"><figcaption>Светът според Ератостен</figcaption></figure>
+ <ul><li><b>Евклид</b> – геометрията.</li><li><b>Ератостен</b> – изчислява обиколката на Земята.</li><li><b>Архимед</b>; <b>Аристарх</b> – хелиоцентризъм.</li><li>Градоустройство – Хиподамова система: правоъгълна мрежа от улици.</li></ul>
+ <div class="pair"><figure><img src="s26_00237e.jpg" width="800" height="720" alt="„Лаокоон и синовете му“ – Музеи на Ватикана" loading="lazy"><figcaption>„Лаокоон и синовете му“ – Музеи на Ватикана</figcaption></figure><figure><img src="s26_9c56ce.jpg" width="320" height="486" alt="„Умиращият гал“ – Пергамска школа" loading="lazy"><figcaption>„Умиращият гал“ – Пергамска школа</figcaption></figure></div>
+ <p>Скулптурата изобразява драма, страдание и движение – „Венера Милоска“, „Нике от Самотраке“, Пергамският олтар. Философията търси личното щастие: <b>Епикур</b> – в душевния покой; <b>стоиците</b> (Зенон) – в добродетелта и разума; <b>циниците</b> (Диоген) – в отричането на обществото.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо Елада е „люлката на европейската цивилизация“?</span></button><div class="ans">Демокрацията, философията, науката, театърът, Олимпийските игри – елинизмът ги разпространява от Египет до Индия.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="kraj" class="rev">
+ <h2><span class="n">XI.</span>Обобщение</h2>
+ <div class="tw"><table><tr><th>Година</th><th>Събитие</th></tr><tr><td>ок. 1500 г. пр. Хр.</td><td>изригването на Тера – краят на Крит</td></tr><tr><td>XIII в. пр. Хр.</td><td>Троянската война</td></tr><tr><td>776 г. пр. Хр.</td><td>първите Олимпийски игри</td></tr><tr><td>594 г. пр. Хр.</td><td>реформите на Солон</td></tr><tr><td>508 г. пр. Хр.</td><td>Клистен – демокрацията</td></tr><tr><td>490 / 480 г. пр. Хр.</td><td>Маратон / Термопили и Саламин</td></tr><tr><td>443 – 429 г. пр. Хр.</td><td>Перикъл</td></tr><tr><td>431 – 404 г. пр. Хр.</td><td>Пелопонеската война</td></tr><tr><td>399 г. пр. Хр.</td><td>смъртта на Сократ</td></tr><tr><td>338 г. пр. Хр.</td><td>Херонея</td></tr><tr><td>334 – 323 г. пр. Хр.</td><td>походите на Александър</td></tr><tr><td>323 – 31 г. пр. Хр.</td><td>елинистическата епоха</td></tr></table></div>
+ <h3>Основни понятия</h3>
+ <div class="cpt"><button><b>полис</b><span>Натиснете за обяснение</span><em>град държава – град, селища и земи</em></button><button><b>демокрация</b><span>Натиснете за обяснение</span><em>„власт на народа“ – управлява мнозинството граждани</em></button><button><b>остракизъм</b><span>Натиснете за обяснение</span><em>изгонване на опасен гражданин чрез гласуване с остракон</em></button><button><b>метеки</b><span>Натиснете за обяснение</span><em>чужденци в Атина – свободни, без граждански права</em></button><button><b>илоти</b><span>Натиснете за обяснение</span><em>зависими земеделци в Спарта, държавни роби</em></button><button><b>тиран</b><span>Натиснете за обяснение</span><em>човек, взел властта със сила</em></button><button><b>ордер</b><span>Натиснете за обяснение</span><em>система от колона и греда – дорийски, йонийски, коринтски</em></button><button><b>елинизъм</b><span>Натиснете за обяснение</span><em>синтез на гръцката и източните култури след Александър</em></button></div>
+ <h3>Кой го е казал?</h3>
+ <div class="quotes"><button class="qt" data-w="Сократ">„Познай себе си!“<span class="who"></span></button><button class="qt" data-w="Аристотел">„Човекът е същество, създадено за живот в полиса.“<span class="who"></span></button><button class="qt" data-w="Перикъл">„Нашето държавно устройство… се нарича демокрация.“<span class="who"></span></button><button class="qt" data-w="Протагор – идеалът на гръцката скулптура">„Човекът е мярка за всички неща.“<span class="who"></span></button></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="vaprosi" class="rev">
+ <h2><span class="n">XII.</span>Въпроси за проверка</h2>
+ <p style="color:var(--soft);font-style:italic">Отговорете устно, после натиснете въпроса, за да видите отговора.</p>
+ <div id="qs"></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<footer>Древна Елада · урок по История и цивилизации · Елена Бургова, ЕГ „Пловдив“</footer>
+</main>
+<div id="lb"><img alt=""></div>
+
+<script>
+{
+let lock=0;
+const Q=[["Коя е първата европейска цивилизация?", "Критската (минойска) – дворецът в <i>Кносос</i>."], ["Какво е полисът?", "Град държава с акропол, агора и пристанище; гражданинът е свободен собственик на земя."], ["Какви са реформите на Солон?", "Премахва <i>робството за дългове</i>; правата зависят от имуществото."], ["Кои са институциите на атинската демокрация?", "Еклесия, Съветът на 500-те, 10 стратези, хелиея."], ["С какво се различава Спарта от Атина?", "Двама царе и ефори; гражданите са само спартиатите – воини; илотите обработват земята."], ["Кои са битките в Гръко-персийските войни?", "Маратон (490), Термопили и Саламин (480), Платея (479)."], ["Какви са последиците от Пелопонеската война?", "Атина капитулира (404), полисите отслабват, Македония подчинява Елада."], ["Кои са формите на управление според Аристотел?", "Монархия, аристокрация, политйя и отклоненията им – тирания, олигархия, демокрация."], ["Кои са трите ордера?", "Дорийски, йонийски, коринтски."], ["Какво е елинизъм?", "Синтез на гръцката и източните култури (323 – 31 г. пр. Хр.); център – Александрия."]];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="qa"><button aria-expanded="false"><span class="num">${i+1}</span><span>${q[0]}</span></button><div class="ans">${q[1]}</div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.cpt button,.pyr button').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+const HINT='Кой го е казал? Натиснете';
+document.querySelectorAll('.qt').forEach(b=>{const w=b.querySelector('.who');w.textContent=HINT;b.addEventListener('click',()=>{const o=b.classList.toggle('open');w.textContent=o?'— '+b.dataset.w:HINT})});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();lock=Date.now()+1200;scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:document.querySelector('nav').offsetHeight+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+const MAPS=[["hm1", 802, 700, [[258, 380, "Микена", "XVI – XII в. пр. Хр.", "Център на ахейците; Лъвската порта и „маската на Агамемнон“."], [537, 120, "Троя", "XIII в. пр. Хр.", "Ахейските царе воюват срещу Троя – „Илиада“ на Омир."], [508, 627, "Кносос", "ок. 1500 г. пр. Хр.", "Дворецът на критските царе; митът за Тезей и Минотавъра."], [357, 362, "Атина", "V в. пр. Хр.", "Родината на демокрацията; „училище на Елада“ при Перикъл."], [244, 475, "Спарта", "VIII – IV в. пр. Хр.", "Държавата на воините; законите на Ликург."], [653, 377, "Милет", "499 г. пр. Хр.", "Център на Йонийското въстание срещу персите; родината на Талес."]]]];
+MAPS.forEach(([id,W,H,P])=>{const hm=document.getElementById(id),mi=document.getElementById(id+'i'),ml=document.getElementById(id+'l');
+P.forEach((p,i)=>{const b=document.createElement('button');b.className='pin';b.textContent=i+1;b.style.left=(p[0]/W*100)+'%';b.style.top=(p[1]/H*100)+'%';b.setAttribute('aria-label',p[2]);b.onclick=()=>sel(i);hm.appendChild(b);
+const c=document.createElement('button');c.textContent=(i+1)+'. '+p[2];c.onclick=()=>sel(i);ml.appendChild(c)});
+const pins=hm.querySelectorAll('.pin'),chips=ml.querySelectorAll('button');
+function sel(i){const p=P[i];mi.innerHTML=`<div class="t">${p[3]}</div><div class="h">${i+1}. ${p[2]}</div><p>${p[4]}</p>`;pins.forEach((x,k)=>x.classList.toggle('on',k===i));chips.forEach((x,k)=>x.classList.toggle('on',k===i))}});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('figure')||t.closest('.doc'))){lbi.src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&Date.now()>lock){const n=document.getElementById('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}})}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>navObs.observe(s));
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>

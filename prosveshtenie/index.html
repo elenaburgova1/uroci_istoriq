@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Просвещението</title>
+<style>
+/* VOICE: учебник-урок, спокоен и четивен, за 9. клас
+   IDEA: страница от стара печатна книга – „Енциклопедията“ на пергамент
+   PICTURE: инфографиката и слайдовете като големи гравюри с надписи
+   COLOUR and TYPE: пергамент, черен текст, бордо и злато; Georgia навсякъде
+   LAYOUT: една колона с план отгоре, раздели, които се плъзгат надолу */
+:root{color-scheme:light;--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#4a3f33;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{transition:none!important;opacity:1!important;transform:none!important}}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip;
+ background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed;}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.28);z-index:0}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--wine);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,233,210,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--wine);color:#fff}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:0 18px 60px}
+header{position:relative;z-index:1;text-align:center;padding:clamp(40px,8vw,90px) 18px 30px}
+header .k{font-size:15px;letter-spacing:.05em;color:var(--wine)}
+h1{font-size:clamp(44px,8vw,80px);line-height:1.02;margin:.15em 0;font-weight:normal}
+header p{font-size:19px;color:var(--soft);font-style:italic;max-width:640px;margin:10px auto 0}
+.orn{color:var(--gold);font-size:26px;letter-spacing:.4em;margin:14px 0}
+.start{display:inline-block;margin-top:18px;padding:12px 26px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;border-radius:30px}
+.start:hover{background:var(--wine);color:#fff}
+section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,46px);margin:28px 0;box-shadow:0 2px 0 #e6d6b0,0 10px 30px rgba(90,60,20,.1)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:normal;margin:0 0 .6em;color:var(--ink);text-wrap:balance}
+h2 .n{display:block;font-size:16px;color:var(--wine);font-style:italic;margin-bottom:6px}
+h3{font-size:23px;font-weight:normal;font-style:italic;color:var(--wine);margin:1.4em 0 .5em}
+b,strong{color:#000}
+blockquote,.q{font-style:italic}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}
+.goals{background:#f1e4c3;border-left:4px solid var(--gold);padding:14px 20px;margin-top:18px;border-radius:0 6px 6px 0}
+figure{margin:26px 0}
+figure img{width:100%;height:auto;display:block;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);cursor:zoom-in;border-radius:2px}
+figcaption{font-size:15px;color:var(--soft);text-align:center;font-style:italic;margin-top:10px}
+.big{margin-left:clamp(-60px,-6vw,0px);margin-right:clamp(-60px,-6vw,0px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0}
+.card{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card .t{font-size:13px;color:var(--wine);text-transform:none;font-style:italic}
+.card .h{font-size:20px;margin:2px 0 6px}
+.card p{margin:0;font-size:16px}
+/* разделение на властите */
+.pow{border:1px dashed var(--gold);border-radius:8px;padding:18px;margin:22px 0;background:#fbf6e8}
+.pow .tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}
+button{font:inherit;cursor:pointer}
+.tabs button{min-height:44px;padding:8px 18px;border-radius:24px;border:1.5px solid var(--wine);background:transparent;color:var(--wine);font-size:16px}
+.tabs button.on{background:var(--wine);color:#fff}
+.boxes{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.bx{flex:1 1 180px;max-width:260px;text-align:center;background:#fff;border:2px solid var(--ink);border-radius:6px;padding:14px;transition:transform .4s,opacity .4s}
+.bx .h{font-size:19px;font-weight:bold}.bx p{margin:6px 0 0;font-size:15px}
+.bx.hide{opacity:0;transform:scale(.6);pointer-events:none;position:absolute;visibility:hidden}
+.pow .note{text-align:center;font-style:italic;color:var(--soft);font-size:16px;margin:14px 0 0}
+/* аудио */
+.audio{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:#2a1a14;color:#f6ecd3;border-radius:8px;padding:18px 22px;margin:26px 0}
+.audio .ic{width:54px;height:54px;border-radius:50%;background:var(--gold);display:grid;place-items:center;flex:none}
+.audio .tx{flex:1 1 200px}.audio .tx b{color:#fff;display:block;font-size:19px;font-weight:normal}
+.audio .tx span{font-size:14px;opacity:.8;font-style:italic}
+.audio audio{flex:1 1 260px;width:100%}
+/* слайдове */
+.deck{margin:26px 0}
+.deck .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.deck .hd b{font-weight:normal;font-size:20px;font-style:italic;color:var(--wine)}
+.stage{position:relative;aspect-ratio:1376/768;background:#111;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;cursor:zoom-in}
+.stage img.on{opacity:1}
+.ctr{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.ctr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);background:#fff;color:var(--wine);font-size:20px}
+.ctr button:hover{background:var(--wine);color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots button{width:13px;height:13px;padding:0;border-radius:50%;border:1px solid var(--wine);background:transparent}
+.dots button.on{background:var(--wine)}
+/* въпроси */
+.qa{margin:14px 0;border:1px solid var(--line);border-radius:6px;background:#fff9ea;overflow:hidden}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:14px 18px;font-size:17px;color:var(--ink);display:flex;gap:12px;align-items:flex-start;min-height:44px}
+.qa button .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:14px}
+.qa button:after{content:"＋";margin-left:auto;color:var(--wine)}
+.qa.open button:after{content:"－"}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;padding:0 18px 0 58px;font-size:16px;color:#2b2016}
+.qa.open .ans{max-height:400px;padding-bottom:16px}
+.qa .ans i{color:var(--wine)}
+/* кой го е казал */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0}
+.qt{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:18px;text-align:left;font-size:17px;font-style:italic;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.qt .who{font-style:normal;color:var(--wine);margin-top:12px;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{flex:1 1 240px;display:block;padding:16px 18px;border:1.5px solid var(--wine);border-radius:8px;color:var(--wine);text-decoration:none;background:#fff9ea}
+.links a:hover{background:var(--wine);color:#fff}
+.links a span{display:block;font-size:14px;font-style:italic;opacity:.85}
+.top{display:block;text-align:right;font-size:15px;margin-top:20px}.top a{color:var(--wine)}
+.rev{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;box-shadow:0 0 40px #000}
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:10px 0 40px}
+@media(max-width:600px){body{font-size:17px}.big{margin:20px 0}section{padding:20px 16px}}
+
+/* заглавна страница */
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;padding:0;overflow:hidden;background:#2a1a10}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%,rgba(20,12,6,.25) 45%,rgba(20,12,6,.88) 100%)}
+.hero .box{position:relative;z-index:1;padding:0 20px clamp(26px,5vw,56px);max-width:900px}
+.hero .k{color:#f6e3b4;text-shadow:0 1px 6px #000;font-size:16px}.hero p{text-shadow:0 1px 8px #000}.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{color:#f3e6c8}.hero .orn{color:#d9b36a}
+.hero .start{color:#fff;border-color:#f0d9a0}.hero .start:hover{background:#f0d9a0;color:#2a1a10}
+.hero .cap{position:absolute;z-index:1;right:12px;top:10px;font-size:13px;font-style:italic;color:#f3e6c8;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:12px;max-width:70%}
+.hero .who{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hero .who span{font-size:14px;border:1px solid rgba(240,217,160,.6);border-radius:16px;padding:3px 12px;color:#f3e6c8}
+/* картини до текста */
+figure.side{float:right;width:min(38%,300px);margin:4px 0 16px 24px}
+figure.side.l{float:left;margin:4px 24px 16px 0}
+figure.side img{background:#fff}
+section:after{content:"";display:block;clear:both}
+h3{clear:both}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:22px 0}
+.pair figure{margin:0}.pair img{aspect-ratio:3/4;object-fit:cover}
+/* документи */
+.doc{clear:both;background:#efe2bf;border:1px solid #cdb37a;border-radius:6px;padding:22px clamp(16px,3vw,30px);margin:28px 0;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.doc .dh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.doc .dh img{width:72px;height:88px;object-fit:cover;border-radius:50%/42%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none;cursor:zoom-in;background:#fff}
+.doc .lbl{display:block;font-size:13px;color:var(--wine);font-style:italic}
+.doc .dh b{display:block;font-size:21px;font-weight:normal;line-height:1.25}
+.doc .who2{font-size:15px;color:var(--soft)}
+.doc blockquote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--wine);font-size:17px;line-height:1.7}
+.doc .src{text-align:right;font-size:14px;font-style:italic;color:var(--soft);margin:8px 0 14px}
+.doc .qh{font-weight:bold;margin:0 0 4px}
+.doc .qa{background:#fbf5e3}
+/* кой кой е */
+.who-game{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start;margin:24px 0}
+.who-game figure{margin:0}
+.wl button{display:block;width:100%;text-align:left;min-height:44px;margin:0 0 8px;padding:10px 14px;border:1px solid var(--line);border-radius:6px;background:#fff9ea;font-size:16px;color:var(--ink)}
+.wl button b{color:var(--wine);margin-right:6px}
+.wl button .h{display:none;font-size:15px;color:var(--soft)}
+.wl button.open .h{display:block}.wl button .nm{color:var(--soft);font-style:italic}.wl button.open .nm{color:var(--ink);font-style:normal;font-weight:bold}
+@media(max-width:700px){figure.side,figure.side.l{float:none;width:100%;max-width:340px;margin:16px auto}.who-game{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="top" class="hero">
+ <img src="salon.jpg" alt="Литературният салон на мадам Жофрен">
+ <span class="cap">Шарл Льомоние, „Литературният салон на мадам Жофрен през 1755 г.“</span>
+ <div class="box">
+  <div class="k">История и цивилизации · 9. клас</div>
+  <h1>Просвещението</h1>
+  <div class="k" style="font-size:18px;font-style:italic;margin-top:6px">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="orn">✦ ✦ ✦</div>
+  <p>Векът на разума – XVIII век: от телескопа на Галилей до „Енциклопедията“ на Дидро</p>
+  <div class="who"><span>Нютон</span><span>Лок</span><span>Монтескьо</span><span>Волтер</span><span>Русо</span><span>Дидро</span></div>
+  <a class="start" href="#vavedenie">Започваме ↓</a>
+ </div>
+</header>
+<nav><div class="in" id="nav">
+ <a href="#vavedenie">Въведение</a><a href="#nauka">Научната революция</a><a href="#lok">Джон Лок</a><a href="#francia">Монтескьо и Волтер</a><a href="#ruso">Русо</a><a href="#znanie">Енциклопедията и салоните</a><a href="#kraj">Заключение</a><a href="#vaprosi">Въпроси</a>
+</div></nav>
+<main>
+
+<section id="vavedenie" class="rev">
+ <h2><span class="n">I.</span>Въведение</h2>
+<figure class="side"><img src="istina.jpg" width="484" height="700" alt="Гравюра за „Енциклопедията“: Истината между Философията и Разума"><figcaption>Гравюра за „Енциклопедията“: Истината между Философията и Разума</figcaption></figure>
+ <p>Представете си свят, в който властта на краля се смята за дадена пряко от Бога, църковните догми не подлежат на съмнение, а всяка нова научна идея рискува да бъде обявена за ерес. Как шепа мислители и учени през XVII и XVIII век успяват да пробият тази мрежа от традиционализъм и да положат основите на модерния свят — с неговите понятия за човешки права, свобода на словото и демокрация?</p>
+ <p>Добре дошли в урока за <b>Просвещението</b> — епохата, в която вярата в разума и научния прогрес преобръща изразените дотогава възгледи за държавата, обществото и човека.</p>
+ <div class="goals">
+ <p><b>Основни учебни цели:</b></p>
+ <ul>
+  <li>Да разберете същността на Просвещението и ролята на Научната революция за промяната на светогледа.</li>
+  <li>Да анализирате учението за естествените права и обществения договор при Джон Лок и Жан-Жак Русо.</li>
+  <li>Да разграничите моделите за разделение на властите (Лок и Монтескьо) и концепцията за „просветения монарх“ на Волтер.</li>
+  <li>Да оцените значението на френската „Енциклопедия“ и литературните салони като двигатели за разпространение на знанията.</li>
+ </ul></div>
+</section>
+
+<section id="nauka" class="rev">
+ <h2><span class="n">II.</span>Раждането на Векът на разума и Научната революция</h2>
+ <p>През XVIII век Западна Европа навлиза в епоха, известна като <b>Векът на разума</b> или <b>Просвещението</b>. Това обществено и културно движение възниква на основата на хуманизма и Възраждането. Неговите корени са в Англия в края на XVII в., но то бързо завладява цяла Европа, като достига своя най-голям разцвет във Франция и Германия.</p>
+ <p>За да разберем Просвещението, трябва първо да погледнем към <b>Научната революция</b> на границата между XVII и XVIII век. До този момент водещото правило в средновековното мислене е било: <i>„Трябва да повярвам, за да разбера“</i>. Новата наука преобръща тази максима на 180 градуса: <i>„Трябва да разбера, за да повярвам“</i>.</p>
+ <figure><img src="newton.jpg" width="1200" height="825" alt="Исак Нютон – илюстрация от Жан-Леон Хюънс: призмата, телескопът, ябълката и планетите"><figcaption>Исак Нютон – илюстрация от Жан-Леон Хюънс: призмата, телескопът, ябълката и планетите</figcaption></figure>
+<h3>От телескопа на Галилей до закона на Нютон</h3>
+ <div class="cards">
+  <div class="card"><div class="t">1564 – 1642</div><div class="h">Галилео Галилей</div><p>Морските пътувания и нуждата от точни изчисления налагат изобретяването на уреди като телескопа. С негова помощ Галилей доказва, че наблюденията и експериментът са ключът към опознаването на природата.</p></div>
+  <div class="card"><div class="t">1642 – 1727</div><div class="h">Исак Нютон</div><p>Английският учен постига върха в синтеза на познанието. В своя труд <i>„Математически начала на натурфилософията“</i> той обединява астрономията и физиката и формулира <b>закона за всеобщата гравитация</b>. Според него всички тела във Вселената се привличат взаимно по определени закони.</p></div>
+ </div>
+ <p>Откритията на Нютон показват нещо фундаментално: Вселената не е хаотична или мистериозна, а представлява величествен, подреден механизъм. Щом физическият свят се подчинява на разумни закони, значи и човешкото общество може да бъде разбрано, преустроено и подобрено чрез разума.</p>
+ <figure class="big"><img src="info.jpg" width="2200" height="1228" alt="Инфографика: от църковна догма към научен метод" loading="lazy"><figcaption>От църковна догма към научен метод: „Повярвай, за да разбереш“ срещу „Разбери, за да повярваш“. Натиснете, за да увеличите.</figcaption></figure>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="lok" class="rev">
+ <h2><span class="n">III.</span>Английското Просвещение: Джон Лок – духовният баща</h2>
+<figure class="side"><img src="lok.jpg" width="865" height="1000" alt="Джон Лок – портрет от Готфрид Кнелер"><figcaption>Джон Лок – портрет от Готфрид Кнелер</figcaption></figure>
+ <p>Научната революция ражда нова водеща обществена група — <b>интелектуалците</b> (хората на умствения труд). Сред ранните просветители най-ярко се откроява английският философ <b>Джон Лок (1632 – 1704)</b>, наричан „духовният баща на Просвещението“.</p>
+ <p>В своя класически труд <i>„Два трактата за управлението“</i> (1689 г.) Лок развива три взаимносвързани концепции:</p>
+ <ol>
+  <li><b>Естествени права:</b> Всеки човек от раждането си притежава неизменими права — <b>право на живот, свобода и собственост</b>. Хората са равни по природа. Социалните разлики не са дадени от Бога или от „синя кръв“, а произтичат от средата и образованието.</li>
+  <li><b>Обществен договор:</b> Държавата не е божествена институция, а споразумение между свободни хора. Гражданите се съгласяват да предадат част от правата си на правителството, за да си осигурят мир, сигурност и защита на собствеността. Ако владетелят стане тиранин или не защитава правата им, хората имат пълното право да развалят договора и да го сменят.</li>
+  <li><b>Разделение на властите:</b> За да се избегне злоупотребата с власт, Лок предлага тя да се раздели на две обособени части:
+   <ul><li><b>Законодателна власт:</b> поверена на избраните от народа депутати в парламента.</li>
+   <li><b>Изпълнителна власт:</b> упражнявана от монарха и правителството.</li></ul></li>
+ </ol>
+ <p>Лок е горещ привърженик на <b>конституционната монархия</b>, установена в Англия след революцията от XVII в.</p>
+<div class="doc"><div class="dh"><img src="lok2.png" width="482" height="592" alt="Джон Лок (1632 – 1704)"><div><span class="lbl">Документ</span><b>За политическото управление</b><span class="who2">Джон Лок (1632 – 1704)</span></div></div>
+<blockquote>„Понеже всички хора са по природа свободни, равни и независими, то никой не може да бъде изведен от това състояние и подчинен на политическата власт на друг човек, без да е дал съгласието си за това. Единственият начин, по който човек може сам да се лиши от естествената си свобода и да приеме ограниченията на гражданското общество, е постигането на споразумение с други хора да се съберат и обединят в общност, за да могат съвместно да живеят удобно, сигурно и мирно, спокойно да ползват собствеността си… Когато… някакъв брой хора се съгласят да създадат една общност или управление, те се сливат и образуват едно политическо тяло, в което мнозинството има право да действа и решава вместо останалите… Всеки човек, съгласил се заедно с другите да образува едно политическо тяло, подчинено на едно управление, поема пред всеки член на това общество задължението да се подчинява на решението на мнозинството…“</blockquote><p class="src">Джон Лок, „Втори трактат за управлението“, 1689 г.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>По какъв начин може да се организира управлението на хората според Лок?</span></button><div class="ans">чрез споразумение – хората се обединяват в общност, за да живеят сигурно и мирно</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Какво разбирате под „политическо тяло“?</span></button><div class="ans">общността (държавата), създадена със съгласието на хората</div></div><div class="qa"><button aria-expanded="false"><span class="num">3</span><span>Как е обосновано ограничаването на личната свобода чрез подчинение на малцинството на мнозинството?</span></button><div class="ans">всеки, съгласил се с договора, е длъжен да се подчинява на мнозинството</div></div></div>
+ <figure class="big"><img src="lok_map.jpg" width="2000" height="1879" alt="Мисловна карта: Джон Лок и естествените права на човека" style="background:#fff"><figcaption>Мисловна карта „Джон Лок и естествените права на човека“: интелектуален контекст, човешка природа и равенство, естествени права, обществен договор, разделение на властите. Натиснете, за да увеличите.</figcaption></figure>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="francia" class="rev">
+ <h2><span class="n">IV.</span>Френското Просвещение: Монтескьо и Волтер</h2>
+ <p>За разлика от умерения английски модел, френското Просвещение се отличава с безпощадна критика спрямо абсолютната монархия, феодалните привилегии и властта на Католическата църква.</p>
+ <h3>Шарл дьо Монтескьо (1689 – 1755): Триъгълникът на властите</h3>
+<figure class="side"><img src="montesk.png" width="336" height="412" alt="Шарл дьо Секонда, барон дьо Монтескьо (1689 – 1755)"><figcaption>Шарл дьо Секонда, барон дьо Монтескьо (1689 – 1755)</figcaption></figure>
+ <p>В съчинението си <i>„За духа на законите“</i> (1748 г.) барон дьо Монтескьо надгражда модела на Лок, като формулира познатото и днес <b>тристранно разделение на властите</b>:</p>
+ <ul>
+  <li><b>Законодателна власт:</b> приема законите (принадлежи на парламента).</li>
+  <li><b>Изпълнителна власт:</b> прилага законите (принадлежи на краля и правителството).</li>
+  <li><b>Съдебна власт:</b> съди престъпленията и решава споровете (принадлежи на независими съдии).</li>
+ </ul>
+ <p>Ключовият принцип тук е <b>взаимният контрол</b>: нито един човек или институция не бива да държи цялата власт, защото <i>„всеки, който притежава власт, е склонен да злоупотреби с нея“</i>.</p>
+ <figure><img src="vlasti.jpg" width="1600" height="900" alt="Схема на разделението на властите според Лок и Монтескьо"><figcaption>Схема на разделението на властите според Лок и Монтескьо</figcaption></figure>
+<div class="doc"><div class="dh"><img src="montesk.png" width="336" height="412" alt="Шарл дьо Монтескьо (1689 – 1755)"><div><span class="lbl">Документ</span><b>За разделението на властите</b><span class="who2">Шарл дьо Монтескьо (1689 – 1755)</span></div></div>
+<blockquote>„Има три вида управление… Републиканско е онова управление, при което върховната власт принадлежи или на целия народ, или на част от него, монархическо – при което управлява един човек, но посредством трайно установени закони, деспотическо – при което само една личност, неограничавана от закони и правила, движи всичко по своя воля и произвол…<br><br>Вечният опит показва, че всеки, който притежава власт, е склонен да злоупотреби с нея… Всичко би било загубено, ако един и същ крал или аристокрация, или народ упражнява и трите власти: властта да правиш законите, властта да изпълняваш обществените решения, и властта да съдиш престъпленията и споровете между хората… При турците тези три власти са съединени в лицето на султана, там цари ужасяващ деспотизъм.“</blockquote><p class="src">Шарл дьо Монтескьо, „За духа на законите“, 1748 г.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Защо според Монтескьо разделението на властите позволява да се избегне тиранията?</span></button><div class="ans">който притежава власт, злоупотребява с нея; разделени, властите се контролират взаимно</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Как бихте характеризирали типа управление, при което живее Монтескьо?</span></button><div class="ans">абсолютна монархия – кралят има и трите власти</div></div></div>
+
+<div class="pow" id="pow">
+  <div class="tabs"><button data-m="lok" class="on">Моделът на Лок</button><button data-m="mon">Моделът на Монтескьо</button></div>
+  <div class="boxes" style="position:relative">
+   <div class="bx"><div class="h">Законодателна</div><p>парламентът</p></div>
+   <div class="bx"><div class="h">Изпълнителна</div><p>монархът и правителството</p></div>
+   <div class="bx hide" id="sad"><div class="h">Съдебна</div><p>независимите съдии</p></div>
+  </div>
+  <p class="note" id="pnote">Лок: две власти. Натиснете „Моделът на Монтескьо“ – коя власт се появява?</p>
+ </div>
+ <h3>Волтер (1694 – 1778): Свобода на словото и „просветен монарх“</h3>
+<figure class="side"><img src="volter.png" width="798" height="1000" alt="Волтер – портрет от Никола дьо Ларжилиер"><figcaption>Волтер – портрет от Никола дьо Ларжилиер</figcaption></figure>
+ <p>Франсоа Мари Аруе, известен под псевдонима <b>Волтер</b>, е най-известният френски просветител. Той води постоянна борба срещу това, което нарича „деспотизъм на свещениците“ и религиозна нетърпимост. Негова е емблематичната мисъл: <i>„Дори да не съм съгласен с това, което казваш, ще защитавам до смърт правото ти да можеш да го кажеш!“</i></p>
+ <p>Волтер смята, че масите са твърде невежи, за да управляват. Вместо република, той предлага идеала за <b>просветен монарх</b> („философ на трона“) — владетел, който използва знанията и съветите на философите, за да провежда разумни реформи (например равни данъци за всички съсловия и премахване на крепостничеството). Владетели като пруския крал Фридрих II Велики и руската императрица Екатерина II поддържат оживена кореспонденция с Волтер, стремителни да се покажат пред Европа като „просветени“.</p>
+ <div class="doc"><div class="dh"><img src="volter2.png" width="487" height="598" alt="Волтер (1694 – 1778)"><div><span class="lbl">Документ</span><b>Волтер за властта на Църквата</b><span class="who2">Волтер (1694 – 1778)</span></div></div>
+<blockquote>„Църквата винаги се е стремяла да разшири своето влияние и се е ползвала с всевъзможни оръжия, за да отнеме нашите имоти и самия ни живот… Историята на Църквата е непрекъснат низ от раздори, измами, преследвания, мошеничества, насилия и убийства… Най-нелепият от всички деспотизми, най-унизителният за човешката природа, най-чуждият на нея и най-зловредният е деспотизмът на свещениците… Съдиите, орачите и свещениците трябва да плащат еднакви данъци на държавата, защото всички в еднаква степен ѝ принадлежат.“</blockquote><p class="src">Волтер</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Посочете понятието, с което Волтер характеризира властта на Католическата църква в обществото.</span></button><div class="ans">„деспотизъм на свещениците“</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Какво предлага той, за да се отнемат привилегиите на Църквата и духовенството?</span></button><div class="ans">всички – съдии, орачи и свещеници – да плащат еднакви данъци</div></div></div>
+<div class="pair"><figure><img src="sansusi.jpg" width="647" height="823" alt="Фридрих II и Волтер в двореца Сансуси – картина"><figcaption>Фридрих II и Волтер в двореца Сансуси – картина</figcaption></figure><figure><img src="fridrih.jpg" width="685" height="871" alt="Пруският крал Фридрих II и Волтер – старинна гравюра"><figcaption>Пруският крал Фридрих II и Волтер – старинна гравюра</figcaption></figure></div><div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво показват изображенията за отношенията между владетеля и философа? Защо монарсите искат да бъдат „просветени“?</span></button><div class="ans">Кралят се отнася с Волтер като с уважаван гост и събеседник. Монарсите искат да се покажат пред Европа като „просветени“ – владетели, които слушат философите и провеждат разумни реформи.</div></div>
+
+<figure class="big"><img src="mindmap2.jpg" width="2000" height="2044" alt="Мисловна карта: Монтескьо срещу Волтер" loading="lazy" style="background:#fff"><figcaption>Мисловна карта „Монтескьо срещу Волтер“: Монтескьо и разделението на властите, Волтер и просветеният абсолютизъм, сравнение и съпоставка. Натиснете, за да увеличите.</figcaption></figure>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="ruso" class="rev">
+ <h2><span class="n">V.</span>Радикалното Просвещение: Русо и народен суверенитет</h2>
+<figure class="side"><img src="ruso.png" width="476" height="581" alt="Жан-Жак Русо (1712 – 1778) – картина от Огюстен Льогран"><figcaption>Жан-Жак Русо (1712 – 1778) – картина от Огюстен Льогран</figcaption></figure>
+ <p>Докато Волтер разчита на кралете, а Монтескьо — на аристокрацията и съдиите, най-радикалният френски мислител <b>Жан-Жак Русо (1712 – 1778)</b> отправя погледа си към обикновения народ.</p>
+ <p>В своя труд <i>„За обществения договор“</i> (1762 г.) Русо издига емблематичния си вик: <i>„Човекът е роден свободен, а навсякъде е в окови!“</i></p>
+ <h3>Основни идеи на Русо:</h3>
+ <ul>
+  <li><b>Критика на частната собственост:</b> Според Русо „естественото състояние“ на човечеството е било златен век на равенство. Злините и войните започват тогава, когато някой за първи път огражда парче земя и казва <i>„Това е мое“</i>. Тъй като връщането назад е невъзможно, държавата трябва поне да гарантира, че няма да има нито прекомерно богати хората, нито просяци.</li>
+  <li><b>Народен суверенитет:</b> Върховната власт не принадлежи на краля, а на целия народ. Управляващите са само изпълнители на волята на гражданите.</li>
+  <li><b>Републикански идеал:</b> Русо отхвърля монархията и се застъпва за републиката, в която всеки гражданин участва пряко във вземането на решения. По силата на обществения договор индивидът губи своята неограничена природна свобода, но печели висша <b>гражданска свобода</b> и равенство пред закона.</li>
+ </ul>
+ <figure class="side l"><img src="ruso_priroda.jpg" width="745" height="870" alt="Русо и простият живот сред природата – гравюра, XVIII в."><figcaption>Русо и простият живот сред природата – гравюра, XVIII в.</figcaption></figure>
+<div class="doc"><div class="dh"><img src="ruso.png" width="476" height="581" alt="Жан-Жак Русо (1712 – 1778)"><div><span class="lbl">Документ</span><b>За естествената свобода и обществения договор</b><span class="who2">Жан-Жак Русо (1712 – 1778)</span></div></div>
+<blockquote>„Човекът е роден свободен, а навсякъде е в окови… Докато народът е принуден да се подчинява, той се подчинява и постъпва добре, но щом като има възможност да отхвърли ярема, той постъпва още по-добре: тъй като народът, възвръщайки своята свобода по същото право, по което тя му е била отнета, е напълно в правото си да го стори… Обаче това право не ни е дадено от природата, то се основава на споразумения… „Да се намери такава форма на обединение… в която всеки, обединявайки се с всички, би се подчинявал само на себе си и би останал толкова свободен, колкото и преди“ – това е основния въпрос, който решава общественият договор… По силата на обществения договор човек губи своята природна свобода и неограниченото право над всичко, което го блазни и което иска да постигне, срещу това той печели гражданска свобода и собственост над всичко, което притежава.“</blockquote><p class="src">Жан-Жак Русо, „За обществения договор“, 1762 г.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Какво разбира философът под „естествена свобода“?</span></button><div class="ans">свободата на човека по природа, преди държавата – без закони и ограничения</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Сравнете възгледите на Лок и Русо за политическото управление.</span></button><div class="ans">и двамата – договор и права на народа; Лок – конституционна монархия, Русо – република и народен суверенитет</div></div></div>
+
+<div class="audio">
+  <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="#2a1a14"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zm7 9a7 7 0 0 1-6 6.9V21h-2v-2.1A7 7 0 0 1 5 12h2a5 5 0 0 0 10 0z"/></svg></div>
+  <div class="tx"><b>Радикалната философия на Жан-Жак Русо</b><span>Аудио · около 2 минути</span></div>
+  <audio controls preload="metadata" src="rousseau_bg2.mp3"></audio>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="znanie" class="rev">
+ <h2><span class="n">VI.</span>Разпространение на знанието: „Енциклопедията“ и салоните</h2>
+ <p>Идеите на Просвещението не остават затворени в кабинетите на философите. Те си пробиват път в обществото чрез две основни средища: грандиозния издателски проект на „Енциклопедията“ и аристократичните салони.</p>
+ <h3>„Енциклопедията“ на Дидро и д'Аламбер</h3>
+<figure class="side"><img src="didro.png" width="513" height="600" alt="Дени Дидро – портрет от Луи-Мишел ван Лоо, 1767 г."><figcaption>Дени Дидро – портрет от Луи-Мишел ван Лоо, 1767 г.</figcaption></figure>
+ <p>Под редакцията на <b>Дени Дидро (1713 – 1784)</b> и математика Жан д’Аламбер между 1751 и 1772 г. в Париж се издава фундаменталният труд <i>„Енциклопедия, или тълковен речник на науките, изкуствата и занаятите“</i> в <b>35 тома</b>.</p>
+ <ul>
+  <li>Думата идва от гръцкото <i>„енциклопедия“</i> („всеобщо познание“).</li>
+  <li>Целта на Дидро е да систематизира цялото познание на човечеството, но същевременно да отправи критика срещу суеверията, фанатизма и тиранията.</li>
+  <li>Авторите (наричани <b>енциклопедисти</b>) вярват, че знанието е главната сила, която може да подобри обществото.</li>
+ </ul>
+ <figure><img src="enciklopedisti.jpg" width="1280" height="720" alt="Енциклопедистите – старинна гравюра"><figcaption>Енциклопедистите – старинна гравюра</figcaption></figure>
+<h3>Литературните салони</h3>
+ <p>Освен чрез книги, новите идеи се разпространяват в частните домове на знатни парижки дами. Най-известният сред тях е <b>салонът на мадам Жофрен</b> (1755 г.).</p>
+ <p>В тези салони се събират цветът на тогавашното общество — писатели, учени, философи и художници. Заедно те обсъждат най-новите научни открития, четат забранени пиеси на Волтер и дебатират относно правата на хората. Салоните превръщат Просвещението в жива, публична култура.</p>
+ <h3>Кой кой е в салона?</h3>
+<p>Шарл Льомоние, „Литературният салон на мадам Жофрен през 1755 г.“ – кои са хората с номера 1 – 5? Натиснете номера, за да проверите.</p>
+<div class="who-game"><figure><img src="salon_nom.jpg" width="983" height="683" alt="Салонът на мадам Жофрен с номера 1–5"><figcaption>Салонът на мадам Жофрен, 1755 г.</figcaption></figure>
+<div class="wl">
+<button><b>1.</b><span class="nm" data-n="Мадам Жофрен">Кой е това?</span><span class="h">домакинята на салона; в дома си в Париж събира писатели, учени и художници</span></button>
+<button><b>2.</b><span class="nm" data-n="Монтескьо">Кой е това?</span><span class="h">„За духа на законите“ (1748); разделението на властите</span></button>
+<button><b>3.</b><span class="nm" data-n="Дидро">Кой е това?</span><span class="h">„Енциклопедията“ – 35 тома; „знанието е сила“</span></button>
+<button><b>4.</b><span class="nm" data-n="Русо">Кой е това?</span><span class="h">„За обществения договор“ (1762); народен суверенитет, република</span></button>
+<button><b>5.</b><span class="nm" data-n="Волтер – бюстът">Кой е това?</span><span class="h">четат негова пиеса, докато той е в изгнание; свобода на словото и на вярата</span></button>
+</div></div>
+
+<div class="deck" id="deck">
+  <div class="hd"><b>Светът на салоните и Енциклопедистите</b><span id="cnt" style="font-size:15px;color:var(--soft)">1 / 8</span></div>
+  <div class="stage" id="stage"></div>
+  <div class="ctr"><button id="prev" aria-label="Предишен слайд">‹</button><div class="dots" id="dots"></div><button id="next" aria-label="Следващ слайд">›</button></div>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="kraj" class="rev">
+ <h2><span class="n">VII.</span>Заключение</h2>
+<figure class="side"><img src="didro2.jpg" width="600" height="830" alt="Дени Дидро (1713 – 1784) – цветна гравюра"><figcaption>Дени Дидро (1713 – 1784) – цветна гравюра</figcaption></figure>
+ <p>Просвещението преобразява из корен европейската цивилизация. Чрез съчетаването на научната методология на Нютон и Галилей с политическите теории на Лок, Монтескьо, Волтер и Русо, тази епоха поставя разума и човека в центъра на Вселената. На мястото на сляпата вяра и абсолютния произвол идват идеята за естествените права, разделението на властите и народният суверенитет.</p>
+ <p><b>Основни изводи:</b></p>
+ <ul>
+  <li><b>Научната революция</b> променя формулата от <i>„Вярвам, за да разбера“</i> към <i>„Разбирам, за да повярвам“</i>.</li>
+  <li><b>Джон Лок</b> формулира трите естествени права (живот, свобода, собственост) и идеята за обществен договор.</li>
+  <li><b>Монтескьо</b> въвежда независимата съдебна власт и системата на взаимен контрол между властите.</li>
+  <li><b>Волтер</b> се бори за свобода на словото и вярата, разчитайки на „просветения монарх“.</li>
+  <li><b>Жан-Жак Русо</b> защитава народния суверенитет и републиканското управление.</li>
+  <li><b>Дени Дидро</b> и енциклопедистите обединяват научното знание в 35 тома, а <b>салоните</b> превръщат идеите в обществена сила.</li>
+ </ul>
+ <figure class="side l"><img src="volter_udon.jpg" width="481" height="700" alt="Волтер – скулптура на Жан-Антоан Удон"><figcaption>Волтер – скулптура на Жан-Антоан Удон</figcaption></figure>
+<h3>Кой го е казал?</h3>
+ <div class="quotes">
+  <button class="qt" data-w="Волтер">„Дори да не съм съгласен с това, което казваш, ще защитавам до смърт правото ти да можеш да го кажеш!“<span class="who"></span></button>
+  <button class="qt" data-w="Жан-Жак Русо">„Човекът е роден свободен, а навсякъде е в окови!“<span class="who"></span></button>
+  <button class="qt" data-w="Монтескьо">„Всеки, който притежава власт, е склонен да злоупотреби с нея.“<span class="who"></span></button>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="vaprosi" class="rev">
+ <h2><span class="n">VIII.</span>Въпроси за проверка</h2>
+ <p style="color:var(--soft);font-style:italic">Отговорете устно, после натиснете въпроса, за да видите отговора.</p>
+ <div id="qs"></div>
+ <h3>Още материали (NotebookLM)</h3>
+ <div class="links">
+  <a href="https://notebooklm.link.google/Gv8dcLhvzL8m">Материал 1<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebooklm.link.google/sO7AlUGOJeow">Материал 2<span>Отваря се в NotebookLM</span></a>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<footer>Просвещението · урок по История и цивилизации</footer>
+</main>
+<div id="lb"><img alt=""></div>
+<script>
+{
+let lock=0;
+const Q=[
+["Каква е разликата между средновековното правило и правилото на новата наука?","Средновековното мислене казва <i>„Трябва да повярвам, за да разбера“</i>, а новата наука го преобръща: <i>„Трябва да разбера, за да повярвам“</i>."],
+["Какво доказва Галилей с помощта на телескопа?","Че <i>наблюденията и експериментът</i> са ключът към опознаването на природата."],
+["Защо откритията на Нютон дават надежда, че и обществото може да бъде подобрено?","Нютон показва, че Вселената е <i>подреден механизъм</i>, подчинен на закони. Щом физическият свят се подчинява на разумни закони, значи и обществото може да бъде разбрано, преустроено и подобрено чрез разума."],
+["Кои са трите естествени права според Джон Лок?","Право на <i>живот, свобода и собственост</i>."],
+["Какво могат да направят хората според Лок, ако владетелят стане тиранин?","Имат пълното право да <i>развалят обществения договор</i> и да сменят владетеля."],
+["Каква власт добавя Монтескьо към модела на Лок и защо е нужно разделението?","Добавя <i>съдебната власт</i> (независими съдии). Разделението осигурява взаимен контрол, защото „всеки, който притежава власт, е склонен да злоупотреби с нея“."],
+["Защо Волтер предпочита „просветения монарх“ пред републиката?","Смята, че масите са <i>твърде невежи, за да управляват</i>. Просветеният монарх използва съветите на философите за разумни реформи."],
+["На кого принадлежи върховната власт според Русо?","На <i>целия народ</i> (народен суверенитет). Управляващите са само изпълнители на волята на гражданите."],
+["Кога според Русо започват злините и войните?","Когато някой за първи път <i>огражда парче земя</i> и казва „Това е мое“."],
+["Чрез кои две средища се разпространяват идеите на Просвещението?","Чрез <i>„Енциклопедията“</i> на Дидро и д’Аламбер (35 тома, 1751 – 1772) и чрез <i>литературните салони</i>, например салона на мадам Жофрен."]
+];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="qa"><button aria-expanded="false"><span class="num">${i+1}</span><span>${q[0]}</span></button><div class="ans">${q[1]}</div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.wl button').forEach(b=>b.addEventListener('click',()=>{const o=b.classList.toggle('open');const n=b.querySelector('.nm');n.textContent=o?n.dataset.n:'Кой е това?'}));
+const HINT=document.documentElement.lang==='de'?'Wer hat das gesagt? Klicken Sie!':'Кой го е казал? Натиснете';
+document.querySelectorAll('.qt').forEach(b=>{const w=b.querySelector('.who');w.textContent=HINT;b.addEventListener('click',()=>{const o=b.classList.toggle('open');w.textContent=o?'— '+b.dataset.w:HINT})});
+/* меню */
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();lock=Date.now()+1200;scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:document.querySelector('nav').offsetHeight+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+
+/* власти */
+const pow=document.getElementById('pow'),sad=document.getElementById('sad'),pn=document.getElementById('pnote');
+pow.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+ pow.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+ const m=b.dataset.m==='mon';sad.classList.toggle('hide',!m);
+ pn.textContent=m?'Монтескьо: три власти, които се контролират взаимно.':'Лок: две власти. Натиснете „Моделът на Монтескьо“ – коя власт се появява?';
+}));
+
+/* слайдове */
+const N=8,stage=document.getElementById('stage'),dots=document.getElementById('dots'),cnt=document.getElementById('cnt');let cur=0;
+stage.innerHTML=Array.from({length:N},(_,i)=>`<img src="s-${i+1}.jpg" alt="Слайд ${i+1}" loading="lazy"${i?'':' class="on"'}>`).join('');
+dots.innerHTML=Array.from({length:N},(_,i)=>`<button aria-label="Слайд ${i+1}"${i?'':' class="on"'}></button>`).join('');
+const imgs=stage.querySelectorAll('img'),db=dots.querySelectorAll('button');
+const go=i=>{cur=(i+N)%N;imgs.forEach((m,k)=>m.classList.toggle('on',k===cur));db.forEach((d,k)=>d.classList.toggle('on',k===cur));cnt.textContent=(cur+1)+' / '+N};
+document.getElementById('prev').addEventListener('click',()=>go(cur-1));
+document.getElementById('next').addEventListener('click',()=>go(cur+1));
+db.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null});
+
+/* увеличаване */
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('figure')||t.closest('.stage')||t.closest('.doc'))){lbi.src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight'&&!lb.classList.contains('on'))go(cur+1);if(e.key==='ArrowLeft'&&!lb.classList.contains('on'))go(cur-1)});
+
+/* поява и активен раздел */
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+const revObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');revObs.unobserve(en.target)}}),{threshold:.08});
+secs.forEach(s=>revObs.observe(s));
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&Date.now()>lock){const n=document.getElementById('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}})}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>navObs.observe(s));
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>

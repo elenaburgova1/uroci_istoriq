@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Просветеният абсолютизъм</title>
+<meta name="claude:search" content="Интерактивна урочна страница по история за просветения абсолютизъм в Прусия и Австрия през XVIII век на пергаментов фон. Ученикът превърта разделите, отваря отговори на въпроси, разглежда картини, карта, инфографика и слайдове. Подобна на онлайн учебник или урок с документи и въпроси.">
+<style>
+:root{color-scheme:light;--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#4a3f33;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{animation:none!important}}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip;background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.28);z-index:0}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--wine);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,233,210,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--wine);color:#fff}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:0 18px 60px}
+h1{font-size:clamp(40px,7.5vw,76px);line-height:1.02;margin:.15em 0;font-weight:normal}
+.orn{color:var(--gold);font-size:26px;letter-spacing:.4em;margin:14px 0}
+.start{display:inline-block;margin-top:18px;padding:12px 26px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;border-radius:30px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,46px);margin:28px 0;box-shadow:0 2px 0 #e6d6b0,0 10px 30px rgba(90,60,20,.1)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:normal;margin:0 0 .6em;text-wrap:balance}
+h2 .n{display:block;font-size:16px;color:var(--wine);font-style:italic;margin-bottom:6px}
+h3{font-size:23px;font-weight:normal;font-style:italic;color:var(--wine);margin:1.4em 0 .5em;clear:both}
+b,strong{color:#000}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}
+.goals{background:#f1e4c3;border-left:4px solid var(--gold);padding:14px 20px;margin-top:18px;border-radius:0 6px 6px 0}
+figure{margin:26px 0}
+figure img{width:100%;height:auto;display:block;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);cursor:zoom-in;border-radius:2px;background:#fff}
+figcaption{font-size:15px;color:var(--soft);text-align:center;font-style:italic;margin-top:10px}
+.big{margin-left:clamp(-60px,-6vw,0px);margin-right:clamp(-60px,-6vw,0px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0}
+.card{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card .t{font-size:13px;color:var(--wine);font-style:italic}
+.card .h{font-size:20px;margin:2px 0 6px}
+.card p{margin:0;font-size:16px}
+button{font:inherit;cursor:pointer}
+.stage{position:relative;aspect-ratio:1376/768;background:#111;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;cursor:zoom-in}
+.stage img.on{opacity:1}
+.deck{margin:26px 0}
+.deck .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.deck .hd b{font-weight:normal;font-size:20px;font-style:italic;color:var(--wine)}
+.ctr{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.ctr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);background:#fff;color:var(--wine);font-size:20px}
+.ctr button:hover{background:var(--wine);color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots button{width:13px;height:13px;padding:0;border-radius:50%;border:1px solid var(--wine);background:transparent}
+.dots button.on{background:var(--wine)}
+.qa{margin:14px 0;border:1px solid var(--line);border-radius:6px;background:#fff9ea;overflow:hidden;clear:both}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:14px 18px;font-size:17px;color:var(--ink);display:flex;gap:12px;align-items:flex-start;min-height:44px}
+.qa button .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:14px}
+.qa button:after{content:"＋";margin-left:auto;color:var(--wine)}
+.qa.open button:after{content:"－"}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;padding:0 18px 0 58px;font-size:16px;color:#2b2016}
+.qa.open .ans{max-height:500px;padding-bottom:16px}
+.qa .ans i{color:var(--wine)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0}
+.qt{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:18px;text-align:left;font-size:17px;font-style:italic;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.qt .who{font-style:normal;color:var(--wine);margin-top:12px;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{flex:1 1 220px;display:block;padding:16px 18px;border:1.5px solid var(--wine);border-radius:8px;color:var(--wine);text-decoration:none;background:#fff9ea}
+.links a:hover{background:var(--wine);color:#fff}
+.links a span{display:block;font-size:14px;font-style:italic;opacity:.85}
+.top{display:block;text-align:right;font-size:15px;margin-top:20px;clear:both}.top a{color:var(--wine)}
+.rev{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;box-shadow:0 0 40px #000}
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:10px 0 40px}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#2a1a10}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%,rgba(20,12,6,.25) 45%,rgba(20,12,6,.88) 100%)}
+.hero .box{position:relative;z-index:1;padding:0 20px clamp(26px,5vw,56px);max-width:900px}
+.hero .k{color:#f6e3b4;text-shadow:0 1px 6px #000;font-size:16px}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{color:#f3e6c8;text-shadow:0 1px 8px #000;font-size:19px;font-style:italic;max-width:640px;margin:10px auto 0}
+.hero .orn{color:#d9b36a}
+.hero .start{color:#fff;border-color:#f0d9a0}.hero .start:hover{background:#f0d9a0;color:#2a1a10}
+.hero .cap{position:absolute;z-index:1;right:12px;top:10px;font-size:13px;font-style:italic;color:#f3e6c8;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:12px;max-width:70%}
+.hero .who{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hero .who span{font-size:14px;border:1px solid rgba(240,217,160,.6);border-radius:16px;padding:3px 12px;color:#f3e6c8}
+figure.side{float:right;width:min(38%,300px);margin:4px 0 16px 24px}
+figure.side.l{float:left;margin:4px 24px 16px 0}
+section:after{content:"";display:block;clear:both}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:22px 0;clear:both}
+.pair figure{margin:0}.pair img{aspect-ratio:3/4;object-fit:cover}
+.doc{clear:both;background:#efe2bf;border:1px solid #cdb37a;border-radius:6px;padding:22px clamp(16px,3vw,30px);margin:28px 0;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.doc .dh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.doc .dh img{width:72px;height:88px;object-fit:cover;border-radius:50%/42%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none;cursor:zoom-in;background:#fff}
+.doc .lbl{display:block;font-size:13px;color:var(--wine);font-style:italic}
+.doc .dh b{display:block;font-size:21px;font-weight:normal;line-height:1.25}
+.doc .who2{font-size:15px;color:var(--soft)}
+.doc blockquote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--wine);font-size:17px;line-height:1.7;font-style:italic}
+.doc .src{text-align:right;font-size:14px;font-style:italic;color:var(--soft);margin:8px 0 14px}
+.doc .qh{font-weight:bold;margin:0 0 4px}
+.doc .qa{background:#fbf5e3}
+.who-game{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start;margin:24px 0;clear:both}
+.who-game figure{margin:0}
+.wl button{display:block;width:100%;text-align:left;min-height:44px;margin:0 0 8px;padding:10px 14px;border:1px solid var(--line);border-radius:6px;background:#fff9ea;font-size:16px;color:var(--ink)}
+.wl button b{color:var(--wine);margin-right:6px}
+.wl button .h{display:none;font-size:15px;color:var(--soft)}
+.wl button.open .h{display:block}.wl button .nm{color:var(--soft);font-style:italic}.wl button.open .nm{color:var(--ink);font-style:normal;font-weight:bold}
+/* пирамида */
+.pyr{margin:24px auto;max-width:620px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pyr button{border:0;color:#fff;padding:12px 16px;text-align:center;font-size:17px;border-radius:4px;min-height:48px}
+.pyr button small{display:none;font-size:15px;font-style:italic;margin-top:4px}
+.pyr button.open small{display:block}
+.pyr .l1{width:34%;background:#7a1f1f}.pyr .l2{width:56%;background:#8a6a2a}.pyr .l3{width:78%;background:#4a5a3a}.pyr .l4{width:100%;background:#4a3f33}
+.pyr p{font-size:15px;color:var(--soft);font-style:italic;text-align:center;margin:6px 0 0}
+/* таблица */
+.tw{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;background:#fff9ea}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+th{background:#efe2bf;font-weight:normal;color:var(--wine);font-style:italic}
+td:first-child{font-weight:bold;width:20%}
+.cpt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:18px 0}
+.cpt button{text-align:left;background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:14px 16px;color:var(--ink);min-height:44px}
+.cpt button b{display:block;color:var(--wine);font-weight:normal;font-size:19px}
+.cpt button span{display:block;font-size:15px;color:var(--soft);font-style:italic}
+.cpt button em{display:none;font-style:normal;font-size:16px;margin-top:6px}
+.cpt button.open em{display:block}.cpt button.open span{display:none}
+.operas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.operas span{background:#fff9ea;border:1px solid var(--gold);border-radius:20px;padding:6px 14px;font-style:italic}
+@media(max-width:700px){body{font-size:17px}figure.side,figure.side.l{float:none;width:100%;max-width:340px;margin:16px auto}.who-game{grid-template-columns:1fr}.big{margin:20px 0}section{padding:20px 16px}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="top" class="hero">
+ <img src="hero.jpg" alt="Фридрих II и Волтер – гравюра">
+ <span class="cap">Фридрих II и Волтер – гравюра</span>
+ <div class="box">
+  <div class="k">История и цивилизации</div>
+  <h1>Просветеният абсолютизъм</h1>
+  <div class="k" style="font-size:18px;font-style:italic;margin-top:6px">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="orn">✦ ✦ ✦</div>
+  <p>Когато абсолютната власт среща идеите на разума – Прусия и Австрия през XVIII век</p>
+  <div class="who"><span>Фридрих II</span><span>Волтер</span><span>Мария Терезия</span><span>Йозеф II</span><span>Моцарт</span></div>
+  <a class="start" href="#vavedenie">Започваме ↓</a>
+ </div>
+</header>
+<nav><div class="in" id="nav">
+ <a href="#vavedenie">Въведение</a><a href="#vliyanie">Кралят философ</a><a href="#prusia">Пруската държава</a><a href="#avstria">Мария Терезия и Йозеф II</a><a href="#kultura">Музика и опера</a><a href="#kraj">Заключение</a><a href="#vaprosi">Въпроси</a>
+</div></nav>
+<main>
+
+<section id="vavedenie" class="rev">
+ <h2><span class="n">I.</span>Въведение</h2>
+ <figure class="side"><img src="melnica.jpg" width="627" height="888" alt="Фридрих II и мелничарят от „Сансуси“"><figcaption>Фридрих II и мелничарят от „Сансуси“. Пощенска картичка, края на XIX в.</figcaption></figure>
+ <p>Представете си владетел, който заявява, че не Бог го е поставил на престола, а законът и общественият договор, определяйки себе си като <i>„първия служител на държавата“</i>. В същото време този същ владетел управлява с желязна ръка, поддържа една от най-дисциплинираните армии в Европа и кани най-големите философи на века на вечеря в своя дворец.</p>
+ <p>Добре дошли в света на <b>просветения абсолютизъм</b> – очарователен и противоречив исторически експеримент от XVIII век, при който абсолютната власт среща идеите на разума. В този урок ще разгледаме как философията на Просвещението променя европейските монархии и оформя съдбата на милиони поданици.</p>
+ <div class="goals"><p><b>Основни учебни цели:</b></p><ul>
+  <li><b>Да анализирате</b> същността на просветения абсолютизъм и влиянието на философите върху монарсите от XVIII век.</li>
+  <li><b>Да съпоставите</b> реформите и управленските модели на Фридрих II в Прусия и на Мария Терезия и Йозеф II в Австрия.</li>
+  <li><b>Да разкриете</b> структурата на пруското общество, ролята на юнкерите и ограниченията на реформите „отгоре“.</li>
+  <li><b>Да проследите</b> културното наследство на епохата, включително възхода на операта и творчеството на Волфганг Амадеус Моцарт.</li>
+ </ul></div>
+ <h3>Да започнем с картината</h3>
+ <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Кои са героите на картината? Къде се намираме?</span></button><div class="ans">пруският крал Фридрих II и мелничарят, чиято мелница е до двореца „Сансуси“ в Потсдам</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Мелницата пречи на краля и той иска да я махне. Мелничарят отговаря: „Мелницата е наследство от предците ми… В Берлин все пак има съд!“ Какво показва отговорът?</span></button><div class="ans">мелничарят вярва, че законът е над всички – дори кралят трябва да го спазва; всички са равни пред закона</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">3</span><span>Защо според вас тази история става легенда?</span></button><div class="ans">тя представя Фридрих II като справедлив, „просветен“ владетел, който уважава закона</div></div>
+</section>
+
+<section id="vliyanie" class="rev">
+ <h2><span class="n">II.</span>Влиянието на Просвещението и кралят философ Фридрих II</h2>
+ <p>През XVIII век идеите на <b>Просвещението</b> заливат Европа. Те проникват сред едрата буржоазия, свободомислещата аристокрация и дори в съветническите кръгове на кралските дворове. Мислителите призовават за разумно устройство на обществото, премахване на съсловните привилегии и ограничаване на църковната власт.</p>
+ <p>На тази сцена се появяват така наречените „просветени“ монарси: <b>Фридрих II</b> в Прусия, <b>Мария Терезия</b> и <b>Йозеф II</b> в Австрия, както и <b>Петър I</b> и <b>Екатерина II</b> в Русия. Тяхната политика се нарича <b>просветен абсолютизъм</b> – стремеж за модернизиране на държавата и облекчаване на поданиците чрез реформи „отгоре“, без обаче да се отказват от неограничената си власт.</p>
+ <p><b>Реформите им са насочени към:</b> отмяна на остарели съсловни привилегии; ограничаване на Църквата и религиозна толерантност; промени в държавната власт и съда; светско образование; облекчаване на третото съсловие; намаляване на цензурата.</p>
+ <h3>Тримата велики монарси</h3>
+ <p>Карикатура от XVIII в. – кои са тримата „просветени“ владетели над картата? Натиснете, за да проверите.</p>
+ <div class="who-game"><figure><img src="monarsi.jpg" width="1010" height="658" alt="Тримата велики монарси на XVIII в. – карикатура"><figcaption>Тримата велики монарси на XVIII в. – карикатура</figcaption></figure>
+ <div class="wl">
+  <button><b>Вляво:</b><span class="nm" data-n="Йозеф II">Кой е това?</span><span class="h">император на Австрия (1765 – 1790), син на Мария Терезия</span></button>
+  <button><b>В средата:</b><span class="nm" data-n="Екатерина II">Коя е това?</span><span class="h">императрица на Русия (1762 – 1796)</span></button>
+  <button><b>Вдясно:</b><span class="nm" data-n="Фридрих II">Кой е това?</span><span class="h">крал на Прусия (1740 – 1786)</span></button>
+ </div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво според вас обсъждат владетелите над картата?</span></button><div class="ans">поделянето на земи – например разделянето на Полша през 1772 г.; „просветените“ монарси са и завоеватели</div></div>
+ <figure class="big"><img src="karta.jpg" width="1280" height="800" alt="Прусия и Австрия през XVIII в. – карта"><figcaption>Прусия и Австрия през XVIII в. Натиснете, за да увеличите.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Коя област Прусия отнема от Австрия през 1742 г.?</span></button><div class="ans">Силезия (с град Бреслау)</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Какви земи получават Прусия и Австрия през 1772 г.?</span></button><div class="ans">Прусия – земите между Прусия и Източна Прусия; Австрия – Галиция (от разделянето на Полша)</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">3</span><span>Кои дворци са отбелязани? На кои владетели са?</span></button><div class="ans">„Сансуси“ в Потсдам край Берлин – на Фридрих II; Шьонбрун във Виена – на Мария Терезия</div></div>
+
+ <h3>Фридрих II – „кралят философ“</h3>
+ <figure class="side"><img src="fridrih.jpg" width="384" height="456" alt="Фридрих II Хохенцолерн"><figcaption>Фридрих II Хохенцолерн (1712 – 1786)</figcaption></figure>
+ <p>Най-яркият символ на този модел е пруският крал <b>Фридрих II Хохенцолерн (1740 – 1786)</b>, известен като „кралят философ“. Той формулира новата концепция за властта с известната си фраза: <i>„Владетелят е първият служител на държавата.“</i> Според него не Божественото право легитимира монарха, а законът, произтичащ от разума и обществения договор.</p>
+ <p>Фридрих II поддържа близко приятелство с френския философ <b>Волтер</b>, когото кани в своя летен дворец „Сансуси“ в Потсдам. Кралят събира около себе си учени и мислители като Лагранж, Алгароти, Ламетри и Мопертюи. Въпреки това просветеността му има своите граници: <i>„Моят народ и аз достигнахме до съгласие, което задоволява и двете страни. Те могат да говорят каквото им харесва, а аз мога да правя каквото на мен ми харесва.“</i></p>
+ <p>В икономиката Фридрих II провежда политика на <b>меркантилизъм</b> и <b>протекционизъм</b> – парите да остават в кралството чрез подкрепа на местните манифактури и защита от чужда конкуренция чрез високи мита.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Коментирайте мисълта на Фридрих: „Те могат да говорят каквото им харесва, а аз мога да правя каквото на мен ми харесва.“</span></button><div class="ans">поданиците имат свобода на словото, но решенията взема само кралят – властта остава абсолютна</div></div>
+ <div class="pair"><figure><img src="sansusi.jpg" width="776" height="550" alt="Дворецът „Сансуси“ в Потсдам" style="aspect-ratio:auto"><figcaption>Дворецът „Сансуси“ в Потсдам</figcaption></figure><figure><img src="volter_fridrih.jpg" width="564" height="655" alt="Волтер и Фридрих II"><figcaption>Волтер и Фридрих II</figcaption></figure><figure><img src="masa.jpg" width="610" height="756" alt="Кръглата маса на Фридрих II в „Сансуси“"><figcaption>Кръглата маса на Фридрих II в „Сансуси“. А. Менцел, 1848 г.</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо Фридрих II кани философи и учени в двора си?</span></button><div class="ans">иска да управлява според идеите на Просвещението и да се представи пред Европа като „кралят философ“</div></div>
+ <div class="doc"><div class="dh"><img src="fridrih.jpg" width="384" height="456" alt="Фридрих II"><div><span class="lbl">Документ</span><b>Задачите на просветения владетел</b><span class="who2">Фридрих II (1712 – 1786)</span></div></div>
+ <blockquote>„Спазването на законите е единствената причина, която е подбудила хората да си определят върховна власт, защото това е истинският произход на владетелската сила. Нейният притежател е първият служител на държавата… Не Бог легитимира владетеля, а законът, произтичащ от разума и обществения договор. Нашата задача е да бдим за щастието на своя народ. Когато видим, че то е застрашено от някаква опасност, ние трябва да я предотвратим. По този начин суверенът се жертва за благото на поданиците си… По-добре би било той да престъпи думата си, но не и неговият народ да пострада… Основата на търговията и индустрията е запазването на парите в рамките на кралството, като си правим тук всичко, което преди купувахме навън.“</blockquote><p class="src">Фридрих II</p><p class="qh">Въпроси към документа:</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Кои изрази отразяват влиянието на Просвещението върху монарха?</span></button><div class="ans">„първият служител на държавата“; „не Бог легитимира владетеля, а законът, произтичащ от разума и обществения договор“; „да бдим за щастието на своя народ“</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>С кое понятие може да се определи икономическата политика на Фридрих?</span></button><div class="ans">меркантилизъм (и протекционизъм) – парите да остават в кралството, всичко да се произвежда в страната</div></div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="prusia" class="rev">
+ <h2><span class="n">III.</span>Пруският военен абсолютизъм и обществената структура</h2>
+ <p>Под външната бляскава обвивка на философията Прусия остава държава, управлявана с желязна ръка. Военните реформи на Фридрих II превръщат страната в първостепенна военна сила, което дава повод на съвременниците да забележат: <i>„Ако нормалното положение е държавата да има армия, която да ѝ служи, то в пруския случай армията си има държава, която я обслужва.“</i></p>
+ <figure><img src="armia.jpg" width="1200" height="675" alt="Пруската армия на Фридрих II"><figcaption>Армията, създадена от Фридрих II, превръща Прусия в първостепенна военна сила.</figcaption></figure>
+ <h3>Реформите на Фридрих II</h3>
+ <div class="cards">
+  <div class="card"><div class="t">Икономика и инфраструктура</div><div class="h">Шосета, канали, картофи</div><p>Строителство на шосета и канали, подкрепа за манифактурите и въвеждане с кралска заповед на масово отглеждане на картофи.</p></div>
+  <div class="card"><div class="t">Правораздаване</div><div class="h">Равенство пред закона</div><p>Изграждане на модерна правна система, гарантираща равенство пред закона.</p></div>
+  <div class="card"><div class="t">Религия</div><div class="h">Религиозна толерантност</div><p>Кралят „не се интересува как поданиците му смятат да отидат на небето“. Прусия става убежище за преследваните; населението нараства от 2,5 на 5,5 млн. души.</p></div>
+  <div class="card"><div class="t">Армия</div><div class="h">Военен абсолютизъм</div><p>Централизирана бюрокрация; опора на краля и командири в армията са юнкерите.</p></div>
+ </div>
+ <figure class="side"><img src="kadeti.jpg" width="495" height="328" alt="Военно обучение на кадети"><figcaption>Военно обучение на кадети от Пруската военна академия</figcaption></figure>
+ <div class="qa" style="clear:none"><button aria-expanded="false"><span class="num">1</span><span>„…в пруския случай армията си има държава, която я обслужва.“ Какво означава това?</span></button><div class="ans">цялата държавна машина, населението и икономиката на Прусия са подчинени на армията</div></div>
+ <div class="qa" style="clear:none"><button aria-expanded="false"><span class="num">2</span><span>Кои са юнкерите? Каква е ролята им?</span></button><div class="ans">пруските аристократи земевладелци – опора на краля и командири в армията</div></div>
+ <h3>Пруското общество – затворени касти</h3>
+ <p>Въпреки успехите пруското общество остава строго разделено. Натиснете всяко стъпало на пирамидата.</p>
+ <div class="pyr">
+  <button class="l1">Крал<small>абсолютна власт чрез строг държавен апарат от чиновници</small></button>
+  <button class="l2">Юнкери и бюрокрация<small>аристократи земевладелци – притежават земята, контролират селяните, заемат офицерските постове</small></button>
+  <button class="l3">Бюргери (граждани)<small>търговци и занаятчии; нямат право да купуват земеделска земя</small></button>
+  <button class="l4">Селяни – закрепостени<small>без право да се преселват в градовете; дават 40% от доходите си за държавата и 40% за юнкерите</small></button>
+  <p>Особеност: пълното отделяне на всяка група – юнкерите са господари на селяните в живота и техни командири в армията.</p>
+ </div>
+ <figure class="big"><img src="info.jpg" width="2200" height="1228" alt="Инфографика: Пруската държава през XVIII век" loading="lazy"><figcaption>Пруската държава през XVIII век: съсловна пирамида, юнкери и военна машина. Натиснете, за да увеличите.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Кой носи най-голямата тежест в пруската държава?</span></button><div class="ans">селяните – закрепостени са и дават 80% от доходите си за данъци и за юнкерите</div></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Недостатъците на реформите „отгоре“</b><span class="who2">Граф Гнайзенау, реформатор на пруската армия</span></div></div>
+ <blockquote>„От незапомнени времена се полагат всички усилия, за да се направят хората полезни за държавната машина, но много по-малко е направено да бъдат направени те свободни и независими, така че да повярват, че са част от цялото и че представляват ценност сами по себе си.“</blockquote><p class="src">Граф Гнайзенау</p><p class="qh">Въпроси към документа:</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Какво критикува авторът?</span></button><div class="ans">хората са направени полезни за държавата, но не са свободни и независими</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Осъществени ли са основните идеи на Просвещението в Прусия?</span></button><div class="ans">само отчасти – има реформи „отгоре“, но няма свобода, а обществото остава строго разделено; „просветеността“ е повърхностна</div></div></div>
+ <h3>Мелничарят от „Сансуси“</h3>
+ <p>В народната памет остава легендата за <b>мелничаря от „Сансуси“</b>. Когато кралят иска да разруши мелницата му, защото му пречи, мелничарят заявява: <i>„В Берлин все пак има съд!“</i> Историята показва вярата на хората, че законът е над всички – дори над монарха.</p>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="avstria" class="rev">
+ <h2><span class="n">IV.</span>Австрийският модел: Мария Терезия и Йозеф II</h2>
+ <figure><img src="teresia_deca.jpg" width="811" height="689" alt="Мария Терезия с някои от децата си"><figcaption>Мария Терезия с някои от децата си. Вдясно – Йозеф II, в средата – Мария Антоанета, бъдещата кралица на Франция.</figcaption></figure>
+ <h3>Мария Терезия (1740 – 1780) – „Майка на отечеството“</h3>
+ <p>В Хабсбургската империя просветеният абсолютизъм придобива различен облик. <b>Мария Терезия</b> е монарх с изключителна воля и майка на 16 деца (сред които френската кралица Мария Антоанета). Тя запазва единството на многонационалната си империя чрез изграждане на <b>централизирана бюрокрация</b> с отдели по финанси, търговия, право и външни работи. Въвежда <b>задължително основно образование</b>, а поданиците ѝ я наричат <b>„Майка на отечеството“</b>.</p>
+ <div class="doc"><div class="dh"><img src="teresia_semeistvo.jpg" width="776" height="600" alt="Мария Терезия и семейството ѝ"><div><span class="lbl">Документ</span><b>Една просветена владетелка</b><span class="who2">Ж. Ламе-Флери за Мария Терезия</span></div></div>
+ <blockquote>„Посвещаването ѝ на благото на народа не беше безплодно. Надарена с широк ум и способности за разнообразни дела, тя приведе в цветущо състояние изкуството, литературата и науките, с които по това време немного хора се занимаваха. В столицата и в главните градове с нейните усилия бяха основани школи по рисуване и занаяти, бяха привлечени учени от различни страни. Недоволна от приютите за сираци и старци, по примера на Луи XIV тя осигури участта на жените и сираците, чиито мъже бяха загинали за отечеството. Целият ѝ живот беше изпълнен с благодеяния и поданиците ѝ единодушно я нарекоха Майка на отечеството.“</blockquote><p class="src">Ж. Ламе-Флери, „История за юноши“, 1839 г.</p><p class="qh">Въпроси към документа:</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Кога и с каква цел е създаден текстът?</span></button><div class="ans">през 1839 г., в книгата „История за юноши“ – да възпитава младите и да възхвали владетелката</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>На кои страни от дейността на Мария Терезия акцентира авторът? Защо?</span></button><div class="ans">изкуство, литература, науки, училища, грижа за сираци и вдовици; иска да я покаже като идеален владетел – „Майка на отечеството“</div></div></div>
+ <figure><img src="teresia_semeistvo.jpg" width="776" height="600" alt="Мария Терезия, Франц I и децата им"><figcaption>Мария Терезия, съпругът ѝ Франц I и децата им. Худ. Мартин ван Мейтенс, XVIII в.</figcaption></figure>
+ <h3>Йозеф II (1765 – 1790) – радикалният реформатор</h3>
+ <figure class="side"><img src="yozef.jpg" width="461" height="690" alt="Император Йозеф II"><figcaption>Император Йозеф II (1741 – 1790)</figcaption></figure>
+ <p>От 1765 г. Мария Терезия управлява заедно със сина си <b>Йозеф II</b>, който след смъртта ѝ става самостоятелен император. Той е може би най-радикалният и последователен просветен реформатор в Европа, воден от принципа, че <i>основно право на поданиците е да бъдат управлявани добре</i>.</p>
+ <ul>
+  <li><b>Ограничаване на Църквата:</b> религиозна толерантност; католическата църква е поставена под държавен контрол.</li>
+  <li><b>Правна реформа:</b> нов Наказателен закон премахва мъченията и процесите срещу магьосничество – равенство пред закона.</li>
+  <li><b>Освобождаване на селяните:</b> главната му реформа – право на свободно придвижване и на занаят по избор.</li>
+  <li><b>Светско образование:</b> над 4000 основни училища, 15 колежа и няколко висши училища.</li>
+ </ul>
+ <figure class="big"><img src="ore.jpg" width="1218" height="833" alt="Йозеф II оре нивата на селянин в Моравия"><figcaption>Йозеф II оре нивата на селянин в Моравия, 19 август 1769 г. Гравюра, XVIII в.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Каретата на императора се поврежда по пътя. Докато чака, Йозеф II оре нивата на един селянин. Защо това събитие е изобразено и запомнено?</span></button><div class="ans">показва, че императорът уважава труда на селяните и се грижи за тях – образ на просветения владетел</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Коя реформа на Йозеф II е свързана със селяните?</span></button><div class="ans">селяните получават право на свободно придвижване и право да избират занаята си</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="kultura" class="rev">
+ <h2><span class="n">V.</span>Културното наследство: музиката и операта</h2>
+ <p>Просветените монарси виждат в изкуството не просто лукс, а важен инструмент за културно издигане на държавата. Сам Фридрих II е страстен виртуоз на флейта и редовно организира дворцови концерти в „Сансуси“.</p>
+ <figure class="big"><img src="fleita.jpg" width="776" height="500" alt="Фридрих II свири на флейта в „Сансуси“"><figcaption>Фридрих II свири на флейта на концерт в двореца „Сансуси“. Худ. Адолф Менцел, XIX в.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Как картината представя Фридрих II?</span></button><div class="ans">като образован и талантлив владетел – музикант, покровител на изкуствата</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Защо просветените монарси подкрепят музиката и изкуството?</span></button><div class="ans">изкуството е част от образования, „просветен“ двор и показва блясъка на държавата</div></div>
+ <h3>Операта и Моцарт</h3>
+ <figure class="side"><img src="opera.jpg" width="441" height="599" alt="Концерт за сватбата на Йозеф II, Виена, 1760 г."><figcaption>Концерт за сватбата на Йозеф II, Виена, 1760 г. (детайл) – на първия ред императрицата, децата ѝ и малкият Моцарт</figcaption></figure>
+ <p>Централно място в културния живот на XVIII век заема <b>операта</b>. Възникнала в Италия в края на XVI век, тя се превръща във водещо музикално-сценично изкуство в цяла Европа.</p>
+ <p>Безспорният гигант на епохата е австрийският композитор <b>Волфганг Амадеус Моцарт (1756 – 1791)</b>. Гениалното дете започва да композира на петгодишна възраст и свири пред императрица Мария Терезия във Виена. През живота си създава над 600 произведения. Операта му отразява духа на Просвещението със своя хуманизъм и критика към съсловните предразсъдъци:</p>
+ <div class="operas"><span>„Отвличане от сарая“</span><span>„Сватбата на Фигаро“</span><span>„Дон Жуан“</span><span>„Вълшебната флейта“</span></div>
+ <p>Музикалното наследство на Виена и Берлин показва как меценатството на просветените владетели оформя класическото европейско изкуство.</p>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="kraj" class="rev">
+ <h2><span class="n">VI.</span>Заключение</h2>
+ <p>Просветеният абсолютизъм от XVIII век е опит за съчетаване на неограничената монархическа власт с рационалните идеи на Просвещението. Макар да постигат значителни успехи в образованието, правосъдието и икономиката, реформите „отгоре“ често остават повърхностни и не успяват да премахнат дълбоките социални неравенства.</p>
+ <p><b>Основни изводи:</b></p>
+ <ul>
+  <li><b>Владетелят като служител:</b> Фридрих II се определя като „първия служител на държавата“.</li>
+  <li><b>Ограниченията на пруския модел:</b> равенството пред закона съществува наред със закрепостеното селячество и подчинението на държавата на военната машина.</li>
+  <li><b>Австрийските реформи:</b> Мария Терезия полага основите на задължителното образование, а Йозеф II премахва мъченията и дава свобода на придвижване на селяните.</li>
+  <li><b>Културен възход:</b> дворцовото меценатство стимулира разцвета на операта и класическата музика – символ на това е Моцарт.</li>
+  <li>Там, където реформи изобщо не са проведени, напрежението расте и води до революции.</li>
+ </ul>
+ <h3>Сравнение на просветените монарси</h3>
+ <div class="tw"><table>
+  <tr><th></th><th>Фридрих II</th><th>Мария Терезия</th><th>Йозеф II</th></tr>
+  <tr><td>Държава</td><td>Прусия</td><td>Хабсбургската империя (Австрия)</td><td>Хабсбургската империя (Австрия)</td></tr>
+  <tr><td>Управление</td><td>1740 – 1786</td><td>1740 – 1780</td><td>1765 – 1790</td></tr>
+  <tr><td>Главни реформи</td><td>манифактури, шосета и канали, картофи; равенство пред закона; армия</td><td>централизирана бюрокрация; единство на империята; задължително основно образование</td><td>Наказателен закон без мъчения; свобода за селяните; светско образование</td></tr>
+  <tr><td>Църква и религия</td><td>религиозна толерантност – убежище за преследваните</td><td>—</td><td>религиозна толерантност; държавен контрол върху Църквата</td></tr>
+  <tr><td>Известна мисъл</td><td>„Владетелят е първият служител на държавата.“</td><td>поданиците я наричат „Майка на отечеството“</td><td>основно право на поданиците е да бъдат управлявани добре</td></tr>
+ </table></div>
+ <h3>Да си припомним понятията</h3>
+ <div class="cpt">
+  <button><b>просветен абсолютизъм</b><span>Натиснете за обяснение</span><em>форма на абсолютизма през XVIII в., насочена към разумно управление и благосъстояние на държавата и обществото</em></button>
+  <button><b>меркантилизъм</b><span>Натиснете за обяснение</span><em>да се изнася повече, отколкото се внася, и парите да остават в страната</em></button>
+  <button><b>протекционизъм</b><span>Натиснете за обяснение</span><em>защита на местното производство с мита срещу чуждите стоки</em></button>
+  <button><b>юнкери</b><span>Натиснете за обяснение</span><em>пруските аристократи земевладелци – опора на краля и командири в армията</em></button>
+  <button><b>бюрокрация</b><span>Натиснете за обяснение</span><em>апаратът от държавни чиновници; строга административна система</em></button>
+  <button><b>инфраструктура</b><span>Натиснете за обяснение</span><em>системата от пътни връзки и съобщения на територията на дадена държава</em></button>
+  <button><b>цензура</b><span>Натиснете за обяснение</span><em>контрол върху информацията в печатните издания</em></button>
+  <button><b>религиозна толерантност</b><span>Натиснете за обяснение</span><em>търпимост към хората от други вероизповедания</em></button>
+ </div>
+ <h3>Кой го е казал?</h3>
+ <div class="quotes">
+  <button class="qt" data-w="Фридрих II">„Владетелят е първият служител на държавата.“<span class="who"></span></button>
+  <button class="qt" data-w="Фридрих II">„Не се интересувам как поданиците ми смятат да отидат на небето.“<span class="who"></span></button>
+  <button class="qt" data-w="мелничарят от „Сансуси“">„В Берлин все пак има съд!“<span class="who"></span></button>
+  <button class="qt" data-w="граф Гнайзенау">„…много по-малко е направено хората да бъдат свободни и независими.“<span class="who"></span></button>
+ </div>
+ <div class="deck" id="deck">
+  <div class="hd"><b>Архитекти на разума: Просветеният абсолютизъм</b><span id="cnt" style="font-size:15px;color:var(--soft)">1 / 10</span></div>
+  <div class="stage" id="stage"></div>
+  <div class="ctr"><button id="prev" aria-label="Предишен слайд">‹</button><div class="dots" id="dots"></div><button id="next" aria-label="Следващ слайд">›</button></div>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="vaprosi" class="rev">
+ <h2><span class="n">VII.</span>Въпроси за проверка</h2>
+ <p style="color:var(--soft);font-style:italic">Отговорете устно, после натиснете въпроса, за да видите отговора.</p>
+ <div id="qs"></div>
+ <h3>Още материали (NotebookLM)</h3>
+ <div class="links">
+  <a href="https://notebook.google.com/notebook/cd050770-171c-41c7-adb4-d98edcc0ca1a/artifact/696f9f6c-e486-4dec-9b6f-2b306b28d4c8" target="_blank" rel="noopener">Материал 1<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/cd050770-171c-41c7-adb4-d98edcc0ca1a/artifact/f2d11038-06c0-45c7-ae55-025fbb9a1739" target="_blank" rel="noopener">Материал 2<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/cd050770-171c-41c7-adb4-d98edcc0ca1a/artifact/78635d74-88d5-4a22-b88a-78ff8dd10c58" target="_blank" rel="noopener">Материал 3<span>Отваря се в NotebookLM</span></a>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<footer>Просветеният абсолютизъм · урок по История и цивилизации</footer>
+</main>
+<div id="lb"><img alt=""></div>
+<script>
+{
+let lock=0;
+const Q=[
+["Какво е просветен абсолютизъм?","Стремеж за <i>модернизиране на държавата</i> и облекчаване на поданиците чрез реформи „отгоре“, без монарсите да се отказват от неограничената си власт."],
+["Кои са „просветените“ монарси?","<i>Фридрих II</i> в Прусия, <i>Мария Терезия</i> и <i>Йозеф II</i> в Австрия, <i>Петър I</i> и <i>Екатерина II</i> в Русия."],
+["Как Фридрих II определя ролята на владетеля?","„Владетелят е <i>първият служител на държавата</i>.“ Не Бог го легитимира, а законът, произтичащ от разума и обществения договор."],
+["Какво е меркантилизъм и протекционизъм?","Политика парите да <i>остават в кралството</i> – подкрепа на местните манифактури и защита от чужда конкуренция с високи мита."],
+["Кои са реформите на Фридрих II?","Шосета и канали, манифактури, <i>картофи</i>; модерна правна система – равенство пред закона; <i>религиозна толерантност</i>; силна армия."],
+["Кои са юнкерите?","Пруските <i>аристократи земевладелци</i> – притежават земята, контролират селяните и са офицери в армията."],
+["Каква е тежестта върху пруските селяни?","Закрепостени са, без право да се преселват в градовете; дават <i>40% за държавата и 40% за юнкерите</i>."],
+["Какви са заслугите на Мария Терезия?","Централизирана бюрокрация, единство на империята, <i>задължително основно образование</i>; наричат я „Майка на отечеството“."],
+["Коя е главната реформа на Йозеф II?","Селяните получават <i>право на свободно придвижване</i> и на занаят по избор. Освен това – Наказателен закон без мъчения, религиозна толерантност, над 4000 училища."],
+["Кой е най-известният композитор на епохата и кои са оперите му?","<i>Волфганг Амадеус Моцарт</i> (1756 – 1791) – „Отвличане от сарая“, „Сватбата на Фигаро“, „Дон Жуан“, „Вълшебната флейта“."]
+];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="qa"><button aria-expanded="false"><span class="num">${i+1}</span><span>${q[0]}</span></button><div class="ans">${q[1]}</div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.wl button').forEach(b=>b.addEventListener('click',()=>{const n=b.querySelector('.nm');const q=n.textContent;const o=b.classList.toggle('open');if(o){n.dataset.q=q;n.textContent=n.dataset.n}else n.textContent=n.dataset.q}));
+document.querySelectorAll('.pyr button,.cpt button').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+const HINT='Кой го е казал? Натиснете';
+document.querySelectorAll('.qt').forEach(b=>{const w=b.querySelector('.who');w.textContent=HINT;b.addEventListener('click',()=>{const o=b.classList.toggle('open');w.textContent=o?'— '+b.dataset.w:HINT})});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();lock=Date.now()+1200;scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:document.querySelector('nav').offsetHeight+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+const N=10,stage=document.getElementById('stage'),dots=document.getElementById('dots'),cnt=document.getElementById('cnt');let cur=0;
+stage.innerHTML=Array.from({length:N},(_,i)=>`<img src="s-${i+1}.jpg" alt="Слайд ${i+1}" loading="lazy"${i?'':' class="on"'}>`).join('');
+dots.innerHTML=Array.from({length:N},(_,i)=>`<button aria-label="Слайд ${i+1}"${i?'':' class="on"'}></button>`).join('');
+const imgs=stage.querySelectorAll('img'),db=dots.querySelectorAll('button');
+const go=i=>{cur=(i+N)%N;imgs.forEach((m,k)=>m.classList.toggle('on',k===cur));db.forEach((d,k)=>d.classList.toggle('on',k===cur));cnt.textContent=(cur+1)+' / '+N};
+document.getElementById('prev').addEventListener('click',()=>go(cur-1));
+document.getElementById('next').addEventListener('click',()=>go(cur+1));
+db.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('figure')||t.closest('.stage')||t.closest('.doc'))){lbi.src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight'&&!lb.classList.contains('on'))go(cur+1);if(e.key==='ArrowLeft'&&!lb.classList.contains('on'))go(cur-1)});
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&Date.now()>lock){const n=document.getElementById('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}})}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>navObs.observe(s));
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Древният Рим – обобщение</title>
+<style>
+:root{color-scheme:light;--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#4a3f33;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{animation:none!important}}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip;background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.28);z-index:0}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--wine);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,233,210,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--wine);color:#fff}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:0 18px 60px}
+h1{font-size:clamp(40px,7.5vw,76px);line-height:1.02;margin:.15em 0;font-weight:normal}
+.orn{color:var(--gold);font-size:26px;letter-spacing:.4em;margin:14px 0}
+.start{display:inline-block;margin-top:18px;padding:12px 26px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;border-radius:30px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,46px);margin:28px 0;box-shadow:0 2px 0 #e6d6b0,0 10px 30px rgba(90,60,20,.1)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:normal;margin:0 0 .6em;text-wrap:balance}
+h2 .n{display:block;font-size:16px;color:var(--wine);font-style:italic;margin-bottom:6px}
+h3{font-size:23px;font-weight:normal;font-style:italic;color:var(--wine);margin:1.4em 0 .5em;clear:both}
+b,strong{color:#000}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}
+.goals{background:#f1e4c3;border-left:4px solid var(--gold);padding:14px 20px;margin-top:18px;border-radius:0 6px 6px 0}
+figure{margin:26px 0}
+figure img{width:100%;height:auto;display:block;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);cursor:zoom-in;border-radius:2px;background:#fff}
+figcaption{font-size:15px;color:var(--soft);text-align:center;font-style:italic;margin-top:10px}
+.big{margin-left:clamp(-60px,-6vw,0px);margin-right:clamp(-60px,-6vw,0px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0}
+.card{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card .t{font-size:13px;color:var(--wine);font-style:italic}
+.card .h{font-size:20px;margin:2px 0 6px}
+.card p{margin:0;font-size:16px}
+button{font:inherit;cursor:pointer}
+.stage{position:relative;aspect-ratio:1376/768;background:#111;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;cursor:zoom-in}
+.stage img.on{opacity:1}
+.deck{margin:26px 0}
+.deck .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.deck .hd b{font-weight:normal;font-size:20px;font-style:italic;color:var(--wine)}
+.ctr{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.ctr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);background:#fff;color:var(--wine);font-size:20px}
+.ctr button:hover{background:var(--wine);color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots button{width:13px;height:13px;padding:0;border-radius:50%;border:1px solid var(--wine);background:transparent}
+.dots button.on{background:var(--wine)}
+.qa{margin:14px 0;border:1px solid var(--line);border-radius:6px;background:#fff9ea;overflow:hidden;clear:both}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:14px 18px;font-size:17px;color:var(--ink);display:flex;gap:12px;align-items:flex-start;min-height:44px}
+.qa button .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:14px}
+.qa button:after{content:"＋";margin-left:auto;color:var(--wine)}
+.qa.open button:after{content:"－"}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;padding:0 18px 0 58px;font-size:16px;color:#2b2016}
+.qa.open .ans{max-height:500px;padding-bottom:16px}
+.qa .ans i{color:var(--wine)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0}
+.qt{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:18px;text-align:left;font-size:17px;font-style:italic;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.qt .who{font-style:normal;color:var(--wine);margin-top:12px;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{flex:1 1 220px;display:block;padding:16px 18px;border:1.5px solid var(--wine);border-radius:8px;color:var(--wine);text-decoration:none;background:#fff9ea}
+.links a:hover{background:var(--wine);color:#fff}
+.links a span{display:block;font-size:14px;font-style:italic;opacity:.85}
+.top{display:block;text-align:right;font-size:15px;margin-top:20px;clear:both}.top a{color:var(--wine)}
+.rev{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;box-shadow:0 0 40px #000}
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:10px 0 40px}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#2a1a10}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%,rgba(20,12,6,.25) 45%,rgba(20,12,6,.88) 100%)}
+.hero .box{position:relative;z-index:1;padding:0 20px clamp(26px,5vw,56px);max-width:900px}
+.hero .k{color:#f6e3b4;text-shadow:0 1px 6px #000;font-size:16px}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{color:#f3e6c8;text-shadow:0 1px 8px #000;font-size:19px;font-style:italic;max-width:640px;margin:10px auto 0}
+.hero .orn{color:#d9b36a}
+.hero .start{color:#fff;border-color:#f0d9a0}.hero .start:hover{background:#f0d9a0;color:#2a1a10}
+.hero .cap{position:absolute;z-index:1;right:12px;top:10px;font-size:13px;font-style:italic;color:#f3e6c8;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:12px;max-width:70%}
+.hero .who{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hero .who span{font-size:14px;border:1px solid rgba(240,217,160,.6);border-radius:16px;padding:3px 12px;color:#f3e6c8}
+figure.side{float:right;width:min(38%,300px);margin:4px 0 16px 24px}
+figure.side.l{float:left;margin:4px 24px 16px 0}
+section:after{content:"";display:block;clear:both}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:22px 0;clear:both}
+.pair figure{margin:0}.pair img{aspect-ratio:3/4;object-fit:cover}
+.doc{clear:both;background:#efe2bf;border:1px solid #cdb37a;border-radius:6px;padding:22px clamp(16px,3vw,30px);margin:28px 0;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.doc .dh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.doc .dh img{width:72px;height:88px;object-fit:cover;border-radius:50%/42%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none;cursor:zoom-in;background:#fff}
+.doc .lbl{display:block;font-size:13px;color:var(--wine);font-style:italic}
+.doc .dh b{display:block;font-size:21px;font-weight:normal;line-height:1.25}
+.doc .who2{font-size:15px;color:var(--soft)}
+.doc blockquote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--wine);font-size:17px;line-height:1.7;font-style:italic}
+.doc .src{text-align:right;font-size:14px;font-style:italic;color:var(--soft);margin:8px 0 14px}
+.doc .qh{font-weight:bold;margin:0 0 4px}
+.doc .qa{background:#fbf5e3}
+.who-game{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start;margin:24px 0;clear:both}
+.who-game figure{margin:0}
+.wl button{display:block;width:100%;text-align:left;min-height:44px;margin:0 0 8px;padding:10px 14px;border:1px solid var(--line);border-radius:6px;background:#fff9ea;font-size:16px;color:var(--ink)}
+.wl button b{color:var(--wine);margin-right:6px}
+.wl button .h{display:none;font-size:15px;color:var(--soft)}
+.wl button.open .h{display:block}.wl button .nm{color:var(--soft);font-style:italic}.wl button.open .nm{color:var(--ink);font-style:normal;font-weight:bold}
+/* пирамида */
+.pyr{margin:24px auto;max-width:620px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pyr button{border:0;color:#fff;padding:12px 16px;text-align:center;font-size:17px;border-radius:4px;min-height:48px}
+.pyr button small{display:none;font-size:15px;font-style:italic;margin-top:4px}
+.pyr button.open small{display:block}
+.pyr .l1{width:34%;background:#7a1f1f}.pyr .l2{width:56%;background:#8a6a2a}.pyr .l3{width:78%;background:#4a5a3a}.pyr .l4{width:100%;background:#4a3f33}
+.pyr p{font-size:15px;color:var(--soft);font-style:italic;text-align:center;margin:6px 0 0}
+/* таблица */
+.tw{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;background:#fff9ea}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+th{background:#efe2bf;font-weight:normal;color:var(--wine);font-style:italic}
+td:first-child{font-weight:bold;width:20%}
+.cpt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:18px 0}
+.cpt button{text-align:left;background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:14px 16px;color:var(--ink);min-height:44px}
+.cpt button b{display:block;color:var(--wine);font-weight:normal;font-size:19px}
+.cpt button span{display:block;font-size:15px;color:var(--soft);font-style:italic}
+.cpt button em{display:none;font-style:normal;font-size:16px;margin-top:6px}
+.cpt button.open em{display:block}.cpt button.open span{display:none}
+.operas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.operas span{background:#fff9ea;border:1px solid var(--gold);border-radius:20px;padding:6px 14px;font-style:italic}
+@media(max-width:700px){body{font-size:17px}figure.side,figure.side.l{float:none;width:100%;max-width:340px;margin:16px auto}.who-game{grid-template-columns:1fr}.big{margin:20px 0}section{padding:20px 16px}}
+.pair img{aspect-ratio:auto;object-fit:contain;height:auto;width:100%}
+.pyr .l0{width:22%;background:#3a2a5a}
+.pyr .l1{width:40%}.pyr .l2{width:60%}.pyr .l3{width:80%}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="top" class="hero">
+ <img src="cover.jpg" alt="Разцветът на империята – худ. Томас Коул" style="object-position:50% 50%">
+ <span class="cap">Томас Коул – „Пътят на империята: Разцветът“ (1836)</span>
+ <div class="box">
+  <div class="k">История и цивилизации · 11. клас · обобщение</div>
+  <h1>Древният Рим</h1>
+  <div class="k" style="font-size:18px;font-style:italic;margin-top:6px">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="orn">✦ ✦ ✦</div>
+  <p>От основаването на града до края на Западната Римска империя (753 г. пр. Хр. – 476 г.)</p>
+  <div class="who"><span>Ромул</span><span>Ханибал</span><span>Цезар</span><span>Август</span><span>Константин</span></div>
+  <a class="start" href="#vavedenie">Започваме ↓</a>
+ </div>
+</header>
+<nav><div class="in" id="nav">
+ <a href="#vavedenie">Въведение</a><a href="#nachalo">Раждането на Рим</a><a href="#republika">Републиката</a><a href="#ekspanzia">Завоеванията</a><a href="#kriza">Краят на републиката</a><a href="#principat">Принципатът</a><a href="#dominat">III – V в.</a><a href="#kultura">Културата</a><a href="#kraj">Обобщение</a><a href="#vaprosi">Въпроси</a>
+</div></nav>
+<main>
+<section id="vavedenie" class="rev">
+ <h2><span class="n">I.</span>Въведение</h2>
+ <figure class="side"><img src="vulchica.jpg" width="972" height="700" alt="Капитолийската вълчица и „SPQR“ – „Сенатът и народът на Рим“" loading="lazy"><figcaption>Капитолийската вълчица и „SPQR“ – „Сенатът и народът на Рим“</figcaption></figure>
+ <p>Как едно малко селище на хълмовете край река Тибър се превръща в държава, която обединява цялото Средиземноморие? Хиляда и двеста години римска история минават през царе, консули, диктатори и императори – и оставят на Европа <b>право, латински език, пътища, градове и идеята за световна държава</b>.</p>
+ <p>Тази страница обобщава целия дял: царския период, републиката, завоеванията, кризата и раждането на империята, принципата и домината и древноримската култура.</p>
+ <div class="goals"><p><b>След обобщението ще можете да:</b></p><ul>
+  <li><b>Подреждате</b> основните периоди и дати от историята на Рим.</li>
+  <li><b>Сравнявате</b> републиката, принципата и домината.</li>
+  <li><b>Обяснявате</b> причините за успехите на Рим и за кризата на републиката и империята.</li>
+  <li><b>Анализирате</b> исторически документи и изображения.</li>
+  <li><b>Оценявате</b> наследството на Рим за съвременна Европа.</li>
+ </ul></div>
+ <h3>Основни дати</h3>
+ <div class="tw"><table>
+  <tr><th>Година</th><th>Събитие</th></tr>
+  <tr><td>753 г. пр. Хр.</td><td>основаването на Рим (според легендата)</td></tr>
+  <tr><td>509 г. пр. Хр.</td><td>прогонването на последния цар – начало на републиката</td></tr>
+  <tr><td>451 г. пр. Хр.</td><td>Законите на XII таблици</td></tr>
+  <tr><td>264 – 146 г. пр. Хр.</td><td>Пуническите войни; 146 г. – Картаген е разрушен</td></tr>
+  <tr><td>133 – 121 г. пр. Хр.</td><td>реформите на братята Гракхи</td></tr>
+  <tr><td>44 г. пр. Хр.</td><td>убийството на Гай Юлий Цезар</td></tr>
+  <tr><td>27 г. пр. Хр.</td><td>Октавиан става Август – начало на империята</td></tr>
+  <tr><td>284 г.</td><td>Диоклециан – начало на домината</td></tr>
+  <tr><td>313 г.</td><td>Миланският едикт – свобода на християнството</td></tr>
+  <tr><td>395 г.</td><td>разделянето на империята на Източна и Западна</td></tr>
+  <tr><td>476 г.</td><td>край на Западната Римска империя</td></tr>
+ </table></div>
+</section>
+<section id="nachalo" class="rev">
+ <h2><span class="n">II.</span>Раждането на Рим и царският период (753 – 509 г. пр. Хр.)</h2>
+ <p>На <b>Апенинския полуостров</b> живеят италийци (сред тях <b>латините</b> в Лациум), <b>етруски</b> на север и <b>елини</b> на юг („Велика Гърция“). Етруските – „народът на градовете“ – оставят на римляните много от религията, строителството и символите на властта.</p>
+ <figure class="big"><img src="romul.jpg" width="1048" height="1057" alt="Спасяването на Ромул и Рем – худ. Пиетро да Кортона" loading="lazy"><figcaption>Спасяването на Ромул и Рем – худ. Пиетро да Кортона</figcaption></figure>
+ <p><b>Легендата:</b> троянецът Еней → Алба Лонга → близнаците <b>Ромул и Рем</b>, отгледани от вълчица. Ромул основава Рим през <b>753 г. пр. Хр.</b> <b>Историята:</b> селищата на латините по хълмовете край Тибър се обединяват – Рим е „градът на седемте хълма“.</p>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Основаването на Рим</b><span class="who2">Тит Ливий (59 г. пр. Хр. – 17 г.)</span></div></div><blockquote>„Ромул и Рем … решили да поискат знамение от боговете. Ромул избрал хълма Палатин, а Рем – хълма Авентин. Знамението – шест птици, се явило най-напред на Рем. То било вече възвестено, когато на Ромул се явили двойно повече птици. Започнал спор и в суматохата Рем бил убит. По-известно е обаче преданието, че Ромул очертал с бразда бъдещите граници на града. Рем с насмешка прескочил браздата. Разгневен, Ромул го убил с думите: „Така ще погине всеки, който прекрачи моите стени!““</blockquote><p class="src">Тит Ливий, „От основаването на града“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Каква е причината за конфликта според всяко от преданията?</span></button><div class="ans">в първото – спорът кой е избран от боговете (знамението); във второто – Рем прескача браздата, свещената граница на града</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Каква идея внушава второто предание? Защо историк от времето на Август я подчертава?</span></button><div class="ans">границите на Рим са свещени и неприкосновени; така се подчертава божественият произход и величието на Рим</div></div></div>
+ <p>В Рим управляват <b>седем царе</b> – последните трима са етруски. Обществото се дели на <b>патриции</b> (старото население, 300 рода, от тях е Сенатът) и <b>плебеи</b> (свободни, но без политически права). <b>Реформата на Сервий Тулий</b> дели гражданите по <b>имущество</b>, а не по произход. През <b>509 г. пр. Хр.</b> Тарквиний Горди е прогонен.</p>
+ <figure class="big"><img src="sabinyanki.jpg" width="1201" height="860" alt="Сабинянките спират битката – худ. Жак-Луи Давид, 1799 г." loading="lazy"><figcaption>Сабинянките спират битката – худ. Жак-Луи Давид, 1799 г.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Разгледайте картината на Давид. Какво се опитва да спре жената в центъра? Каква е ролята на жените в легендата?</span></button><div class="ans">Битката между римляните и сабинците – бащите и братята ѝ срещу съпрузите ѝ; жените помиряват двата народа, които се обединяват.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="republika" class="rev">
+ <h2><span class="n">III.</span>Римската република (509 – 27 г. пр. Хр.)</h2>
+ <h3>Борбата между патриции и плебеи</h3>
+ <div class="cards">
+  <div class="card"><div class="t">494 г. пр. Хр.</div><div class="h">Народните трибуни</div><p>Плебеите се оттеглят на Авентинския хълм; създава се длъжността <b>народен трибун</b> с право на вето.</p></div>
+  <div class="card"><div class="t">451 г. пр. Хр.</div><div class="h">Законите на XII таблици</div><p>Първите писани закони – патриции и плебеи са <b>равни пред закона</b>.</p></div>
+  <div class="card"><div class="t">287 г. пр. Хр.</div><div class="h">Краят на борбата</div><p>Решенията на плебейските събрания стават закон за всички.</p></div>
+ </div>
+ <h3>Устройството на републиката</h3>
+ <figure class="big"><img src="shema.jpg" width="2221" height="1191" alt="Политическата уредба на Римската република. Натиснете, за да увеличите." loading="lazy"><figcaption>Политическата уредба на Римската република. Натиснете, за да увеличите.</figcaption></figure>
+ <p><b>Магистратите</b> се избират за <b>една година</b>, по двама или повече (<b>колегиалност</b>), и работят безплатно: консули – армията; претори – правосъдието; цензори – преброяването; едили – пазарите, строежите, игрите. При опасност се назначава <b>диктатор</b> за най-много 6 месеца. <b>Сенатът</b> (300 души, пожизнено) ръководи външната политика, финансите и религията.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Кои особености на устройството пречат властта да попадне в ръцете на един човек?</span></button><div class="ans">Изборност, срочност (1 година) и колегиалност на магистратите; правото на вето на трибуните; контролът на Сената; диктатор само за 6 месеца.</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Сравнете Римската република с атинската демокрация.</span></button><div class="ans">И в двете има народно събрание и изборни длъжности; в Рим решаваща роля имат Сенатът (аристокрацията) и магистратите, в Атина – народното събрание и жребият.</div></div>
+ <figure class="big"><img src="senat.jpg" width="1600" height="1007" alt="Заседание на римския Сенат – стенопис от Чезаре Макари" loading="lazy"><figcaption>Заседание на римския Сенат – стенопис от Чезаре Макари</figcaption></figure>
+ <p>Обществото се крепи на връзката между <b>патрони и клиенти</b> – богатите покровителстват бедните срещу подкрепа на изборите. Според римското право <b>робът е „вещ“</b>.</p>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="ekspanzia" class="rev">
+ <h2><span class="n">IV.</span>Армията и завоеванията</h2>
+ <figure class="side"><img src="legion.jpg" width="750" height="1000" alt="Римски легионери – възстановка" loading="lazy"><figcaption>Римски легионери – възстановка</figcaption></figure>
+ <p>Рим дължи успехите си на <b>армията</b>. Легионът – около 6000 души – се дели на кохорти, манипули и центурии. Желязна дисциплина; всяка вечер войниците строят укрепен лагер.</p>
+ <p><b>390 г. пр. Хр.</b> галите опожаряват Рим („Горко на победените!“), но до <b>272 г. пр. Хр.</b> Рим завладява цяла Италия.</p>
+ <h3>Пуническите войни – борба с Картаген за Средиземноморието</h3>
+ <div class="cards">
+  <div class="card"><div class="t">264 – 241 г. пр. Хр.</div><div class="h">Първата война</div><p>За о. Сицилия; Рим създава флот и изобретява абордажа („гарван“).</p></div>
+  <div class="card"><div class="t">218 – 201 г. пр. Хр.</div><div class="h">Втората война</div><p><b>Ханибал</b> минава Алпите със слонове, побеждава при <b>Кана</b> (216); <b>Сципион</b> го разбива при <b>Зама</b> (202).</p></div>
+  <div class="card"><div class="t">149 – 146 г. пр. Хр.</div><div class="h">Третата война</div><p>„Картаген трябва да бъде разрушен!“ (Катон). През 146 г. пр. Хр. градът е сринат.</p></div>
+ </div>
+ <figure class="big"><img src="hanibal.jpg" width="867" height="1000" alt="Ханибал и слоновете му в Алпите – гравюра, XIX в." loading="lazy"><figcaption>Ханибал и слоновете му в Алпите – гравюра, XIX в.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо походът на Ханибал през Алпите изненадва римляните?</span></button><div class="ans">Очакват нападение по море или по крайбрежието; никой не вярва, че армия със слонове ще мине заснежените планини – войната е пренесена в самата Италия.</div></div>
+ <p>След победата при <b>Пидна (168 г. пр. Хр.)</b> Македония и Гърция стават римски провинции. Политиката на Рим: <b>„разделяй и владей“</b>.</p>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="kriza" class="rev">
+ <h2><span class="n">V.</span>От република към империя (II – I в. пр. Хр.)</h2>
+ <figure class="side"><img src="grakhi.jpg" width="861" height="700" alt="Братята Гракхи – скулптура, XIX в." loading="lazy"><figcaption>Братята Гракхи – скулптура, XIX в.</figcaption></figure>
+ <p>Завоеванията разоряват дребните селяни; появяват се <b>латифундии</b> с роби. <b>Братята Гракхи</b> (133 – 121 г. пр. Хр.) искат да раздадат обществената земя на безимотните, но са убити. <b>Марий</b> създава професионална армия, вярна на пълководеца; <b>Сула</b> пръв превзема Рим и става диктатор. През <b>74 – 71 г. пр. Хр.</b> избухва въстанието на <b>Спартак</b>.</p>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Диктатурата на Сула</b><span class="who2">Апиан, II в.</span></div></div><blockquote>„За да запази предишния вид на държавата, Сула позволил на народа да избира консули… А самият Сула, като че бил цар, командвал над консулите в качеството си на диктатор… почти унищожил трибунската длъжност… прибавил към състава на Сената около триста членове измежду най-добрите конници… Към броя на плебеите той прибавил около 10 000 роби… дарил ги със свобода… и снабдил със земя сражаващите се за него 23 легиона.“</blockquote><p class="src">Апиан, „Граждански войни“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Кои мерки на Сула нарушават принципите на републиката?</span></button><div class="ans">командва над консулите като цар; диктатурата му е без срок; сам отменя и въвежда закони; почти унищожава трибунската длъжност</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>На кого се опира Сула? Какъв извод правите за ролята на армията?</span></button><div class="ans">на конниците в Сената, освободените роби и войниците, получили земя; армията става лична опора на пълководеца и решава кой ще управлява</div></div></div>
+ <h3>Гай Юлий Цезар (100 – 44 г. пр. Хр.)</h3>
+ <div class="pair"><figure><img src="cezar.jpg" width="500" height="679" alt="Гай Юлий Цезар" loading="lazy"><figcaption>Гай Юлий Цезар</figcaption></figure><figure><img src="vercingetoriks.jpg" width="1280" height="853" alt="Верцингеторикс се предава на Цезар – худ. Л. Роайе, 1899 г." loading="lazy"><figcaption>Верцингеторикс се предава на Цезар – худ. Л. Роайе, 1899 г.</figcaption></figure></div>
+ <p><b>60 г. пр. Хр.</b> – Първият триумвират: Помпей, Крас, Цезар. Цезар завладява <b>Галия</b> (58 – 50 г. пр. Хр.), преминава <b>Рубикон</b> („Жребият е хвърлен“) и става пожизнен диктатор. На <b>15 март 44 г. пр. Хр.</b> е убит в Сената от заговорници начело с Брут и Касий.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Как художникът показва превъзходството на Рим в сцената с Верцингеторикс? Съчувства ли той на победения?</span></button><div class="ans">Цезар седи спокойно сред легионерите, галът хвърля оръжието в краката му; Верцингеторикс е изобразен достойно, на бял кон – художникът (французин) показва уважение към него.</div></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Диктатор или цар?</b><span class="who2">Светоний, II в.</span></div></div><blockquote>„Цезар си присвоил прекомерни почести: несменяем консул, постоянен диктатор… прибавка на титлата император пред името му, прозвището „баща на отечеството“, статуя сред царете… Той позволил да му се дадат златно кресло в Сената, свещена колесница… олтари, храмове, собствен жрец… Всички почетни длъжности Цезар възлагал по свой произвол.“</blockquote><p class="src">Светоний, „Дванайсетте цезари“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Разделете почестите на политически и религиозни.</span></button><div class="ans">политически – несменяем консул, постоянен диктатор, император, „баща на отечеството“; религиозни – олтари, храмове, собствен жрец, свещена колесница</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Как текстът обяснява убийството на Цезар?</span></button><div class="ans">сенаторите се страхуват, че той ще възстанови монархията – държи цялата власт пожизнено и раздава длъжностите по свой произвол</div></div></div>
+ <figure class="big"><img src="ubiistvo.jpg" width="1200" height="751" alt="Убийството на Цезар – худ. Карл фон Пилоти, 1865 г." loading="lazy"><figcaption>Убийството на Цезар – худ. Карл фон Пилоти, 1865 г.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защитници на републиката или убийци? Оценете постъпката на заговорниците. Постигат ли те целта си?</span></button><div class="ans">За: Цезар е пожизнен диктатор, почитан като бог. Против: убийството води до нови граждански войни. Целта не е постигната – през 27 г. пр. Хр. Октавиан става Август.</div></div>
+ <p><b>43 г. пр. Хр.</b> – Вторият триумвират: Октавиан, Марк Антоний, Лепид. <b>31 г. пр. Хр.</b> – битката при <b>Акциум</b>: Октавиан побеждава Антоний и Клеопатра; Египет става римска провинция.</p>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="principat" class="rev">
+ <h2><span class="n">VI.</span>Принципатът (27 г. пр. Хр. – 284 г.)</h2>
+ <figure class="side"><img src="avgust.jpg" width="667" height="1000" alt="Октавиан Август – статуята от Прима Порта" loading="lazy"><figcaption>Октавиан Август – статуята от Прима Порта</figcaption></figure>
+ <p>През <b>27 г. пр. Хр.</b> Сенатът дава на Октавиан титлата <b>Август</b>. Републиканските институции остават, но императорът е <b>принцепс</b> – „пръв сред равни“: „императорът се скрил в републиканска мантия“. Опори на властта му са армията, преторианската гвардия и администрацията.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Как статуята представя Август – като гражданин, пълководец или бог?</span></button><div class="ans">Като пълководец в броня, с вдигната ръка към войската, и като идеализиран герой, почти божество.</div></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Властта на Август</b><span class="who2">Дион Касий, III в.</span></div></div><blockquote>„Всъщност на Август му била гарантирана еднолична власт във всичко и завинаги, тъй като той се разпореждал с парите… и бил главнокомандващ на войската… Но тъй като искал да изглежда републиканец… той върнал на Сената по-слабите провинции, защото те живеели в мир… а самият той взел по-силните… граничели с вражески племена… всъщност за да може сенаторите да бъдат обезоръжени, а самият той да разполага и с оръжие, и с войска.“</blockquote><p class="src">Дион Касий, „Римска история“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Кои са истинските основи на властта на Август?</span></button><div class="ans">парите и армията – той е главнокомандващ и държи пограничните провинции с легионите</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Обяснете израза „императорът се скрил в републиканска мантия“.</span></button><div class="ans">Август запазва Сената и републиканските форми, но реалната власт – войската и финансите – е само негова</div></div><div class="qa"><button aria-expanded="false"><span class="num">3</span><span>Какви поуки извлича Август от съдбата на Цезар?</span></button><div class="ans">не приема открито царска власт и не унижава Сената, за да не предизвика заговор</div></div></div>
+ <h3>Pax Romana и „Златният век“</h3>
+ <p>Двувековният <b>„римски мир“</b> носи пътища, градове и търговия. През II в. при Антонините – <b>Траян, Адриан, Марк Аврелий</b> – империята е в разцвет. През <b>117 г.</b> тя достига най-голямото си разширение; Траян завладява <b>Дакия</b> (106 г.).</p>
+ <figure class="big"><img src="karta.jpg" width="1250" height="818" alt="Разширяването на Римската държава до 117 г." loading="lazy"><figcaption>Разширяването на Римската държава до 117 г.</figcaption></figure>
+ <div class="pair"><figure><img src="trayan.jpg" width="570" height="886" alt="Траяновата колона в Рим" loading="lazy"><figcaption>Траяновата колона в Рим</figcaption></figure><figure><img src="arka.jpg" width="1208" height="730" alt="Триумфална арка в Рим" loading="lazy"><figcaption>Триумфална арка в Рим</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо римляните наричат Средиземно море „нашето море“?</span></button><div class="ans">Всички брегове около него – в Европа, Азия и Африка – са римски провинции.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="dominat" class="rev">
+ <h2><span class="n">VII.</span>Империята през III – V в.</h2>
+ <p>Латифундиите се разпадат на участъци, обработвани от <b>колони</b> – зависими арендатори. През <b>235 – 284 г.</b> настъпва <b>военна анархия</b> – императорите се сменят от армията.</p>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Латифундиите и колоните</b><span class="who2">Плиний Стари, I в.; оплакване на колони, II в.</span></div></div><blockquote>„Латифундиите погубиха Италия, а също тъй и провинциите; половината от земята на Африка принадлежеше на шестима едри земевладелци.“ · „Нека да се отнеме правото на прокуратора… да се увеличават във вреда на колоните данъците върху земята, броят на работните дни за хората и за товарния добитък…“</blockquote><p class="src">Плиний Стари, „Естествена история“; надпис от Северна Африка</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Каква е връзката между латифундиите и колоните?</span></button><div class="ans">огромните имения не могат да се обработват само с роби – земята се дава на участъци на зависими арендатори – колони</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Как се променя положението на свободния земеделец? Свържете с кризата на III в.</span></button><div class="ans">колоните губят свободата си и са обременени с данъци и работни дни; свободните селяни и войниците намаляват, стопанството отслабва</div></div></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Доминатът</b><span class="who2">Аврелий Виктор, IV в.</span></div></div><blockquote>„[Диоклециан] пръв пожела за себе си обвезани със злато дрехи от коприна и пурпурни обувки… нареди официалното обръщение към него да е „доминус“ и да бъде почитан и призоваван като бог… И понеже бремето на войните ставаше все по-голямо и тежко, те си поделиха империята…“</blockquote><p class="src">Аврелий Виктор, „История на Рим“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>По какво доминатът се различава от принципата?</span></button><div class="ans">при принципата императорът е „пръв сред равни“, при домината – „господар и бог“ с пищен двор</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Каква е причината за тетрархията? Решава ли тя проблемите?</span></button><div class="ans">бремето на войните – един владетел не може да защити цялата граница; само временно, а през 395 г. империята се разделя</div></div></div>
+ <h3>Империята и християнството</h3>
+ <figure class="big"><img src="panini.jpg" width="1274" height="930" alt="Дж. П. Панини – проповед сред руините на Рим" loading="lazy"><figcaption>Дж. П. Панини – проповед сред руините на Рим</figcaption></figure>
+ <p>Християнството възниква през I в. в Юдея. Християните са преследвани, защото отказват да почитат императора като бог. През <b>313 г.</b> <b>Миланският едикт</b> на <b>Константин Велики</b> дава свобода на християнството. През <b>330 г.</b> столицата е преместена в <b>Константинопол</b>.</p>
+ <figure class="side"><img src="konstantin.jpg" width="1280" height="960" alt="Константин Велики – паметник в Йорк" loading="lazy"><figcaption>Константин Велики – паметник в Йорк</figcaption></figure>
+ <p>През <b>395 г.</b> Теодосий I разделя империята на <b>Източна</b> и <b>Западна</b>. Великото преселение на народите отслабва Запада, а през <b>476 г.</b> Одоакър сваля последния император <b>Ромул Августул</b> – край на Западната Римска империя.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Кои са вътрешните и външните причини за края на Западната Римска империя?</span></button><div class="ans">Вътрешни – кризата на III в., военната анархия, колонатът и отслабването на стопанството, разделянето през 395 г.; външни – натискът на варварите и Великото преселение на народите.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="kultura" class="rev">
+ <h2><span class="n">VIII.</span>Древноримската култура</h2>
+ <p>Рим покорява света с <b>легионите и законите</b> си, но сам е „покорен“ от <b>елинската култура</b>. Главна ценност за римлянина е <b>гражданинът патриот</b> – мъжество, честност, вярност, дисциплина. Религията е политеистична, подобна на гръцката (Юпитер – Зевс, Минерва – Атина, Венера – Афродита), а пантеонът е отворен за чужди богове.</p>
+ <figure class="big"><img src="katilina.jpg" width="1024" height="614" alt="Ч. Макари – „Цицерон обвинява Катилина в Сената“" loading="lazy"><figcaption>Ч. Макари – „Цицерон обвинява Катилина в Сената“</figcaption></figure>
+ <h3>Римляните – строители</h3>
+ <p>Арката, сводът, куполът и бетонът позволяват на римляните да строят <b>акведукти, пътища, форуми, терми, Колизея и Пантеона</b>.</p>
+ <div class="pair"><figure><img src="kolizei.jpg" width="1600" height="754" alt="Колизеят" loading="lazy"><figcaption>Колизеят</figcaption></figure><figure><img src="panteon.jpg" width="1200" height="800" alt="Пантеонът" loading="lazy"><figcaption>Пантеонът</figcaption></figure><figure><img src="akvedukt.jpg" width="1285" height="795" alt="Акведуктът в Сеговия" loading="lazy"><figcaption>Акведуктът в Сеговия</figcaption></figure></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Римското строителство</b><span class="who2">Страбон, I в.</span></div></div><blockquote>„Докато елините смятали, че при строежа на своите градове са постигнали особено успешно своята цел, като им придадат красота и яркост, римляните обръщали особено внимание на онова, което елините пренебрегвали – каменната настилка на улиците, водопроводите и отточните канали…“</blockquote><p class="src">Страбон, „География“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Каква разлика между елинската и римската култура откроява авторът?</span></button><div class="ans">елините търсят красота и хармония, римляните – практичност и полза (улици, водопроводи, канализация)</div></div></div>
+ <h3>Слово, изкуство и право</h3>
+ <figure class="side"><img src="vergilii.jpg" width="1073" height="1000" alt="Вергилий между музите – мозайка, Тунис" loading="lazy"><figcaption>Вергилий между музите – мозайка, Тунис</figcaption></figure>
+ <p>Римският <b>скулптурен портрет</b> е реалистичен. В литературата блестят <b>Вергилий</b> („Енеида“), <b>Хораций</b> и <b>Овидий</b>, а <b>Меценат</b> става символ на покровителя на изкуството. <b>Цицерон</b> е най-великият оратор на Рим.</p>
+ <p><b>Римското право</b> се дели на частно и публично. <b>Corpus Juris Civilis</b> (529 – 534) на Юстиниан I е основа на европейското право. Латинският език и азбуката живеят в романските езици и в науката.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>„Рим покорява света с легионите и законите си, но е покорен от елинската култура.“ Обяснете с примери.</span></button><div class="ans">Римляните възприемат гръцките богове, колоната, скулптурата, литературата и философията (Вергилий подражава на Омир); но Рим създава свое – правото, арката, купола, бетона, практичното строителство.</div></div>
+ <p>Подробно за културата и империята вижте и страниците: <a href="https://claude.ai/artifact/7PER4S3YE6omoWtaMK3xc9" target="_blank" rel="noopener">„Древноримската култура“</a> и <a href="https://claude.ai/artifact/4iMPNWPL4XL3DsmhNT3k3W" target="_blank" rel="noopener">„Римската империя (I – V в.)“</a>.</p>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="kraj" class="rev">
+ <h2><span class="n">IX.</span>Обобщение</h2>
+ <h3>Република, принципат, доминат</h3>
+ <div class="tw"><table>
+  <tr><th></th><th>Република</th><th>Принципат</th><th>Доминат</th></tr>
+  <tr><td>Време</td><td>509 – 27 г. пр. Хр.</td><td>27 г. пр. Хр. – 284 г.</td><td>284 – 476 г.</td></tr>
+  <tr><td>Кой управлява</td><td>народни събрания, магистрати, Сенат</td><td>принцепсът – „пръв сред равни“</td><td>доминус – „господар и бог“</td></tr>
+  <tr><td>Сенатът</td><td>ръководи външната политика и финансите</td><td>запазва се, но губи силата си</td><td>без реална власт</td></tr>
+  <tr><td>Пример</td><td>Цицерон, Цезар</td><td>Август, Траян</td><td>Диоклециан, Константин</td></tr>
+ </table></div>
+ <div class="deck" id="deck">
+  <div class="hd"><b>Древният Рим – обобщителна презентация</b><span id="cnt" style="font-size:15px;color:var(--soft)">1 / 24</span></div>
+  <div class="stage" id="stage"></div>
+  <div class="ctr"><button id="prev" aria-label="Предишен слайд">‹</button><div class="dots" id="dots"></div><button id="next" aria-label="Следващ слайд">›</button></div>
+ </div>
+ <h3>Основни понятия</h3>
+ <div class="cpt"><button><b>република</b><span>Натиснете за обяснение</span><em>държава, управлявана от избрани за определен срок магистрати</em></button><button><b>патриции и плебеи</b><span>Натиснете за обяснение</span><em>старото население с права и свободните, но отначало без политически права</em></button><button><b>народен трибун</b><span>Натиснете за обяснение</span><em>защитник на плебеите с право на вето</em></button><button><b>магистрат</b><span>Натиснете за обяснение</span><em>избран за 1 година държавен служител – консул, претор, цензор, едил</em></button><button><b>легион</b><span>Натиснете за обяснение</span><em>основната единица на армията – около 6000 души</em></button><button><b>провинция</b><span>Натиснете за обяснение</span><em>завладяна територия извън Италия, управлявана от наместник</em></button><button><b>латифундия</b><span>Натиснете за обяснение</span><em>голямо имение, в което работят роби</em></button><button><b>колон</b><span>Натиснете за обяснение</span><em>зависим арендатор, обработващ участък земя</em></button><button><b>триумвират</b><span>Натиснете за обяснение</span><em>съюз на трима политици за общо управление</em></button><button><b>принципат</b><span>Натиснете за обяснение</span><em>императорът е „пръв сред равни“</em></button><button><b>доминат</b><span>Натиснете за обяснение</span><em>императорът е „господар и бог“</em></button><button><b>Pax Romana</b><span>Натиснете за обяснение</span><em>„римският мир“ през I – II в.</em></button></div>
+ <h3>Кой го е казал?</h3>
+ <div class="quotes">
+  <button class="qt" data-w="Гай Юлий Цезар, при Рубикон">„Жребият е хвърлен.“<span class="who"></span></button>
+  <button class="qt" data-w="Катон Стари">„Картаген трябва да бъде разрушен!“<span class="who"></span></button>
+  <button class="qt" data-w="вождът на галите Брен, 390 г. пр. Хр.">„Горко на победените!“<span class="who"></span></button>
+  <button class="qt" data-w="Ромул (според Тит Ливий)">„Така ще погине всеки, който прекрачи моите стени!“<span class="who"></span></button>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="vaprosi" class="rev">
+ <h2><span class="n">X.</span>Въпроси за проверка</h2>
+ <p style="color:var(--soft);font-style:italic">Отговорете устно, после натиснете въпроса, за да видите отговора.</p>
+ <div id="qs"></div>
+ <h3>Още материали (NotebookLM)</h3>
+ <div class="links">
+  <a href="https://notebook.google.com/notebook/a9e47756-36fa-46af-b447-8bf6c5659d1b/artifact/3b557468-80d6-45c9-a679-fe5d3893c4f3" target="_blank" rel="noopener">Империята – материал 1<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/a9e47756-36fa-46af-b447-8bf6c5659d1b/artifact/78638bf0-ace8-4dce-97b9-5f7410977c22" target="_blank" rel="noopener">Империята – материал 2<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/a9e47756-36fa-46af-b447-8bf6c5659d1b/artifact/c17ab14c-9035-4777-a84d-2501faecf90e" target="_blank" rel="noopener">Империята – материал 3<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/863310c9-23d6-45ae-b03f-d39b58af4566/artifact/b357718e-4ab0-4c99-9adc-76f814e72185" target="_blank" rel="noopener">Културата – материал 1<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/863310c9-23d6-45ae-b03f-d39b58af4566/artifact/a2b9169c-79f3-4f15-8d6c-21c61ea2466c" target="_blank" rel="noopener">Културата – материал 2<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/863310c9-23d6-45ae-b03f-d39b58af4566/artifact/4c14d510-83ea-4b13-b12d-2b89bc02c55d" target="_blank" rel="noopener">Културата – материал 3<span>Отваря се в NotebookLM</span></a>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<footer>Древният Рим · обобщение · урок по История и цивилизации</footer>
+</main>
+<div id="lb"><img alt=""></div>
+
+<script>
+{
+let lock=0;
+const Q=[
+["Кога според легендата е основан Рим и от кого?","През <i>753 г. пр. Хр.</i> от <i>Ромул</i>."],
+["Кога започва републиката и как завършва борбата между патриции и плебеи?","През <i>509 г. пр. Хр.</i>; с народните трибуни (494), <i>Законите на XII таблици</i> (451) и закона от 287 г. пр. Хр."],
+["Кои са принципите на магистратурите в републиката?","<i>Изборност, срочност (1 година), колегиалност</i> и безплатност."],
+["Защо Пуническите войни са борба за Средиземноморието?","Рим и <i>Картаген</i> се борят за господство над морската търговия и земите около Средиземно море; през 146 г. пр. Хр. Картаген е разрушен."],
+["Какви са последиците от завоеванията за римското общество?","<i>Латифундии</i> и роби, разоряване на дребните селяни, професионална армия, вярна на пълководците, <i>граждански войни</i>."],
+["Защо е убит Цезар?","Сенаторите се страхуват, че като <i>пожизнен диктатор</i> той ще възстанови монархията."],
+["Каква е разликата между принципат и доминат?","При принципата императорът е <i>„пръв сред равни“</i>, при домината – <i>„господар и бог“</i>."],
+["Какво е Pax Romana?","<i>„Римският мир“</i> – двувековен период на мир и разцвет през I – II в."],
+["Какво е значението на Миланския едикт?","През <i>313 г.</i> Константин Велики дава <i>свобода на християнството</i>."],
+["Кога и как завършва Западната Римска империя?","През <i>476 г.</i> Одоакър сваля последния император <i>Ромул Августул</i>."],
+["Кое от наследството на Рим живее и днес?","<i>Римското право</i>, латинският език и азбуката, строителството – арката, куполът, бетонът."]
+];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="qa"><button aria-expanded="false"><span class="num">${i+1}</span><span>${q[0]}</span></button><div class="ans">${q[1]}</div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.wl button').forEach(b=>b.addEventListener('click',()=>{const n=b.querySelector('.nm');const q=n.textContent;const o=b.classList.toggle('open');if(o){n.dataset.q=q;n.textContent=n.dataset.n}else n.textContent=n.dataset.q}));
+document.querySelectorAll('.pyr button,.cpt button').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+const HINT='Кой го е казал? Натиснете';
+document.querySelectorAll('.qt').forEach(b=>{const w=b.querySelector('.who');w.textContent=HINT;b.addEventListener('click',()=>{const o=b.classList.toggle('open');w.textContent=o?'— '+b.dataset.w:HINT})});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();lock=Date.now()+1200;scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:document.querySelector('nav').offsetHeight+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+const N=24,stage=document.getElementById('stage'),dots=document.getElementById('dots'),cnt=document.getElementById('cnt');let cur=0;
+stage.innerHTML=Array.from({length:N},(_,i)=>`<img src="s-${i+1}.jpg" alt="Слайд ${i+1}" loading="lazy"${i?'':' class="on"'}>`).join('');
+dots.innerHTML=Array.from({length:N},(_,i)=>`<button aria-label="Слайд ${i+1}"${i?'':' class="on"'}></button>`).join('');
+const imgs=stage.querySelectorAll('img'),db=dots.querySelectorAll('button');
+const go=i=>{cur=(i+N)%N;imgs.forEach((m,k)=>m.classList.toggle('on',k===cur));db.forEach((d,k)=>d.classList.toggle('on',k===cur));cnt.textContent=(cur+1)+' / '+N};
+document.getElementById('prev').addEventListener('click',()=>go(cur-1));
+document.getElementById('next').addEventListener('click',()=>go(cur+1));
+db.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('figure')||t.closest('.stage')||t.closest('.doc'))){lbi.src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight'&&!lb.classList.contains('on'))go(cur+1);if(e.key==='ArrowLeft'&&!lb.classList.contains('on'))go(cur-1)});
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&Date.now()>lock){const n=document.getElementById('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}})}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>navObs.observe(s));
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>

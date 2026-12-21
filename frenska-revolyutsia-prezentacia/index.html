@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Френската революция – интерактивна презентация (Parchment)</title>
+<meta name="claude:search" content="Интерактивна презентация за Френската революция (1789 – 1799) за 9. клас в стил стар пергамент с готически шрифт, перо, восъчни печати и червени мастилени петна. Ученикът натиска петната и бутоните, за да види документи, въпроси с отговори, увеличени картини, хронология, понятия и комикси.">
+<style>
+@font-face{font-family:OS;src:url(i/old-standard-tt-cyrillic-400-normal.woff2) format('woff2');font-weight:400;unicode-range:U+0400-045F}
+@font-face{font-family:OS;src:url(i/old-standard-tt-latin-400-normal.woff2) format('woff2');font-weight:400}
+@font-face{font-family:OS;src:url(i/old-standard-tt-cyrillic-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;unicode-range:U+0400-045F}
+@font-face{font-family:OS;src:url(i/old-standard-tt-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic}
+@font-face{font-family:OS;src:url(i/old-standard-tt-cyrillic-700-normal.woff2) format('woff2');font-weight:700;unicode-range:U+0400-045F}
+@font-face{font-family:OS;src:url(i/old-standard-tt-latin-700-normal.woff2) format('woff2');font-weight:700}
+:root{--ink:#221c1b;--red:#9b1b24;--paper:#f6e2cc}
+*{box-sizing:border-box}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.an{opacity:1!important}}
+html,body{margin:0;height:100%;background:#2b211d;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1410px;height:797px;transform-origin:50% 50%;overflow:hidden;background:#f3dcc4 url(i/bg.jpg) center/cover;box-shadow:0 0 60px #000;font-family:OS,Georgia,serif;color:var(--ink)}
+.s{position:absolute;inset:0;visibility:hidden}.s.on{visibility:visible}
+.abs{position:absolute}img{display:block;user-select:none;-webkit-user-drag:none}
+.fk{font-family:OS,serif;font-weight:700;line-height:1.08;color:var(--ink);margin:0}
+.ini{color:var(--red)}
+.sub{font-weight:700;color:var(--red);font-size:23px;line-height:1.2}
+.tx{font-size:21px;line-height:1.36}.tx p{margin:0 0 10px}.tx b{color:var(--red)}
+.tx ul{margin:0;padding-left:22px}.tx li{margin:0 0 8px}
+.red{color:var(--red)}
+/* splatter buttons */
+.sp{position:absolute;border:0;padding:0;background:transparent center/contain no-repeat;cursor:pointer;z-index:9;transition:transform .2s}
+.sp:hover{transform:scale(1.15) rotate(-6deg)}
+.sp.plus{background-image:url(i/spl_plus.webp);width:64px;height:58px}
+.sp.info2{background-image:url(i/spl_info2.webp);width:150px;height:78px}
+.sp.audio{background-image:url(i/spl_audio.webp);width:92px;height:76px}
+.sp.eye{background-image:url(i/spl_eye.webp);width:84px;height:80px}
+.sp.inf{background-image:url(i/spl_info.webp);width:92px;height:80px}
+.sp.ghost{width:66px;height:66px;border-radius:50%}
+.sp .lb{position:absolute;left:100%;top:50%;transform:translateY(-50%);white-space:nowrap;font-weight:700;color:var(--red);font-size:19px;padding-left:4px;text-shadow:0 0 6px #fbead8}
+.win{position:absolute;overflow:hidden}.win img{width:100%;height:100%;object-fit:cover}
+.zoom{cursor:zoom-in}
+/* animations */
+.an{opacity:0}
+.s.on .an{animation:var(--k,up) .9s cubic-bezier(.2,.8,.25,1) var(--d,0s) both}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes down{from{opacity:0;transform:translateY(-60px)}to{opacity:1;transform:none}}
+@keyframes left{from{opacity:0;transform:translateX(-120px)}to{opacity:1;transform:none}}
+@keyframes right{from{opacity:0;transform:translateX(120px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes drop{0%{opacity:0;transform:scale(2.2) rotate(-25deg)}60%{opacity:1;transform:scale(.9)}100%{opacity:1;transform:none}}
+@keyframes unroll{from{opacity:0;clip-path:inset(0 50% 0 50%)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes quillin{from{opacity:0;transform:translate(-160px,120px) rotate(-25deg)}to{opacity:1;transform:none}}
+@keyframes nibin{from{opacity:0;transform:translate(160px,120px) rotate(18deg)}to{opacity:1;transform:none}}
+@keyframes ink{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:none}}
+.s.on .sway{animation:sway 6s ease-in-out 1s infinite;transform-origin:85% 95%}
+@keyframes sway{50%{transform:rotate(-3.5deg)}}
+.s.on .write{animation:write 2.4s ease-in-out 1s infinite;transform-origin:20% 90%}
+@keyframes write{0%,100%{transform:none}25%{transform:translate(-6px,4px) rotate(-2deg)}50%{transform:translate(4px,-2px)}75%{transform:translate(-3px,3px) rotate(1deg)}}
+.s.on .beat{animation:beat 2.2s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.1)}}
+.s.on .flt{animation:flt 5s ease-in-out 1s infinite}
+@keyframes flt{50%{transform:translateY(-8px)}}
+/* nav */
+#nav{position:absolute;inset:0;pointer-events:none;z-index:50}
+.nb{pointer-events:auto;position:absolute;width:52px;height:52px;border-radius:50%;background:#2f2a29;color:#fff;border:2px solid #fff;font-size:24px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .2s,background .2s;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.nb:hover{background:var(--red);transform:scale(1.1)}
+#nx{right:12px;top:372px}#pv{left:12px;top:372px}
+#hm{right:12px;top:12px;width:auto;border-radius:26px;padding:0 16px;font:700 18px OS,serif;gap:6px;height:44px}
+#cnt{position:absolute;right:18px;bottom:6px;font:700 15px OS,serif;color:#6b4a3a;pointer-events:none}
+/* popup */
+#ov{position:absolute;inset:0;background:rgba(40,25,18,.55);z-index:60;display:none;align-items:center;justify-content:center}
+#ov.on{display:flex}
+#pb{width:980px;max-height:720px;display:flex;flex-direction:column;background:#f6e3cd url(i/bg.jpg) center/cover;border:3px solid #7a5a43;outline:8px solid rgba(246,226,205,.85);box-shadow:0 20px 60px rgba(0,0,0,.55);position:relative;animation:pop .45s cubic-bezier(.2,.8,.25,1) both}
+#pb.wide{width:1260px}
+#ph{font-family:OS,serif;font-weight:700;font-size:34px;padding:24px 100px 4px 40px;line-height:1.05}
+#pc{padding:8px 40px 30px;overflow:auto;font-size:21px;line-height:1.4}
+#pc p{margin:0 0 12px}#pc b{color:var(--red)}
+#pc .row{display:flex;gap:28px;align-items:flex-start}
+#pc .row img{max-width:430px;max-height:470px;border:8px solid #fffaf2;box-shadow:0 4px 14px rgba(0,0,0,.3);transform:rotate(-1.5deg)}
+#pc .cap{font-size:18px;font-style:italic;color:#6b4a3a;margin-top:6px}
+#px{position:absolute;right:16px;top:12px;width:70px;height:62px;border:0;background:url(i/spl_plus.webp) center/contain no-repeat;transform:rotate(45deg);cursor:pointer}
+#px:hover{transform:rotate(45deg) scale(1.12)}
+.doc{font-style:italic}
+.q{margin:0 0 14px}
+.rv{background:transparent;border:2px solid var(--red);color:var(--red);font:700 18px OS,serif;padding:3px 14px;cursor:pointer;margin-top:4px;border-radius:3px}
+.rv:hover{background:var(--red);color:#fff}
+.ans{display:none;background:rgba(155,27,36,.08);border-left:5px solid var(--red);padding:8px 14px;margin-top:6px}
+.ans.on{display:block;animation:fade .4s}
+#lb{position:absolute;inset:0;background:rgba(20,12,8,.9);z-index:70;display:none;align-items:center;justify-content:center;flex-direction:column;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:1330px;max-height:700px;border:8px solid #fffaf2;animation:zoom .4s both}
+#lb div{color:#f6e2cc;font:italic 22px OS,serif;margin-top:10px}
+/* index banners */
+.bn{position:absolute;width:279px;height:79px;background:url(i/banner.webp) center/100% 100% no-repeat;border:0;cursor:pointer;font:700 20px/1.05 OS,serif;color:var(--ink);padding:0 46px;transition:transform .2s}
+.bn:hover{transform:translateY(-4px) scale(1.04);color:var(--red)}
+.bn small{display:block;font-size:15px;color:var(--red)}
+.bn.f{background-image:url(i/banner.webp);color:var(--red);font-weight:400;font-size:17px;font-style:italic}
+/* frames */
+.photo{position:absolute;overflow:hidden;box-shadow:inset 0 0 12px rgba(0,0,0,.25)}
+.photo img{width:100%;height:100%;object-fit:cover}
+/* table */
+table.t{border-collapse:collapse;width:100%;font-size:19px;line-height:1.2;background:rgba(246,226,205,.55)}
+table.t th{background:var(--red);color:#fff;padding:9px 8px;font-weight:700;border:1px solid #c9a98f}
+table.t td{border:1px solid #c9a98f;padding:8px 9px;vertical-align:top}
+table.t td.h{font-weight:700;color:var(--red);width:150px}
+table.t td.c{cursor:pointer;color:transparent;position:relative;min-width:120px}
+table.t td.c::after{content:"";position:absolute;left:50%;top:50%;width:46px;height:42px;transform:translate(-50%,-50%);background:url(i/spl_plus.webp) center/contain no-repeat}
+table.t td.c.o{color:var(--ink)}table.t td.c.o::after{content:none}
+.circ{position:absolute;border:3px solid var(--red);border-radius:50%;pointer-events:none;opacity:.7}
+/* carousel */
+.car{position:absolute;left:400px;top:110px;width:870px;height:500px}
+.car .it{position:absolute;top:0;left:0;width:810px;height:456px;transition:transform .6s cubic-bezier(.2,.8,.25,1),opacity .6s,filter .6s;border:6px solid #fffaf2;box-shadow:0 8px 24px rgba(0,0,0,.35);background:#fff}
+.car .it img{width:100%;height:100%;object-fit:contain;background:#f3eadf}
+.cb{position:absolute;top:205px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:#222;font-size:24px;cursor:pointer;z-index:5;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.cb:hover{background:var(--red);color:#fff}
+.dots{position:absolute;left:0;right:0;top:478px;display:flex;justify-content:center;gap:9px}
+.dots i{width:11px;height:11px;border-radius:50%;background:#c9a98f;cursor:pointer}.dots i.on{background:var(--ink)}
+.vt{position:absolute;transform-origin:0 0;transform:rotate(-90deg);white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- 1 ЗАГЛАВИЕ -->
+<section class="s">
+  <div class="abs an" style="left:0;top:40px;width:368px;--k:quillin"><img class="sway" src="i/quill.webp" style="width:100%" alt=""></div>
+  <div class="abs an" style="left:880px;top:410px;width:530px;--k:nibin;--d:.3s"><img class="write" src="i/nib.webp" style="width:100%" alt=""></div>
+  <div class="abs fk an" style="left:0;right:0;top:150px;text-align:center;font-size:28px;--k:fade;--d:.5s">Интерактивна презентация</div>
+  <h1 class="abs fk an" data-ini style="left:250px;right:250px;top:210px;text-align:center;font-size:83px;--k:zoom;--d:.6s">Френската революция</h1>
+  <img class="abs an" src="i/divider.webp" style="left:541px;top:470px;width:331px;--k:unroll;--d:1s" alt="">
+  <div class="abs tx an" style="left:330px;right:330px;top:505px;text-align:center;font-size:27.0px;--k:up;--d:1.1s">1789 – 1799: от Стария режим до <span class="red">Директорията</span></div>
+  <div class="abs an" style="left:0;right:0;top:585px;text-align:center;font-size:19px;font-style:italic;color:#6b4a3a;--k:fade;--d:1.4s">Елена Бургова, ЕГ „Пловдив“</div>
+</section>
+
+<!-- 2 ПЛАН -->
+<section class="s">
+  <h2 class="abs fk an" data-ini style="left:0;right:0;top:60px;text-align:center;font-size:56px;--k:down">План на урока</h2>
+  <img class="abs an" src="i/divider.webp" style="left:541px;top:160px;width:331px;--k:unroll;--d:.3s" alt="">
+  <div id="idx"></div>
+</section>
+
+<!-- 3 РАЗДЕЛ I -->
+<section class="s" data-sec="estates" data-n="I" data-t="Причините за революцията" data-st="Старият режим в криза · 1789 г."></section>
+
+<!-- 4 ПРИЧИНИТЕ (summary) -->
+<section class="s">
+  <img class="abs an" src="i/frame_seal.webp" style="left:60px;top:136px;width:525px;--k:left" alt="">
+  <div class="photo an zoom" data-img="i/caric.jpg" data-cap="„Да се надяваме, че тази игра скоро ще свърши“ – карикатура, 1789 г." style="left:170px;top:219px;width:340px;height:336px;transform:rotate(-4.7deg);--k:fade;--d:.3s"><img src="i/caric.jpg" style="object-position:50% 30%" alt="Карикатура"></div>
+  <img class="abs an beat" src="i/seal.webp" style="left:283px;top:174px;width:84px;--k:drop;--d:.7s" alt="">
+  <img class="abs an flt" src="i/scroll_r.webp" style="left:1150px;top:60px;width:230px;--k:right;--d:.2s" alt="">
+  <h2 class="abs fk an" data-ini style="left:620px;top:120px;width:530px;font-size:46px;--k:down;--d:.3s">Причините</h2>
+  <div class="abs sub an" style="left:622px;top:200px;width:520px;--k:fade;--d:.5s">Кризата на Стария режим</div>
+  <div class="abs tx an" style="left:622px;top:250px;width:520px;font-size:18.9px;--k:up;--d:.6s"><ul>
+    <li>Развитието на Франция е спъвано от <b>абсолютната власт</b> на краля и от <b>привилегиите</b> на духовенството и аристокрацията – Старият режим.</li>
+    <li><b>Третото съсловие</b> (около 98 % от населението) няма политически права. Селяните плащат данък на държавата, наем на господаря и десятък на Църквата.</li>
+    <li>Кризата е <b>финансова, социална и икономическа</b>.</li>
+    <li>Първите две съсловия отказват да се откажат от привилегиите си.</li></ul></div>
+  <button class="sp info2 an" data-pop="infog" style="left:622px;top:680px;--k:ink;--d:1.2s" title="Инфографика"></button>
+  <button class="sp plus an" data-pop="caric-q" style="left:500px;top:560px;--k:ink;--d:1.3s" title="Въпрос"></button>
+</section>
+
+<!-- 5 КАРИКАТУРАТА (hotspots) -->
+<section class="s">
+  <img class="abs an" src="i/frame_plus.webp" style="left:50px;top:30px;width:540px;--k:left" alt="">
+  <div class="photo an" style="left:102px;top:80px;width:410px;height:648px;--k:fade;--d:.3s"><img src="i/caric.jpg" alt="Карикатура: селянинът носи духовника и благородника"></div>
+  <button class="sp plus an" data-img="i/caric.jpg" data-cap="„Да се надяваме, че тази игра скоро ще свърши“ – карикатура, 1789 г." style="left:86px;top:62px;width:72px;height:66px;--k:ink;--d:.6s" title="Увеличи"></button>
+  <img class="abs an write" src="i/pen_top.webp" style="left:780px;top:0;width:630px;--k:down;--d:.2s" alt="">
+  <h2 class="abs fk an" data-ini style="left:640px;top:220px;width:700px;font-size:45px;--k:right;--d:.3s">Карикатурата отблизо</h2>
+  <div class="abs sub an" style="left:642px;top:300px;width:660px;--k:fade;--d:.5s">„Да се надяваме, че тази игра скоро ще свърши“, 1789 г.</div>
+  <div class="abs tx an" style="left:642px;top:385px;width:640px;--k:up;--d:.6s"><p>Разгледайте трите фигури и предметите около тях. <b>Какво символизира всеки детайл?</b></p><p>Натиснете червените петна върху картината.</p></div>
+  <button class="sp info2 an" data-pop="caric-q" style="left:642px;top:560px;--k:ink;--d:1s" title="Въпрос"></button>
+  <div id="hsC"></div>
+</section>
+
+<!-- 6 СИЙЕС (panel) -->
+<section class="s" data-panel>
+  <h2 class="abs fk an" data-ini style="left:130px;top:95px;width:1150px;font-size:43px;--k:down">Какво е третото съсловие?</h2>
+  <div class="abs sub an" style="left:132px;top:175px;--k:fade;--d:.3s">Документ: абат Сийес, януари 1789 г.</div>
+  <div class="abs tx doc an" style="left:132px;top:230px;width:1140px;font-size:20.7px;--k:up;--d:.5s"><p>„Нацията е съвкупност от лица, влезли в обединение, за да се подчиняват на един общ закон. Гражданите, отделени от другите граждани с граждански и политически привилегии, са чуждо тяло в народа… те не са част от нацията, а бреме, лежащо върху нея… Истинската нация е третото съсловие.</p><p><b>Какво е третото съсловие? ВСИЧКО. Какво е било досега в политическо отношение? НИЩО. Какво иска? Да БЪДЕ НЕЩО…</b></p><p>То представлява силен и здрав човек, на когото едната ръка е все още окована. Ако се премахне привилегированото съсловие, нацията няма да стане нещо по-малко, а нещо повече.“</p></div>
+  <button class="sp info2 an" data-pop="sieyes-q" style="left:132px;top:600px;--k:ink;--d:1s" title="Въпроси"></button>
+  <div class="abs an" style="left:290px;top:618px;font-weight:700;color:var(--red);font-size:22px;--k:fade;--d:1.1s">← въпроси към документа</div>
+  <button class="sp eye an" data-img="i/sansc.jpg" data-cap="Санкюлоти пеят „Марсилезата“" style="left:1190px;top:590px;--k:ink;--d:1.2s" title="Картина"></button>
+</section>
+
+<!-- 7 РАЗДЕЛ II -->
+<section class="s" data-sec="bastille" data-n="II" data-t="Първият етап на революцията" data-st="1789 – 1792"></section>
+
+<!-- 8 ГЕНЕРАЛНИТЕ ЩАТИ (figures) -->
+<section class="s">
+  <div id="figs"></div>
+  <h2 class="abs fk an" data-ini style="left:780px;top:150px;width:520px;font-size:50px;--k:right;--d:.3s">Генералните щати</h2>
+  <div class="abs sub an" style="left:782px;top:320px;width:500px;--k:fade;--d:.5s">5 май 1789 г., Версай</div>
+  <div class="abs tx an" style="left:782px;top:370px;width:500px;font-size:18.9px;--k:up;--d:.6s"><p>За да одобрят нови данъци, Луи XVI свиква Генералните щати – за първи път от 1614 г. Гласува се <b>по съсловия</b>.</p><p>На 17 юни депутатите от третото съсловие се обявяват за <b>Национално събрание</b>, а на 9 юли – за <b>Учредително събрание</b>.</p></div>
+  <button class="sp eye an" data-img="i/estates.jpg" data-cap="Откриването на Генералните щати във Версай, 5 май 1789 г." style="left:782px;top:600px;--k:ink;--d:1s" title="Картина"><span class="lb">Картината</span></button>
+  <button class="sp plus an" data-pop="estates-q" style="left:1000px;top:610px;--k:ink;--d:1.1s" title="Въпрос"><span class="lb">Въпрос</span></button>
+</section>
+
+<!-- 9 КЛЕТВАТА (hotspots torn) -->
+<section class="s">
+  <div class="abs an" style="left:0;top:0;width:1410px;height:797px;-webkit-mask:url(i/torn_mask.png) 0 0/100% 100%;mask:url(i/torn_mask.png) 0 0/100% 100%;--k:fade"><img src="i/oath.jpg" style="position:absolute;left:42px;top:-119px;width:1326px;height:908px" alt="Клетвата в залата за тенис"></div>
+  <img class="abs an" src="i/torn_edge.webp" style="left:0;top:0;width:1410px;--k:fade" alt="">
+  <div class="abs an" style="left:470px;top:58px;width:470px;height:120px;background:url(i/note.webp) center/100% 100%;text-align:center;padding-top:22px;--k:drop;--d:.3s"><div class="fk" style="font-size:27px">Клетвата в залата за тенис</div><div style="font-weight:700;color:var(--red);font-size:18px;margin-top:6px">20 юни 1789 г. · худ. Жак-Луи Давид</div></div>
+  <button class="sp inf an" data-pop="oath" style="left:1220px;top:70px;--k:ink;--d:.8s" title="Какво се случва"></button>
+  <button class="sp audio an" data-pop="oath-q" style="left:90px;top:70px;--k:ink;--d:.9s;background-image:url(i/spl_plus.webp);width:80px;height:72px" title="Задача"><span class="lb">Задача</span></button>
+  <div id="hsO"></div>
+</section>
+
+<!-- 10 БАСТИЛИЯТА (quote) -->
+<section class="s">
+  <img class="abs an" src="i/stain.webp" style="left:47px;top:466px;width:246px;--k:ink;--d:.6s" alt="">
+  <div class="abs an" style="left:1100px;top:563px;width:233px;--k:nibin;--d:.4s"><img class="write" src="i/nib2.webp" style="width:100%" alt=""></div>
+  <h2 class="abs fk an" style="left:0;right:0;top:150px;text-align:center;font-size:41px;color:var(--red);--k:down">14 юли 1789 г.</h2>
+  <img class="abs an" src="i/divider2.webp" style="left:533px;top:225px;width:330px;--k:unroll;--d:.3s" alt="">
+  <div class="abs an" style="left:150px;right:150px;top:285px;text-align:center;font-style:italic;font-size:52px;line-height:1.22;--k:up;--d:.5s">„Но това е бунт!“<br>„Не, Ваше Величество,<br>това е революция!“</div>
+  <div class="abs an" style="left:0;right:0;top:545px;text-align:center;font-size:21px;color:#6b4a3a;--k:fade;--d:.9s">Луи XVI и един от приближените му – след щурма на Бастилията</div>
+  <button class="sp info2 an" data-pop="bastille" style="left:560px;top:600px;--k:ink;--d:1.1s" title="Щурмът на Бастилията"></button>
+  <button class="sp plus an" data-pop="bastille-q" style="left:730px;top:608px;--k:ink;--d:1.2s" title="Въпрос"><span class="lb">Въпрос</span></button>
+</section>
+
+<!-- 11 ДЕКЛАРАЦИЯТА (panel) -->
+<section class="s" data-panel>
+  <h2 class="abs fk an" data-ini style="left:130px;top:92px;width:1150px;font-size:38px;--k:down">Декларация за правата на човека и гражданина</h2>
+  <div class="abs sub an" style="left:132px;top:165px;--k:fade;--d:.3s">Приета от Учредителното събрание на 26 август 1789 г.</div>
+  <div class="abs tx doc an" style="left:132px;top:215px;width:1140px;font-size:19.8px;--k:up;--d:.5s"><p>„<b>1.</b> Хората се раждат свободни и равноправни. Общественото различие може да се основава само на съображения за общата полза. <b>2.</b> Целта на всеки държавен съюз е осигуряването на естествените и неотнимаеми права на човека. Такива права са свободата, собствеността и съпротивата срещу потисничеството… <b>4.</b> Свободата е право да се върши всичко, което не вреди на другите… <b>6.</b> Законът е израз на общата воля. Всички граждани имат право да участват лично или чрез свои представители в създаването на законите… <b>11.</b> Свободното изразяване на мислите и мненията е едно от най-драгоценните права на човека… <b>17.</b> Тъй като собствеността е неприкосновено и свещено право, никой не може да бъде лишен от нея.“</p></div>
+  <button class="sp info2 an" data-pop="decl-q" style="left:132px;top:600px;--k:ink;--d:1s" title="Въпроси"></button>
+  <div class="abs an" style="left:290px;top:618px;font-weight:700;color:var(--red);font-size:22px;--k:fade;--d:1.1s">← въпроси към документа</div>
+  <button class="sp eye an" data-img="i/decl.jpg" data-cap="Декларацията – картина от епохата" style="left:1190px;top:590px;--k:ink;--d:1.2s" title="Картина"></button>
+</section>
+
+<!-- 12 НОВАТА ФРАНЦИЯ (synthesis) -->
+<section class="s">
+  <h2 class="abs fk an" data-ini style="left:0;right:0;top:45px;text-align:center;font-size:49px;--k:down">Новата Франция</h2>
+  <div class="abs an" style="left:0;right:0;top:130px;text-align:center;font-size:22px;font-style:italic;color:#6b4a3a;--k:fade;--d:.3s">1789 – 1791 · натиснете петната</div>
+  <img class="abs an" src="i/frameA.webp" style="left:60px;top:208px;width:401px;--k:left;--d:.2s" alt="">
+  <div class="photo an zoom" data-img="i/decl.jpg" data-cap="Декларацията за правата на човека и гражданина" style="left:95px;top:235px;width:335px;height:217px;--k:fade;--d:.4s"><img src="i/decl.jpg" style="object-position:50% 35%" alt=""></div>
+  <img class="abs an" src="i/frameB.webp" style="left:507px;top:440px;width:395px;--k:up;--d:.3s" alt="">
+  <div class="photo an zoom" data-img="i/marseil.jpg" data-cap="„Марсилезата“ – скулптура на Франсоа Рюд, Триумфалната арка, Париж" style="left:533px;top:475px;width:337px;height:220px;--k:fade;--d:.5s"><img src="i/marseil.jpg" style="object-position:50% 25%" alt=""></div>
+  <img class="abs an" src="i/frameC.webp" style="left:950px;top:205px;width:400px;--k:right;--d:.4s" alt="">
+  <div class="photo an zoom" data-img="i/sansc.jpg" data-cap="Санкюлоти пеят „Марсилезата“" style="left:977px;top:235px;width:336px;height:217px;--k:fade;--d:.6s"><img src="i/sansc.jpg" style="object-position:50% 40%" alt=""></div>
+  <button class="sp plus an" data-pop="decrees" style="left:393px;top:420px;--k:ink;--d:.9s" title="Декретите"><span class="lb" style="left:auto;right:100%;top:110%;padding:0">Декретите</span></button>
+  <button class="sp plus an" data-pop="slogan" style="left:835px;top:423px;--k:ink;--d:1s" title="Лозунгът"><span class="lb">Лозунгът</span></button>
+  <button class="sp plus an" data-pop="const91" style="left:1275px;top:420px;--k:ink;--d:1.1s" title="Конституцията от 1791 г."><span class="lb" style="left:auto;right:30%;top:115%;padding:0">Конституцията</span></button>
+  <div class="abs tx an" style="left:60px;top:520px;width:420px;font-size:18.9px;--k:up;--d:.8s"><p>С декрети са премахнати съсловията, привилегиите, титлите и феодалните задължения. Всички стават <b>граждани</b>, а не поданици.</p></div>
+  <div class="abs tx an" style="left:930px;top:520px;width:420px;font-size:18.9px;--k:up;--d:.9s"><p>През септември 1791 г. е приета <b>първата конституция</b> – конституционна монархия.</p></div>
+</section>
+
+<!-- 13 РАЗДЕЛ III -->
+<section class="s" data-sec="tuileries" data-n="III" data-t="Радикалната революция" data-st="1792 – 1794"></section>
+
+<!-- 14 СВАЛЯНЕТО НА МОНАРХИЯТА -->
+<section class="s">
+  <img class="abs an" src="i/frame_plus.webp" style="left:50px;top:30px;width:540px;--k:left" alt="">
+  <div class="photo an zoom" data-img="i/tuileries.jpg" data-cap="Щурмът на двореца Тюйлери, 10 август 1792 г." style="left:102px;top:80px;width:410px;height:648px;--k:fade;--d:.3s"><img src="i/tuileries.jpg" style="object-position:45% 50%" alt="Щурмът на Тюйлери"></div>
+  <button class="sp plus an" data-pop="louis" style="left:86px;top:62px;width:72px;height:66px;--k:ink;--d:.6s" title="Гилотинирането на Луи XVI"></button>
+  <img class="abs an write" src="i/pen_top.webp" style="left:780px;top:0;width:630px;--k:down;--d:.2s" alt="">
+  <h2 class="abs fk an" data-ini style="left:640px;top:200px;width:700px;font-size:42px;--k:right;--d:.3s">Свалянето на монархията</h2>
+  <div class="abs sub an" style="left:642px;top:275px;width:660px;--k:fade;--d:.5s">1792 – 1793 г.</div>
+  <div class="abs tx an" style="left:642px;top:325px;width:660px;font-size:19.8px;--k:up;--d:.6s"><ul>
+    <li>Луи XVI влиза в <b>заговор</b> с аристократите емигранти и чуждите монарси. През април 1792 г. Франция обявява война на Австрия.</li>
+    <li>На 10 август 1792 г. тълпата напада двореца <b>Тюйлери</b> и задържа кралското семейство.</li>
+    <li>Конвентът премахва монархията и през септември 1792 г. обявява Франция за <b>република</b>.</li>
+    <li>След съдебен процес Луи XVI е екзекутиран на <b>21 януари 1793 г.</b></li></ul></div>
+  <button class="sp info2 an" data-pop="louis" style="left:642px;top:650px;--k:ink;--d:1s" title="Гилотинирането на Луи XVI"></button>
+  <button class="sp plus an" data-pop="louis-trust" style="left:810px;top:658px;--k:ink;--d:1.1s" title="Въпрос"><span class="lb">Въпрос</span></button>
+</section>
+
+<!-- 15 ЯКОБИНЦИТЕ (summary) -->
+<section class="s">
+  <img class="abs an" src="i/frame_seal.webp" style="left:60px;top:136px;width:525px;--k:left" alt="">
+  <div class="photo an zoom" data-img="i/robesp.jpg" data-cap="Максимилиан дьо Робеспиер (1758 – 1794)" style="left:170px;top:219px;width:340px;height:336px;transform:rotate(-4.7deg);--k:fade;--d:.3s"><img src="i/robesp.jpg" style="object-position:50% 22%" alt="Робеспиер"></div>
+  <img class="abs an beat" src="i/seal.webp" style="left:283px;top:174px;width:84px;--k:drop;--d:.7s" alt="">
+  <img class="abs an flt" src="i/scroll_r.webp" style="left:1150px;top:60px;width:230px;--k:right;--d:.2s" alt="">
+  <h2 class="abs fk an" data-ini style="left:620px;top:110px;width:530px;font-size:41px;--k:down;--d:.3s">Якобинската диктатура</h2>
+  <div class="abs sub an" style="left:622px;top:250px;width:520px;--k:fade;--d:.5s">1793 – 1794 г.</div>
+  <div class="abs tx an" style="left:622px;top:295px;width:520px;font-size:18.4px;--k:up;--d:.6s"><ul>
+    <li>През 1793 г. срещу Франция е <b>първата коалиция</b>; избухват бунтове.</li>
+    <li>След въстанието в Париж (31 май – 2 юни 1793 г.) властта поемат <b>якобинците</b>. Техен водач е <b>Максимилиан дьо Робеспиер</b>.</li>
+    <li>Основно оръжие става <b>терорът</b> – Революционният трибунал и Комитетът за обществено спасение.</li>
+    <li>Якобинците създават почти милионна армия и до края на 1793 г. прогонват чуждите войски.</li></ul></div>
+  <button class="sp audio an" data-audio style="left:110px;top:655px;--k:ink;--d:1s" title="Аудио: Как кървавият терор доведе Наполеон на власт"><span class="lb">Аудио: терорът</span></button>
+  <button class="sp plus an" data-pop="robesp" style="left:500px;top:560px;--k:ink;--d:1.2s" title="Кой е Робеспиер?"></button>
+  <button class="sp info2 an" data-pop="robesp" style="left:622px;top:675px;--k:ink;--d:1.3s" title="Кой е Робеспиер?"></button>
+</section>
+
+<!-- 16 ТЕРОРЪТ (panel) -->
+<section class="s" data-panel>
+  <h2 class="abs fk an" data-ini style="left:130px;top:95px;width:1150px;font-size:46px;--k:down">Терорът</h2>
+  <div class="abs sub an" style="left:132px;top:180px;--k:fade;--d:.3s">Документ: декрет за нови мерки срещу враговете на революцията, 3 март 1794 г.</div>
+  <div class="abs tx doc an" style="left:132px;top:250px;width:1140px;font-size:22.5px;--k:up;--d:.5s"><p>„Обявяват се за изменници на отечеството и се наказват като такива всички, които са уличени, че… са съдействали за… сваляне на властта… които попречат на доставянето на храни в Париж или са давали убежище на емигранти… и внасяли оръжие в Париж с намерение да унищожат властта на народа… За бърз съд над враговете на Републиката се създават шест народни комисии. На комитетите за обществена безопасност и обществено спасение се възлага да ги организират.“</p></div>
+  <button class="sp info2 an" data-pop="terror-q" style="left:132px;top:600px;--k:ink;--d:1s" title="Въпроси"></button>
+  <div class="abs an" style="left:290px;top:618px;font-weight:700;color:var(--red);font-size:22px;--k:fade;--d:1.1s">← въпроси към документа</div>
+  <button class="sp eye an" data-img="i/robesp_exec.jpg" data-cap="Екзекуцията на Робеспиер, 28 юли 1794 г." style="left:1190px;top:590px;--k:ink;--d:1.2s" title="Картина"></button>
+</section>
+
+<!-- 17 ДВА ВЪЗГЛЕДА (table) -->
+<section class="s">
+  <img class="abs an flt" src="i/scroll_r.webp" style="left:1150px;top:60px;width:230px;--k:right" alt="">
+  <h2 class="abs fk an" data-ini style="left:70px;top:170px;width:370px;font-size:45px;--k:left;--d:.2s">Свобода, равенство и собственост</h2>
+  <div class="abs tx an" style="left:72px;top:420px;width:360px;font-size:18.0px;--k:up;--d:.5s"><p>Два възгледа: якобинецът <b>Робеспиер</b> (реч пред Конвента, 24 април 1793 г.) и умереният монархист <b>Боаси д’Англа</b> (реч от 23 юни 1795 г.).</p><p>Натиснете петната в таблицата.</p></div>
+  <div class="abs an" style="left:462px;top:150px;width:675px;--k:zoom;--d:.4s">
+    <table class="t"><tr><th></th><th>Робеспиер</th><th>Боаси д’Англа</th></tr>
+    <tr><td class="h">Свобода и равенство</td><td class="c">„първо и най-свещено право на човека“, с граници в правата на другите</td><td class="c">„Гражданско равенство – това е всичко, което един разумен човек може да изисква.“</td></tr>
+    <tr><td class="h">Собствеността</td><td class="c">трябва да има граници, както свободата</td><td class="c">„Вие трябва да гарантирате собствеността на богатия.“</td></tr>
+    <tr><td class="h">Богатите и властта</td><td class="c">„не… за хората изобщо, а само за богатите, за спекулантите и за тираните“</td><td class="c">за собствениците – „да бъдем управлявани от най-добрите“</td></tr>
+    <tr><td class="h">Хората без собственост</td><td class="c">граници на собствеността в полза на бедните</td><td class="c">без неограничени политически права – иначе ще ни „тласнат към крайности“</td></tr>
+    </table>
+  </div>
+  <button class="sp info2 an" data-pop="views-doc" style="left:470px;top:640px;--k:ink;--d:1s" title="Документите"></button>
+  <button class="sp plus an" data-pop="views-q" style="left:640px;top:648px;--k:ink;--d:1.1s" title="Въпроси"><span class="lb">Въпроси</span></button>
+</section>
+
+<!-- 18 РАЗДЕЛ IV -->
+<section class="s" data-sec="thermidor" data-n="IV" data-t="Термидор и Директорията" data-st="1794 – 1799"></section>
+
+<!-- 19 ТЕРМИДОР -->
+<section class="s">
+  <img class="abs an" src="i/frame_plus.webp" style="left:50px;top:30px;width:540px;--k:left" alt="">
+  <div class="photo an zoom" data-img="i/thermidor.jpg" data-cap="Нощта на 9 термидор пред Парижкото кметство – гравюра" style="left:102px;top:80px;width:410px;height:648px;--k:fade;--d:.3s"><img src="i/thermidor.jpg" style="object-position:55% 50%" alt="9 термидор"></div>
+  <button class="sp plus an" data-img="i/thermidor.jpg" data-cap="Нощта на 9 термидор пред Парижкото кметство – гравюра" style="left:86px;top:62px;width:72px;height:66px;--k:ink;--d:.6s" title="Увеличи"></button>
+  <img class="abs an write" src="i/pen_top.webp" style="left:780px;top:0;width:630px;--k:down;--d:.2s" alt="">
+  <h2 class="abs fk an" data-ini style="left:640px;top:200px;width:700px;font-size:42px;--k:right;--d:.3s">Термидор и Директорията</h2>
+  <div class="abs sub an" style="left:642px;top:275px;width:660px;--k:fade;--d:.5s">1794 – 1799 г.</div>
+  <div class="abs tx an" style="left:642px;top:322px;width:660px;font-size:18.9px;--k:up;--d:.6s"><ul>
+    <li>През пролетта и лятото на 1794 г. терорът достига своя връх – за няколко месеца са убити <b>40 хил. души</b>.</li>
+    <li>На <b>9 термидор</b> (27 юли 1794 г.) якобинците са свалени. Робеспиер е екзекутиран без съд.</li>
+    <li>На власт идва забогатялата буржоазия. През 1795 г. е приета нова конституция; властта поема петчленна <b>Директория</b>.</li>
+    <li>Революцията отново е в криза. Хората искат <b>„силна ръка“</b>, за да спре анархията.</li></ul></div>
+  <button class="sp info2 an" data-pop="napoleon" style="left:642px;top:660px;--k:ink;--d:1s" title="Въпрос"></button>
+  <div class="abs an" style="left:800px;top:678px;font-weight:700;color:var(--red);font-size:22px;--k:fade;--d:1.1s">← Кой ще се възползва?</div>
+</section>
+
+<!-- 20 ХРОНОЛОГИЯ 1 -->
+<section class="s" data-tl="0"></section>
+<!-- 21 ХРОНОЛОГИЯ 2 -->
+<section class="s" data-tl="1"></section>
+
+<!-- 22 КОМИКС -->
+<section class="s" data-car="comic" data-vt="Комикс" data-cap="Как клетвата в залата за тенис срути абсолютизма"></section>
+
+<!-- 24 ПОНЯТИЯ -->
+<section class="s">
+  <h2 class="abs fk an" data-ini style="left:0;right:0;top:55px;text-align:center;font-size:53px;--k:down">Понятия</h2>
+  <img class="abs an" src="i/divider.webp" style="left:541px;top:150px;width:331px;--k:unroll;--d:.3s" alt="">
+  <div class="abs an" style="left:0;right:0;top:172px;text-align:center;font-size:20px;font-style:italic;color:#6b4a3a;--k:fade;--d:.4s">Натиснете свитъка, за да видите обяснението.</div>
+  <div id="terms"></div>
+</section>
+
+<!-- 25 НАЙ-ВАЖНОТО -->
+<section class="s" data-panel>
+  <h2 class="abs fk an" data-ini style="left:130px;top:95px;width:1150px;font-size:45px;--k:down">Най-важното накратко</h2>
+  <div class="abs tx an" style="left:132px;top:200px;width:1000px;font-size:21.6px;--k:up;--d:.4s"><ul>
+    <li>Кризата на Стария режим е <b>финансова, социална и икономическа</b>.</li>
+    <li>През 1789 г. третото съсловие създава <b>Национално събрание</b>; на 14 юли пада Бастилията.</li>
+    <li><b>Декларацията за правата на човека и гражданина</b> (26 август 1789 г.) провъзгласява свобода, равенство и собственост.</li>
+    <li>1791 г. – конституционна монархия; 1792 г. – <b>република</b>; 1793 г. – екзекуция на краля.</li>
+    <li>Якобинците установяват <b>диктатура и терор</b>; на 9 термидор 1794 г. са свалени.</li>
+    <li>Директорията (1795 – 1799) не успява да успокои страната – идва времето на <b>Наполеон</b>.</li></ul></div>
+  <button class="sp eye an" data-img="i/marseil.jpg" data-cap="„Марсилезата“, Ф. Рюд" style="left:1190px;top:590px;--k:ink;--d:1s" title="Картина"></button>
+</section>
+
+<!-- 26 КРАЙ -->
+<section class="s">
+  <div class="abs an" style="left:0;top:40px;width:368px;--k:quillin"><img class="sway" src="i/quill.webp" style="width:100%" alt=""></div>
+  <div class="abs an" style="left:880px;top:410px;width:530px;--k:nibin;--d:.3s"><img class="write" src="i/nib.webp" style="width:100%" alt=""></div>
+  <h2 class="abs fk an" data-ini style="left:260px;right:260px;top:200px;text-align:center;font-size:67px;--k:zoom;--d:.4s">Свобода, равенство, братство</h2>
+  <img class="abs an" src="i/divider.webp" style="left:541px;top:440px;width:331px;--k:unroll;--d:.8s" alt="">
+  <div class="abs tx an" style="left:330px;right:330px;top:470px;text-align:center;font-size:25.2px;--k:up;--d:1s">Лозунгът на Френската революция</div>
+  <button class="abs an bn" data-go="1" style="left:566px;top:540px;--k:pop;--d:1.2s">↩ към плана</button>
+</section>
+
+<div id="nav">
+  <button class="nb" id="pv" title="Назад">←</button>
+  <button class="nb" id="nx" title="Напред">→</button>
+  <button class="nb" id="hm" title="Към плана">☰ План</button>
+  <div id="cnt"></div>
+</div>
+<div id="ov"><div id="pb"><button id="px" title="Затвори"></button><div id="ph"></div><div id="pc"></div></div></div>
+<div id="lb"><img alt=""><div></div></div>
+<audio id="aud" src="i/terror.mp3" preload="none"></audio>
+</div>
+
+<script>
+{
+const $=(q,e=document)=>e.querySelector(q), $$=(q,e=document)=>[...e.querySelectorAll(q)];
+const stage=$('#stage');
+function fit(){const s=Math.min(innerWidth/1410,innerHeight/797);stage.style.transform=`translate(-50%,-50%) scale(${s})`}
+addEventListener('resize',fit);fit();
+
+/* red initial */
+$$('[data-ini]').forEach(e=>{const t=e.textContent.trim();e.innerHTML=`<span class="ini">${t[0]}</span>${t.slice(1)}`});
+
+/* panel slides */
+$$('[data-panel]').forEach(s=>s.insertAdjacentHTML('afterbegin',`<div class="abs an" style="left:63px;top:65px;width:1284px;height:668px;background:rgba(255,246,236,.55);box-shadow:0 0 0 1px rgba(120,80,50,.15),0 6px 30px rgba(120,70,30,.15);--k:fade"></div><div class="abs an" style="left:1100px;top:563px;width:233px;--k:nibin;--d:.6s"><img class="write" src="i/nib2.webp" style="width:100%" alt=""></div>`));
+
+/* section slides */
+$$('[data-sec]').forEach(s=>{
+  s.innerHTML=`<div class="abs an" style="left:0;top:0;width:1410px;height:797px;-webkit-mask:url(i/torn_mask.png) 0 0/100% 100%;mask:url(i/torn_mask.png) 0 0/100% 100%;--k:fade"><img src="i/${s.dataset.sec}.jpg" style="position:absolute;left:42px;top:36px;width:1326px;height:726px;object-fit:cover;filter:sepia(.35) saturate(.85)" alt=""></div>
+  <img class="abs an" src="i/torn_edge.webp" style="left:0;top:0;width:1410px;--k:fade" alt="">
+  <div class="abs an" style="left:387px;top:191px;width:639px;height:462px;--k:drop;--d:.4s"><img src="i/note.webp" style="width:100%" alt="">
+   <div class="abs" style="left:60px;right:40px;top:60px;text-align:center"><div style="font-weight:700;color:var(--red);font-size:30px;letter-spacing:2px">${s.dataset.n}</div>
+   <h2 class="fk" data-ini2 style="font-size:60px;margin-top:6px">${s.dataset.t}</h2>
+   <div style="font-size:30px;margin-top:18px">${s.dataset.st}</div></div></div>`;
+  const h=s.querySelector('[data-ini2]');const t=h.textContent;h.innerHTML=`<span class="ini">${t[0]}</span>${t.slice(1)}`;
+});
+
+/* index */
+const IDX0=0;const IDX=[['Причините',4],['Карикатурата',5],['Какво е третото съсловие?',6],['Генералните щати',8],['Клетвата в залата за тенис',9],['Бастилията',10],['Декларацията',11],['Новата Франция',12],['Свалянето на монархията',14],['Якобинската диктатура',15],['Терорът',16],['Свобода и собственост',17],['Термидор и Директорията',19],['Хронология',20],['Комикс и понятия',22]];
+$('#idx').innerHTML=IDX.map((x,k)=>{const c=k%3,r=Math.floor(k/3);return `<button class="bn an" data-go="${x[1]-1}" style="left:${330+c*375-140}px;top:${215+r*100}px;--k:unroll;--d:${.2+k*.05}s"><small>${k+1}.</small>${x[0]}</button>`}).join('');
+
+/* figures */
+const FG=[['98 %','от населението – третото съсловие','f98',225,200,0],['1 от 3','гласа за третото съсловие','f13',552,200,1],['23 млн.','души в третото съсловие','f23',225,480,1],['1614','последно свикване на щатите','f1614',552,480,0]];
+$('#figs').innerHTML=FG.map((f,k)=>`<div class="abs an" style="left:${f[3]-150}px;top:${f[4]-110}px;width:300px;text-align:center;--k:zoom;--d:${.2+k*.15}s">
+ <div class="fk" style="font-size:55px;${f[5]?'color:var(--red)':''}">${f[0]}</div>
+ <img src="i/divider.webp" style="width:170px;margin:4px auto 6px" alt="">
+ <div style="font-size:21px;line-height:1.15">${f[1]}</div></div>
+ <button class="sp plus an" data-pop="${f[2]}" style="left:${f[3]-32}px;top:${f[4]+92}px;--k:ink;--d:${.6+k*.15}s"></button>`).join('');
+
+/* hotspots */
+function hs(id,arr){$(id).innerHTML=arr.map((h,k)=>`<button class="sp plus an" data-pop="${h[2]}" style="left:${h[0]-30}px;top:${h[1]-28}px;--k:ink;--d:${.8+k*.12}s" title="${h[3]}"></button>`).join('')}
+hs('#hsC',[[177,352,'c-peasant','Селянинът'],[281,223,'c-clergy','Духовникът'],[386,223,'c-noble','Благородникът'],[476,612,'c-hares','Зайците и птиците']]);
+hs('#hsO',[[775,425,'o1','Байи'],[841,570,'o2','Абат Сийес'],[600,610,'o3','Духовници'],[760,615,'o3','Духовници'],[1000,560,'o5','Робеспиер'],[1180,630,'o6','Мирабо']]);
+$('#hsO').insertAdjacentHTML('beforeend',`<button class="sp eye an" data-img="i/oath.jpg" data-cap="Клетвата в залата за тенис, 20 юни 1789 г. – худ. Жак-Луи Давид" style="left:1275px;top:672px;--k:ink;--d:1.6s" title="Увеличи"></button>`);
+
+/* timeline */
+const TLD=[
+ [['Свикване на Генералните щати','5 май 1789 г.','estates'],['Клетвата в залата за тенис','20 юни 1789 г.','oath'],['Щурмът на Бастилията','14 юли 1789 г.','bastille'],['Декларацията за правата на човека и гражданина','26 август 1789 г.','decl']],
+ [['Първата конституция','септември 1791 г.','marseil'],['Обявяване на републиката','септември 1792 г.','tuileries'],['Екзекуцията на Луи XVI','21 януари 1793 г.','louis_exec'],['Термидорианският преврат','27 юли 1794 г.','thermidor']]];
+const PH=[[312,383,190,190],[585,315,188,188],[864,383,190,190],[1143,315,188,188]];
+const SPL=[[511,579],[788,315],[1050,579],[1346,315]];
+$$('[data-tl]').forEach(s=>{const p=+s.dataset.tl,ev=TLD[p];
+ s.innerHTML=`<h2 class="abs fk an" style="left:75px;top:40px;width:900px;font-size:49px;--k:left"><span class="ini">Х</span>ронология <span>${p?'II':'I'}</span></h2>
+ <div class="abs an" style="left:78px;top:122px;font-size:20px;font-style:italic;color:#6b4a3a;--k:fade;--d:.3s">Натиснете петното, за да проверите датата.</div>
+ <img class="abs an" src="i/band.webp" style="left:131px;top:270px;width:1279px;--k:unroll;--d:.2s" alt="">`+
+ ev.map((e,k)=>{const ph=PH[k],sp=SPL[k],n=p*4+k+1,below=k%2==0;
+  return `<div class="photo an zoom" data-img="i/${e[2]}.jpg" data-cap="${e[0]}" style="left:${ph[0]}px;top:${ph[1]}px;width:${ph[2]}px;height:${ph[3]}px;--k:fade;--d:${.5+k*.15}s"><img src="i/${e[2]}.jpg" alt=""></div>
+  <button class="sp ghost an" data-date="${k}" style="left:${sp[0]-33}px;top:${sp[1]-33}px;--k:fade;--d:.6s" title="Дата"></button>
+  <div class="abs an" style="left:${ph[0]+ph[2]/2-150}px;top:${below?640:150}px;width:300px;text-align:center;--k:${below?'up':'down'};--d:${.7+k*.15}s">
+   <div class="fk red" style="font-size:31px;color:var(--red)">${n}.</div>
+   <div style="font-size:21px;line-height:1.15;font-weight:700">${e[0]}</div>
+   <div class="dt" style="font-size:21px;color:var(--red);font-style:italic;min-height:26px;opacity:0;transition:opacity .4s">${e[1]}</div></div>`}).join('');
+});
+
+/* carousel */
+const CAR={comic:{n:5,f:k=>`i/comic-${k+1}.jpg`}};
+$$('[data-car]').forEach(s=>{const c=CAR[s.dataset.car];
+ s.innerHTML=`<img class="abs an" src="i/scroll_seal.webp" style="left:0;top:41px;width:300px;--k:left" alt="">
+ <div class="vt fk an" style="left:292px;top:560px;font-size:64px;--k:fade;--d:.3s"><span class="ini">${s.dataset.vt[0]}</span>${s.dataset.vt.slice(1)}</div>
+ <div class="car an" style="--k:zoom;--d:.3s">${Array.from({length:c.n},(_,k)=>`<div class="it zoom" data-img="${c.f(k)}" data-cap="${s.dataset.cap} – ${k+1}/${c.n}"><img loading="lazy" src="${c.f(k)}" alt=""></div>`).join('')}
+ <button class="cb" data-cv="-1" style="left:-23px">‹</button><button class="cb" data-cv="1" style="left:787px">›</button>
+ <div class="dots">${Array.from({length:c.n},(_,k)=>`<i data-ci="${k}"></i>`).join('')}</div></div>
+ <div class="abs an" style="left:400px;top:665px;width:870px;text-align:center;font-weight:700;font-size:26px;--k:up;--d:.6s">${s.dataset.cap}</div>
+ <button class="sp plus an" data-pop="car-${s.dataset.car}" style="left:1300px;top:120px;--k:ink;--d:.9s" title="Какво да направите"></button>`;
+ s._i=0; carShow(s);
+});
+function carShow(s){const its=$$('.it',s),n=its.length,i=s._i;
+ its.forEach((e,k)=>{let d=k-i;if(d>n/2)d-=n;if(d<-n/2)d+=n;
+  const vis=Math.abs(d)<=1;e.style.transform=`translateX(${d*120}px) scale(${d?0.78:1})`;e.style.zIndex=d?1:3;e.style.opacity=vis?(d?.75:1):0;e.style.filter=d?'brightness(.75)':'none';e.style.pointerEvents=d?'none':'auto'});
+ $$('.dots i',s).forEach((e,k)=>e.classList.toggle('on',k==i));}
+
+/* terms */
+const TM=[['Стар режим','всичко във Франция до 1789 г.: абсолютизъм, съсловия, привилегии'],['ценз','изискване (образование, имот) за упражняване на дадено право'],['санкюлоти','революционно настроените бедни парижани'],['радикален','краен; който стига до крайности'],['якобинци','радикалните революционери на Робеспиер'],['терор','масово насилие, за да се сплашат противниците'],['термидор','11-ият месец от революционния календар'],['анархия','безредие, хаос, безвластие']];
+$('#terms').innerHTML=TM.map((t,k)=>{const c=k%2,r=Math.floor(k/2);return `<button class="bn an" data-term="${k}" style="left:${170+c*560}px;top:${225+r*118}px;width:510px;height:96px;font-size:26px;--k:unroll;--d:${.3+k*.06}s">${t[0]}</button>`}).join('');
+
+/* navigation */
+const S=$$('.s');let cur=0;
+function go(i){i=Math.max(0,Math.min(S.length-1,i));S[cur].classList.remove('on');cur=i;const s=S[cur];void s.offsetWidth;s.classList.add('on');
+ $('#cnt').textContent=(cur+1)+' / '+S.length;$('#pv').style.visibility=cur?'visible':'hidden';$('#nx').style.visibility=cur<S.length-1?'visible':'hidden';$('#hm').style.visibility=cur==1?'hidden':'visible';
+ closePop();try{history.replaceState(null,'','#'+(cur+1))}catch(e){}}
+$('#nx').onclick=()=>go(cur+1);$('#pv').onclick=()=>go(cur-1);$('#hm').onclick=()=>go(1);
+addEventListener('keydown',e=>{if(e.key==='Escape'){closePop();closeLb();return}
+ if($('#ov').classList.contains('on')||$('#lb').classList.contains('on'))return;
+ if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' ')go(cur+1);if(e.key==='ArrowLeft'||e.key==='PageUp')go(cur-1)});
+let tx0=null;stage.addEventListener('touchstart',e=>tx0=e.touches[0].clientX,{passive:true});
+stage.addEventListener('touchend',e=>{if(tx0==null)return;const d=e.changedTouches[0].clientX-tx0;if(Math.abs(d)>70&&!$('#ov').classList.contains('on')&&!e.target.closest('.car'))go(cur+(d<0?1:-1));tx0=null});
+
+/* popups */
+const R=(q,a,l='Проверете отговора')=>`<div class="q">${q}<br><button class="rv">${l}</button><div class="ans">${a}</div></div>`;
+const P={
+infog:['Трите съсловия във Франция преди 1789 г.',`<img class="zoom" data-img="i/infographic.jpg" data-cap="Трите съсловия във Франция преди 1789 г." src="i/infographic.jpg" style="width:100%;border:6px solid #fffaf2">`,1],
+'caric-q':['Анализирайте карикатурата',R('Кого носи селянинът на гърба си? Какво иска да каже авторът?','Духовника и благородника – третото съсловие издържа привилегированите.')],
+'c-peasant':['Селянинът','<p>Стар, превит, опрян на мотика – той плаща всички данъци и издържа другите две съсловия.</p>'],
+'c-clergy':['Духовникът','<p>С кръст на гърдите и документ „десятък“ – Църквата живее от труда на селяните.</p>'],
+'c-noble':['Благородникът','<p>С шпага, пера и орден – аристокрацията също не плаща данъци.</p>'],
+'c-hares':['Зайците и птиците','<p>Ядат зелката и зърното – селянинът няма право да ловува; дивечът е на господаря.</p>'],
+'sieyes-q':['Анализирайте документа',R('1. Как авторът определя нацията?','Съвкупност от лица, обединени, за да се подчиняват на един общ закон.')+R('2. Как нарича привилегированите съсловия? Защо?','„Чуждо тяло“ и „бреме“ – отделени са от другите с привилегии.')+R('3. Какви аргументи изтъква авторът, за да обоснове равенство за третото съсловие?','Третото съсловие е „всичко“ – истинската нация; без привилегированите нацията става по-силна.')+R('4. В какво това представлява скъсване с установения ред?','Отрича делението на съсловия и привилегиите – суверен е нацията, а не кралят.')],
+f98:['98 %','<p>Третото съсловие е около <b>98 %</b> от населението, но <b>няма политически права</b>. Най-тежко е положението на селяните – плащат данък на държавата, наем на господаря и десятък на Църквата.</p>'],
+f13:['1 глас от 3','<p>В Генералните щати се гласува <b>по съсловия</b>: привилегированите имат <b>два гласа</b>, а третото съсловие – <b>само един</b>.</p>'],
+f23:['23 милиона','<p>Третото съсловие наброява <b>23 млн. души</b> – и има само един глас.</p>'],
+f1614:['1614 г.','<p>Луи XVI свиква Генералните щати на 5 май 1789 г. – <b>за първи път от 1614 г.</b>, за да одобрят нови данъци.</p>'],
+'estates-q':['Предположете',R('Защо гласуването по съсловия е несправедливо?','98 % от населението има само един глас от три.')+R('Как отговаря третото съсловие?','На 17 юни 1789 г. депутатите му се обявяват за Национално събрание, а на 20 юни в залата за тенис се заклеват да не се разотидат, докато не приемат конституция.')],
+oath:['Клетвата в залата за тенис',`<div class="row"><div><p>На <b>20 юни 1789 г.</b> в залата за тенис във Версай депутатите от третото съсловие се заклеват <b>да не се разотидат, докато не приемат конституция</b>.</p><p>На 9 юли събранието се обявява за <b>Учредително събрание</b>.</p></div><img class="zoom" data-img="i/oath.jpg" src="i/oath.jpg"></div><div class="cap">Худ. Жак-Луи Давид</div>`],
+'oath-q':['Задача',R('Идентифицирайте персонажите. Кой какво прави?','Натиснете червените петна върху картината – всяко показва кой е човекът и какво прави.','Насоки')],
+o1:['1. Байи','<p>Председателят на събранието чете клетвата, вдигнал дясната си ръка – в центъра на картината.</p>'],
+o2:['2. Абат Сийес','<p>Автор на „Какво е третото съсловие?“ – седи пред масата.</p>'],
+o3:['3. и 4. Духовници','<p>Католически монах и протестантски пастор се прегръщат – символ на единството на нацията.</p>'],
+o5:['5. Робеспиер','<p>Бъдещият водач на якобинците, с ръце на гърдите си.</p>'],
+o6:['6. Мирабо','<p>Един от най-известните оратори на третото съсловие.</p>'],
+bastille:['Щурмът на Бастилията',`<div class="row"><div><p>Парижани се страхуват, че кралят ще разгони събранието с войски.</p><p>На <b>14 юли 1789 г.</b> тълпа санкюлоти щурмува <b>Бастилията</b> – крепост и затвор, символ на кралския произвол.</p><p>Днес 14 юли е национален празник на Франция.</p></div><img class="zoom" data-img="i/bastille.jpg" src="i/bastille.jpg"></div><div class="cap">Превземането на Бастилията, 14 юли 1789 г.</div>`],
+'bastille-q':['Въпрос',R('Защо превземането на Бастилията е символ?','Бастилията е символ на произвола на краля – падането ѝ показва края на абсолютизма.')],
+'decl-q':['Анализирайте документа',R('1. Кои са естествените права на човека според Декларацията?','Свобода, собственост, сигурност и съпротива срещу потисничеството.')+R('2. Как Декларацията определя свободата и закона?','Свобода – да вършиш всичко, което не вреди на другите; законът е израз на общата воля.')+R('3. Открийте влиянието на Просвещението и на Американската революция.','Естествените права (Лок), общата воля (Русо), равенство – като Декларацията за независимост.')],
+decrees:['Декретите','<p>С декрети са премахнати <b>съсловията, привилегиите, титлите и феодалните задължения</b>. Всички стават граждани, а не поданици.</p><p>Имуществото на Църквата става държавно, а духовниците – държавни служители.</p>'],
+slogan:['Лозунгът',`<div class="row"><div><p>Лозунгът на революцията: <b>„Свобода, равенство, братство“</b>.</p></div><img class="zoom" data-img="i/marseil.jpg" src="i/marseil.jpg" style="max-width:300px"></div><div class="cap">„Марсилезата“ – скулптура на Франсоа Рюд, Триумфалната арка, Париж</div>`],
+const91:['Конституцията от 1791 г.','<p>През септември 1791 г. е приета първата конституция – <b>конституционна монархия</b>: законодателна власт – Законодателно събрание; изпълнителна – кралят; независим съд.</p><p>Гласуват само мъже, които плащат данък върху имота – <b>имуществен ценз</b>.</p><p>В парламента се оформят <b>леви</b> (за промените) и <b>десни</b> (за умереността).</p>'+R('Равни ли са всички граждани според Конституцията от 1791 г.? Защо?','Не напълно – гласуват само мъже с имот (ценз).')],
+louis:['Гилотинирането на Луи XVI',`<div class="row"><div>${R('Кой друг владетел преди Луи XVI е съден и екзекутиран от своите поданици?','Чарлз I Стюарт в Англия (1649 г.).')+R('Какъв удар нанася екзекуцията на идеята за властта на краля?','Смъртоносен удар върху идеята за божественото право на кралската власт.')+R('Как реагира монархическа Европа?','С възмущение – създава се коалиция срещу Франция.')}</div><img class="zoom" data-img="i/louis_exec.jpg" src="i/louis_exec.jpg" style="max-width:380px"></div><div class="cap">Екзекуцията на Луи XVI, 21 януари 1793 г. – гравюра от епохата</div>`],
+'louis-trust':['Въпрос',R('Защо кралят губи доверието на народа?','Влиза в заговор с емигрантите и чуждите монарси срещу революцията.')],
+robesp:['Кой е Робеспиер?',`<div class="row"><div>${R('Кой е Робеспиер?','Адвокат, водач на якобинците; въвежда терора; гилотиниран без съд през юли 1794 г.')}</div><img class="zoom" data-img="i/robesp.jpg" src="i/robesp.jpg" style="max-width:300px"></div><div class="cap">Максимилиан дьо Робеспиер (1758 – 1794)</div>`],
+'terror-q':['Анализирайте документа',R('1. Кои са „враговете на революцията“?','Всички, които искат да свалят властта, пречат на доставката на храни, крият емигранти или внасят оръжие.')+R('2. Какви мерки са предвидени за тях?','Наказват се като изменници; бърз съд от шест народни комисии.')+R('3. Обяснете несправедливостта на този закон.','Обвиненията са неясни, съдът е бърз и без защита – всеки може да бъде обявен за враг.')],
+'views-doc':['Документ: Свобода, равенство и собственост','<p class="doc"><b>А.</b> „Като определихте свободата като първо и най-свещено право на човека… вие правилно определихте нейните граници в правата на другите. Защо не приложихте това и за собствеността… Вашата декларация, изглежда, не е предназначена за хората изобщо, а само за богатите, за спекулантите и за тираните.“</p><div class="cap">Робеспиер, реч пред Конвента, 24 април 1793 г.</div><p class="doc" style="margin-top:14px"><b>Б.</b> „Вие трябва да гарантирате собствеността на богатия… Гражданско равенство – това е всичко, което един разумен човек може да изисква… Ние трябва да бъдем управлявани от най-добрите… Ще откриете такива хора само сред тези, които притежават собственост… Ако дадете на хора без собственост неограничени политически права, те ще ни тласнат към такива крайности, от които току-що се освободихме.“</p><div class="cap">Боаси д’Англа, реч от 23 юни 1795 г.</div>',1],
+'views-q':['Анализирайте документите',R('1. Сравнете възгледите на Робеспиер и Боаси д’Англа.','Робеспиер иска граници на собствеността в полза на бедните; Боаси иска да се пази собствеността на богатите.')+R('2. Отговаря ли искането за ограничаване на собствеността на възгледа за „естествените права“?','Не – собствеността е естествено право според Декларацията.')+R('3. Кое политическо право се отказва на хората без собственост в документ Б?','Правото на глас – да участват в управлението.')],
+napoleon:['Предположете',R('Кой ще се възползва от желанието за „силна ръка“?','Генерал Наполеон Бонапарт – през 1799 г.')],
+'car-comic':['Комиксът','<p>Разлистете комикса със стрелките или точките. Натиснете страницата, за да я увеличите.</p>'+R('Подредете събитията от комикса по реда, в който се случват.','Генералните щати (5 май 1789 г.) → Национално събрание (17 юни) → клетвата в залата за тенис (20 юни) → Учредително събрание (9 юли) → щурмът на Бастилията (14 юли 1789 г.).','Насоки')+R('Чии думи за третото съсловие цитира комиксът?','Думите на абат Сийес: третото съсловие е „всичко“, а досега в политическо отношение е било „нищо“.')]
+};
+const ov=$('#ov'),pb=$('#pb');
+function openPop(k){const p=P[k];if(!p)return;$('#ph').innerHTML=p[0];$('#pc').innerHTML=p[1];pb.classList.toggle('wide',!!p[2]);pb.style.animation='none';void pb.offsetWidth;pb.style.animation='';ov.classList.add('on');$('#pc').scrollTop=0}
+function closePop(){ov.classList.remove('on')}
+$('#px').onclick=closePop;ov.onclick=e=>{if(e.target===ov)closePop()};
+const lb=$('#lb');function openLb(src,cap){lb.querySelector('img').src=src;lb.querySelector('div').textContent=cap||'';lb.classList.add('on')}
+function closeLb(){lb.classList.remove('on')}lb.onclick=closeLb;
+const aud=$('#aud');
+document.addEventListener('click',e=>{
+ const t=e.target;
+ const g=t.closest('[data-go]');if(g){go(+g.dataset.go);return}
+ const pp=t.closest('[data-pop]');if(pp){openPop(pp.dataset.pop);return}
+ const r=t.closest('.rv');if(r){r.nextElementSibling.classList.toggle('on');return}
+ const c=t.closest('td.c');if(c){c.classList.toggle('o');return}
+ const au=t.closest('[data-audio]');if(au){if(aud.paused){aud.play().catch(()=>{});au.style.filter='hue-rotate(40deg) brightness(1.2)'}else{aud.pause();au.style.filter=''}return}
+ const dt=t.closest('[data-date]');if(dt){const s=dt.closest('.s');const d=$$('.dt',s)[+dt.dataset.date];d.style.opacity=d.style.opacity=='1'?'0':'1';return}
+ const tm=t.closest('[data-term]');if(tm){const k=+tm.dataset.term;tm.classList.toggle('f');tm.textContent=tm.classList.contains('f')?TM[k][1]:TM[k][0];return}
+ const cv=t.closest('[data-cv]');if(cv){const s=cv.closest('.s');const n=$$('.it',s).length;s._i=(s._i+ +cv.dataset.cv+n)%n;carShow(s);return}
+ const ci=t.closest('[data-ci]');if(ci){const s=ci.closest('.s');s._i=+ci.dataset.ci;carShow(s);return}
+ const z=t.closest('.zoom,[data-img]');if(z&&z.dataset.img){openLb(z.dataset.img,z.dataset.cap||'');return}
+});
+window.go=go;addEventListener('hashchange',()=>{const n=parseInt(location.hash.slice(1));if(n>0&&n-1!==cur)go(n-1)});
+const h=parseInt((location.hash||'').slice(1));go(h>0?h-1:0);
+}
+</script>
+</body>
+</html>

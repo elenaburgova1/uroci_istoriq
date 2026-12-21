@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Древноримската култура</title>
+<style>
+:root{color-scheme:light;--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#4a3f33;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{animation:none!important}}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip;background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.28);z-index:0}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--wine);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,233,210,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--wine);color:#fff}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:0 18px 60px}
+h1{font-size:clamp(40px,7.5vw,76px);line-height:1.02;margin:.15em 0;font-weight:normal}
+.orn{color:var(--gold);font-size:26px;letter-spacing:.4em;margin:14px 0}
+.start{display:inline-block;margin-top:18px;padding:12px 26px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;border-radius:30px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,46px);margin:28px 0;box-shadow:0 2px 0 #e6d6b0,0 10px 30px rgba(90,60,20,.1)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:normal;margin:0 0 .6em;text-wrap:balance}
+h2 .n{display:block;font-size:16px;color:var(--wine);font-style:italic;margin-bottom:6px}
+h3{font-size:23px;font-weight:normal;font-style:italic;color:var(--wine);margin:1.4em 0 .5em;clear:both}
+b,strong{color:#000}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}
+.goals{background:#f1e4c3;border-left:4px solid var(--gold);padding:14px 20px;margin-top:18px;border-radius:0 6px 6px 0}
+figure{margin:26px 0}
+figure img{width:100%;height:auto;display:block;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);cursor:zoom-in;border-radius:2px;background:#fff}
+figcaption{font-size:15px;color:var(--soft);text-align:center;font-style:italic;margin-top:10px}
+.big{margin-left:clamp(-60px,-6vw,0px);margin-right:clamp(-60px,-6vw,0px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0}
+.card{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card .t{font-size:13px;color:var(--wine);font-style:italic}
+.card .h{font-size:20px;margin:2px 0 6px}
+.card p{margin:0;font-size:16px}
+button{font:inherit;cursor:pointer}
+.stage{position:relative;aspect-ratio:1376/768;background:#111;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;cursor:zoom-in}
+.stage img.on{opacity:1}
+.deck{margin:26px 0}
+.deck .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.deck .hd b{font-weight:normal;font-size:20px;font-style:italic;color:var(--wine)}
+.ctr{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.ctr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);background:#fff;color:var(--wine);font-size:20px}
+.ctr button:hover{background:var(--wine);color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots button{width:13px;height:13px;padding:0;border-radius:50%;border:1px solid var(--wine);background:transparent}
+.dots button.on{background:var(--wine)}
+.qa{margin:14px 0;border:1px solid var(--line);border-radius:6px;background:#fff9ea;overflow:hidden;clear:both}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:14px 18px;font-size:17px;color:var(--ink);display:flex;gap:12px;align-items:flex-start;min-height:44px}
+.qa button .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:14px}
+.qa button:after{content:"＋";margin-left:auto;color:var(--wine)}
+.qa.open button:after{content:"－"}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;padding:0 18px 0 58px;font-size:16px;color:#2b2016}
+.qa.open .ans{max-height:500px;padding-bottom:16px}
+.qa .ans i{color:var(--wine)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0}
+.qt{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:18px;text-align:left;font-size:17px;font-style:italic;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.qt .who{font-style:normal;color:var(--wine);margin-top:12px;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{flex:1 1 220px;display:block;padding:16px 18px;border:1.5px solid var(--wine);border-radius:8px;color:var(--wine);text-decoration:none;background:#fff9ea}
+.links a:hover{background:var(--wine);color:#fff}
+.links a span{display:block;font-size:14px;font-style:italic;opacity:.85}
+.top{display:block;text-align:right;font-size:15px;margin-top:20px;clear:both}.top a{color:var(--wine)}
+.rev{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;box-shadow:0 0 40px #000}
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:10px 0 40px}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#2a1a10}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%,rgba(20,12,6,.25) 45%,rgba(20,12,6,.88) 100%)}
+.hero .box{position:relative;z-index:1;padding:0 20px clamp(26px,5vw,56px);max-width:900px}
+.hero .k{color:#f6e3b4;text-shadow:0 1px 6px #000;font-size:16px}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{color:#f3e6c8;text-shadow:0 1px 8px #000;font-size:19px;font-style:italic;max-width:640px;margin:10px auto 0}
+.hero .orn{color:#d9b36a}
+.hero .start{color:#fff;border-color:#f0d9a0}.hero .start:hover{background:#f0d9a0;color:#2a1a10}
+.hero .cap{position:absolute;z-index:1;right:12px;top:10px;font-size:13px;font-style:italic;color:#f3e6c8;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:12px;max-width:70%}
+.hero .who{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hero .who span{font-size:14px;border:1px solid rgba(240,217,160,.6);border-radius:16px;padding:3px 12px;color:#f3e6c8}
+figure.side{float:right;width:min(38%,300px);margin:4px 0 16px 24px}
+figure.side.l{float:left;margin:4px 24px 16px 0}
+section:after{content:"";display:block;clear:both}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:22px 0;clear:both}
+.pair figure{margin:0}.pair img{aspect-ratio:3/4;object-fit:cover}
+.doc{clear:both;background:#efe2bf;border:1px solid #cdb37a;border-radius:6px;padding:22px clamp(16px,3vw,30px);margin:28px 0;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.doc .dh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.doc .dh img{width:72px;height:88px;object-fit:cover;border-radius:50%/42%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none;cursor:zoom-in;background:#fff}
+.doc .lbl{display:block;font-size:13px;color:var(--wine);font-style:italic}
+.doc .dh b{display:block;font-size:21px;font-weight:normal;line-height:1.25}
+.doc .who2{font-size:15px;color:var(--soft)}
+.doc blockquote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--wine);font-size:17px;line-height:1.7;font-style:italic}
+.doc .src{text-align:right;font-size:14px;font-style:italic;color:var(--soft);margin:8px 0 14px}
+.doc .qh{font-weight:bold;margin:0 0 4px}
+.doc .qa{background:#fbf5e3}
+.who-game{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start;margin:24px 0;clear:both}
+.who-game figure{margin:0}
+.wl button{display:block;width:100%;text-align:left;min-height:44px;margin:0 0 8px;padding:10px 14px;border:1px solid var(--line);border-radius:6px;background:#fff9ea;font-size:16px;color:var(--ink)}
+.wl button b{color:var(--wine);margin-right:6px}
+.wl button .h{display:none;font-size:15px;color:var(--soft)}
+.wl button.open .h{display:block}.wl button .nm{color:var(--soft);font-style:italic}.wl button.open .nm{color:var(--ink);font-style:normal;font-weight:bold}
+/* пирамида */
+.pyr{margin:24px auto;max-width:620px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pyr button{border:0;color:#fff;padding:12px 16px;text-align:center;font-size:17px;border-radius:4px;min-height:48px}
+.pyr button small{display:none;font-size:15px;font-style:italic;margin-top:4px}
+.pyr button.open small{display:block}
+.pyr .l1{width:34%;background:#7a1f1f}.pyr .l2{width:56%;background:#8a6a2a}.pyr .l3{width:78%;background:#4a5a3a}.pyr .l4{width:100%;background:#4a3f33}
+.pyr p{font-size:15px;color:var(--soft);font-style:italic;text-align:center;margin:6px 0 0}
+/* таблица */
+.tw{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;background:#fff9ea}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+th{background:#efe2bf;font-weight:normal;color:var(--wine);font-style:italic}
+td:first-child{font-weight:bold;width:20%}
+.cpt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:18px 0}
+.cpt button{text-align:left;background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:14px 16px;color:var(--ink);min-height:44px}
+.cpt button b{display:block;color:var(--wine);font-weight:normal;font-size:19px}
+.cpt button span{display:block;font-size:15px;color:var(--soft);font-style:italic}
+.cpt button em{display:none;font-style:normal;font-size:16px;margin-top:6px}
+.cpt button.open em{display:block}.cpt button.open span{display:none}
+.operas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.operas span{background:#fff9ea;border:1px solid var(--gold);border-radius:20px;padding:6px 14px;font-style:italic}
+@media(max-width:700px){body{font-size:17px}figure.side,figure.side.l{float:none;width:100%;max-width:340px;margin:16px auto}.who-game{grid-template-columns:1fr}.big{margin:20px 0}section{padding:20px 16px}}
+.audio{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:#2a1a14;color:#f6ecd3;border-radius:8px;padding:18px 22px;margin:26px 0;clear:both}
+.audio .ic{width:54px;height:54px;border-radius:50%;background:var(--gold);display:grid;place-items:center;flex:none}
+.audio .tx{flex:1 1 200px}.audio .tx b{color:#fff;display:block;font-size:19px;font-weight:normal}
+.audio .tx span{font-size:14px;opacity:.8;font-style:italic}
+.audio audio{flex:1 1 260px;width:100%}
+.q{font-style:italic}
+.hero:after{background:linear-gradient(180deg,rgba(20,12,6,0) 0%,rgba(20,12,6,.3) 40%,rgba(20,12,6,.85) 100%)}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="top" class="hero">
+ <img src="kolizei.jpg" alt="Колизеят в Рим" style="object-position:50% 45%">
+ <span class="cap">Колизеят – Амфитеатърът на Флавиите, открит през 80 г.</span>
+ <div class="box">
+  <div class="k">История и цивилизации · 11. клас</div>
+  <h1>Древноримската култура</h1>
+  <div class="k" style="font-size:18px;font-style:italic;margin-top:6px">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="orn">✦ ✦ ✦</div>
+  <p>Пътища, акведукти, закони и слово – практическият гений на Рим и неговото наследство</p>
+  <div class="who"><span>Цицерон</span><span>Вергилий</span><span>Хораций</span><span>Овидий</span><span>Юстиниан</span></div>
+  <a class="start" href="#vavedenie">Започваме ↓</a>
+ </div>
+</header>
+<nav><div class="in" id="nav">
+ <a href="#vavedenie">Въведение</a><a href="#grajdanin">Гражданинът патриот</a><a href="#religia">Религия</a><a href="#stroitelstvo">Строителство</a><a href="#izkustvo">Изкуство и слово</a><a href="#pravo">Право и наследство</a><a href="#kraj">Обобщение</a><a href="#vaprosi">Въпроси</a>
+</div></nav>
+<main>
+
+<section id="vavedenie" class="rev">
+ <h2><span class="n">I.</span>Въведение</h2>
+ <figure class="side"><img src="forum_ilustr.jpg" width="629" height="1000" alt="Животът в древен Рим"><figcaption>Животът в древен Рим – съвременна илюстрация</figcaption></figure>
+ <p>Как шепа земеделци и воини от бреговете на река Тибър успяват да издигнат империя, чиито пътища, водопроводи и закони формират основите на днешната западна цивилизация? Парадоксът на Рим е завладяващ: той покорява античния свят със своите легиони и строги закони, но сам бива пленен от културата, изкуството и философията на покорена Гърция.</p>
+ <p>В този урок ще разберем как практичният гений на римляните превръща всеки градеж, реч и закон в траен паметник на държавността.</p>
+ <div class="goals"><p><b>След урока ще можете да:</b></p><ul>
+  <li><b>Сравнявате</b> елинския идеализъм с римския практичен патриотизъм и граждански добродетели.</li>
+  <li><b>Проследявате</b> развитието на римската религия – от домашните духове до държавния пантеон.</li>
+  <li><b>Обяснявате</b> инженерни и архитектурни постижения като бетона, купола, акведуктите и хипокауста.</li>
+  <li><b>Разграничавате</b> частното от публичното право и проследявате кодификацията на римските закони.</li>
+  <li><b>Оценявате</b> ролята на ораторското изкуство и наследството на латинския език днес.</li>
+ </ul></div>
+</section>
+
+<section id="grajdanin" class="rev">
+ <h2><span class="n">II.</span>Гражданинът патриот и елинското влияние върху Рим</h2>
+ <p>Понятието <b>древноримска култура</b> има две измерения. В тесен смисъл то обхваща постиженията на римска Италия, а в по-широк – културата на цялото Средиземноморие, обединено под властта на Рим през Републиката и Империята.</p>
+ <p>Историята на Рим е история на непрестанни завоевания и воля за власт. Римляните създават идеята за <b>световна държава</b>. Докато елинът поставя в центъра човека като <i>„мяра за всички неща“</i>, за римлянина върховна ценност е <b>гражданинът патриот</b>, посветил живота си на родината.</p>
+ <figure class="big"><img src="info.jpg" width="2200" height="1228" alt="Инфографика: Гърци и римляни – двата светогледа на Античността" loading="lazy"><figcaption>Гърци и римляни: двата светогледа на Античността. Натиснете, за да увеличите.</figcaption></figure>
+ <h3>Двете лица на Античността</h3>
+ <div class="cards">
+  <div class="card"><div class="t">Философия на живота</div><div class="h">Теория срещу практика</div><p>Гърците търсят знанието заради самото знание. Римляните имат <b>практическа воля</b> – всяка наука трябва да има полза.</p></div>
+  <div class="card"><div class="t">Добродетели</div><div class="h">Virtus и mos maiorum</div><p>Мъжество, непоколебимост, честност, вярност, достойнство; желязна дисциплина във война, а в мир – законите и обичаите на предците.</p></div>
+  <div class="card"><div class="t">Занимания</div><div class="h">Достойни и „робски“</div><p>Достойни са само <b>политиката, войната и правото</b>. Занаятите, сцената, скулптурата и живописта са „робски занятия“.</p></div>
+ </div>
+ <p class="q" style="text-align:center;font-size:19px;color:var(--wine)">„Елините покоряват античния свят с културата си, римляните – с легионите и законите си, но самият Рим е покорен от елинската култура.“</p>
+ <p>Когато Рим завладява Гърция, той възприема гръцката литература, театър, философия и изкуство. <b>Цицерон</b> упреква гърците за увлечението им по умозрителни науки – за него математиката трябва да служи за парични сметки и земемерие.</p>
+ <div class="pair"><figure><img src="akvedukt.jpg" width="1285" height="795" alt="Акведуктът в Сеговия" style="aspect-ratio:4/3"><figcaption>Римски акведукт в Сеговия, Испания</figcaption></figure><figure><img src="timgad.jpg" width="1404" height="763" alt="Улица в Тимгад" style="aspect-ratio:4/3"><figcaption>Павирана улица в Тимгад, Алжир</figcaption></figure></div>
+ <div class="doc"><div class="dh"><img src="ciceron.jpg" width="670" height="795" alt="Цицерон"><div><span class="lbl">Документ</span><b>За римските качества</b><span class="who2">Марк Тулий Цицерон (106 – 43 г. пр. Хр.)</span></div></div>
+ <blockquote>„…именно оттук за нас става очевидно, от една страна, че следва преди всичко да се стремим към нравствено достойнство, тъй като истинската доблест и безупречна дейност се украсяват с почести, награди, блясък, а пороците и престъпленията се наказват с безчестие, окови, побой, изгнание и смърт. И от друга страна, ние се научаваме – и при това не от безкрайните и изпълнени с взаимни караници разсъждения, а от неоспорими заповеди на закона – да сдържаме своите страсти, да потушаваме всички влечения, да охраняваме своето, а от чуждото да се въздържаме и в помисли, и в погледи, и в ръце.“</blockquote><p class="src">Цицерон, „Трактат за ораторското изкуство“</p><p class="qh">Въпроси към документа:</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Към какво следва да се стреми римлянинът?</span></button><div class="ans">към нравствено достойнство – доблест и безупречна дейност</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>От какво се определя общественият морал?</span></button><div class="ans">от законите и гражданското право – те награждават доблестта и наказват пороците</div></div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="religia" class="rev">
+ <h2><span class="n">III.</span>Религията на римляните: от домашните духове до държавния пантеон</h2>
+ <p>Римската религия следва същата практична логика като държавата. Римляните сключват въображаем „договор“ с боговете: изпълняват точно обредите и очакват в замяна закрила и победа – <i>do ut des</i>, „давам, за да ми дадеш“.</p>
+ <h3>1. Тотеми и домашни духове</h3>
+ <p>В най-ранния период римляните почитат тотеми – Капитолийската вълчица, свещените гъски на Юнона – и духове покровители:</p>
+ <div class="cpt">
+  <button><b>Гений</b><span>Натиснете за обяснение</span><em>личният дух пазител на всеки човек или място</em></button>
+  <button><b>Лари</b><span>Натиснете за обяснение</span><em>боговете покровители на дома и домашното огнище</em></button>
+  <button><b>Мани</b><span>Натиснете за обяснение</span><em>душите на мъртвите предци, които бдят над семейството</em></button>
+ </div>
+ <h3>2. Антропоморфните богове</h3>
+ <figure class="side"><img src="bogove_tabl.jpg" width="547" height="760" alt="Римският и гръцкият пантеон"><figcaption>Римският и гръцкият пантеон</figcaption></figure>
+ <p>Под етруско и гръцко влияние се оформя пантеон от 12 основни божества. Римляните „превеждат“ гръцките богове на латински:</p>
+ <ul>
+  <li><b>Юпитер</b> (Зевс) – бог на небето, гръмотевиците и държавата.</li>
+  <li><b>Юнона</b> (Хера) – покровителка на брака, съпруга на Юпитер.</li>
+  <li><b>Минерва</b> (Атина) – богиня на мъдростта и занаятите.</li>
+  <li><b>Марс</b> (Арес) – бог на войната.</li>
+  <li><b>Нептун</b> (Посейдон) – бог на моретата.</li>
+  <li><b>Венера</b> (Афродита) – богиня на любовта и красотата.</li>
+ </ul>
+ <h3>3. Култът към Веста</h3>
+ <p><b>Веста</b> (Хестия) е богинята на държавното и домашното огнище. В кръглия ѝ храм жриците <b>весталки</b> поддържат вечния огън и пазят важни държавни документи. Дори консулът им отстъпва път на улицата.</p>
+ <p>За религиозния живот се грижат жреческите колегии – <b>понтифици</b>, начело с <b>понтифекс максимус</b>. Тази титла по-късно приемат и императорите, започвайки с Октавиан Август.</p>
+ <figure><img src="bogove_relef.jpg" width="924" height="520" alt="Римски богове – релеф"><figcaption>Юпитер, Плутон, Прозерпина, Нептун и Амфитрита – римски релеф</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Разпознайте боговете по атрибутите им. Кои са гръцките им съответствия?</span></button><div class="ans">Юпитер – на трон, със скиптър (Зевс); Нептун – с тризъбец (Посейдон); Плутон – Хадес; Прозерпина – Персефона</div></div>
+ <figure class="big"><img src="forum_nomera.jpg" width="1328" height="795" alt="Римският форум – реконструкция"><figcaption>Римският форум – реконструкция: 1 – храм на Цезар; 2 – храм на Веста; 3 – дом на весталките; 4 – императорски дворец; 5 – храм на Кастор и Полукс</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво ни казва разположението на храмовете на форума за ролята на религията?</span></button><div class="ans">храмовете стоят в центъра на политическия живот – религията е част от държавата</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="stroitelstvo" class="rev">
+ <h2><span class="n">IV.</span>Строителство, градоустройство и инженерни чудеса</h2>
+ <p>Творческият гений на римляните личи най-силно в строителството. Писателят <b>Секст Юлий Фронтин</b> заявява, че акведуктите не бива да се сравняват с <i>„безполезните пирамиди на Египет или с най-прославените, но празни съоръжения на гърците“</i>.</p>
+ <h3>Арка, свод, купол и бетон</h3>
+ <p>Докато гърците строят с права греда и колона, римляните въвеждат <b>арката</b>, <b>свода</b>, <b>купола</b> и <b>бетона</b> (<i>opus caementicium</i>). Така покриват огромни пространства без вътрешни опори.</p>
+ <div class="pair"><figure><img src="panteon.jpg" width="1200" height="800" alt="Пантеонът" style="aspect-ratio:4/3"><figcaption>Пантеонът – храмът на всички богове (II в.)</figcaption></figure><figure><img src="panteon_vatr.jpg" width="1200" height="800" alt="Куполът на Пантеона" style="aspect-ratio:4/3"><figcaption>Бетонният купол – 43 м, с отвора „окулус“ („око“)</figcaption></figure></div>
+ <h3>Архитектурните символи на Рим</h3>
+ <div class="cards">
+  <div class="card"><div class="t">II в.</div><div class="h">Пантеонът</div><p>Бетонен купол с диаметър 43 м; в центъра – отворът <b>окулус</b>, който пропуска светлина.</p></div>
+  <div class="card"><div class="t">80 г.</div><div class="h">Колизеят</div><p>Амфитеатърът на Флавиите – над 50 000 зрители; гладиаторски боеве – „хляб и зрелища“.</p></div>
+  <div class="card"><div class="t">160 000 зрители</div><div class="h">Циркус Максимус</div><p>Огромно съоръжение за надбягвания с колесници.</p></div>
+  <div class="card"><div class="t">Хипокауст</div><div class="h">Термите</div><p>Обществени бани с подово отопление – и място за срещи, с библиотеки.</p></div>
+  <div class="card"><div class="t">Жилище</div><div class="h">Инсула</div><p>Многоетажен жилищен блок за бедните и средните слоеве – първообраз на днешните блокове.</p></div>
+ </div>
+ <figure class="big"><img src="kolizei.jpg" width="1600" height="754" alt="Колизеят"><figcaption>Колизеят днес</figcaption></figure>
+ <h3>Градоустройство и обществена хигиена</h3>
+ <figure class="side"><img src="herkulanum.jpg" width="521" height="750" alt="Улица в Херкуланум"><figcaption>Улица в Херкуланум</figcaption></figure>
+ <p>Римляните планират градовете по <b>Хиподамовата система</b> – прави улици под прав ъгъл и централен площад, <b>форум</b>. За разлика от елините, те изграждат подземна канализация – <b>Клоака Максима</b>, и огромни <b>акведукти</b>. Географът Страбон пише, че благодарение на тях през градовете протичат <i>„цели реки“</i> – за чешми, шадравани и частни домове.</p>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Римската архитектура и градоустройство</b><span class="who2">А. Страбон · Б. Плиний Стари</span></div></div>
+ <blockquote>А. „Докато елините смятали, че при строежа на своите градове са постигнали особено успешно своята цел, като им придадат красота и яркост, римляните обръщали особено внимание на онова, което елините пренебрегвали – каменната настилка на улиците, водопроводите и отточните канали… Количеството на докараната чрез акведуктите вода е толкова голямо, че цели реки протичат през града… почти всяка къща има свое водохранилище, чешма и водоскок.“<br><br>Б. „По отношение на големите сгради ние, римляните, сме на първо място в света… Циркус Максимус, който бе построен от диктатора Цезар… с място за не по-малко от 160 000 седящи зрители… форума на покойния император Август, храма на Мира, издигнат от император Веспасиан – едни от най-изящните сгради в света…“</blockquote><p class="src">Страбон, „География“; Плиний Стари, „Естествена история“</p><p class="qh">Въпроси към документа:</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Анализирайте документите: автор, вид, време на създаване.</span></button><div class="ans">А – Страбон, гръцки географ, географско описание, I в. пр. Хр. – I в.; Б – Плиний Стари, римски учен, енциклопедия, I в.</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Посочете аргументи за прагматичност, издръжливост, красота и вкус към грандиозното.</span></button><div class="ans">прагматичност – водопроводи, канали; издръжливост – каменна настилка; красота – „най-изящните сгради“; грандиозното – цирк за 160 000 зрители</div></div></div>
+ <div class="pair"><figure><img src="arka.jpg" width="1208" height="730" alt="Арката на Константин" style="aspect-ratio:4/3"><figcaption>Арката на Константин (315 г.)</figcaption></figure><figure><img src="akvedukt.jpg" width="1285" height="795" alt="Акведукт" style="aspect-ratio:4/3"><figcaption>Акведуктът в Сеговия</figcaption></figure></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="izkustvo" class="rev">
+ <h2><span class="n">V.</span>Изкуство, литература и ораторско изкуство</h2>
+ <p>Римската скулптура се различава рязко от гръцкия идеализъм. Римският портрет търси <b>суров реализъм</b> – всяка бръчка, белег и плешивост, за да покаже истинския характер и възраст на човека.</p>
+ <div class="pair"><figure><img src="ciceron.jpg" width="670" height="795" alt="Цицерон"><figcaption>Цицерон – реалистичен портрет</figcaption></figure><figure><img src="sever.jpg" width="756" height="1000" alt="Септимий Север"><figcaption>Септимий Север</figcaption></figure><figure><img src="teren_neon.jpg" width="908" height="998" alt="Терений Неон и съпругата му"><figcaption>Терений Неон и съпругата му – стенопис от Помпей</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Сравнете портретите с гръцките статуи. Какво е различното?</span></button><div class="ans">римските портрети показват истинските черти – бръчки, плешивост, възраст; гръцките показват идеална красота</div></div>
+ <figure class="side"><img src="odisei.jpg" width="1024" height="767" alt="Одисей и сирените – мозайка"><figcaption>Одисей и сирените – римска мозайка, Тунис</figcaption></figure>
+ <p>Подовете и стените на дворците и термите се украсяват с <b>мозайки</b> от малки цветни камъчета – <b>тесери</b>. Те показват сцени от митологията, като Одисей и сирените, или от всекидневния живот.</p>
+ <h3>Златният век на литературата</h3>
+ <figure class="side l"><img src="vergilii.jpg" width="1073" height="1000" alt="Вергилий и музите"><figcaption>Вергилий между музите – мозайка, Тунис</figcaption></figure>
+ <p>При император Август покровителството на <b>Гай Цилний Меценат</b> (чието име става нарицателно за дарител на изкуството) ражда ненадминати творби:</p>
+ <ul>
+  <li><b>Вергилий</b> – националният епос <i>„Енеида“</i>, свързващ римляните с троянеца Еней.</li>
+  <li><b>Хораций</b> – <i>„Оди“</i> и сатиричните <i>„Беседи“</i>.</li>
+  <li><b>Овидий</b> – <i>„Любовни елегии“</i> и <i>„Метаморфози“</i>.</li>
+  <li><b>Сенека</b> – философ стоик, <i>„Нравствени писма до Луцилий“</i>.</li>
+  <li><b>Апулей</b> – единственият изцяло запазен латински роман <i>„Златното магаре“</i>.</li>
+ </ul>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо „Енеида“ свързва Рим с Троя?</span></button><div class="ans">Вергилий представя римляните като потомци на троянеца Еней – така им дава славно минало, сравнимо с гръцкото</div></div>
+ <h3>Ораторското изкуство и Цицерон</h3>
+ <figure class="big"><img src="katilina.jpg" width="1024" height="614" alt="Цицерон обвинява Катилина"><figcaption>Ч. Макари – „Цицерон обвинява Катилина в Сената“ (1888)</figcaption></figure>
+ <p>В Рим красноречието е най-бързият път към политиката. Най-големият майстор на словото е <b>Марк Тулий Цицерон</b> (106 – 43 г. пр. Хр.) – запазени са 58 речи и 19 трактата. Според него всеки оратор следва <b>5 стъпки</b>:</p>
+ <ol>
+  <li><b>Подбор</b> на съдържанието и доводите.</li>
+  <li><b>Подреждане</b> на аргументите.</li>
+  <li><b>Украсяване</b> на речта с точни думи.</li>
+  <li><b>Запомняне</b> на текста.</li>
+  <li><b>Произнасяне</b> с достойнство, жестове и интонация.</li>
+ </ol>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Валидни ли са тези изисквания и днес?</span></button><div class="ans">да – по същия начин се готви презентация, дебат или защита в съда</div></div>
+ <div class="audio">
+  <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="#2a1a14"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zm7 9a7 7 0 0 1-6 6.9V21h-2v-2.1A7 7 0 0 1 5 12h2a5 5 0 0 0 10 0z"/></svg></div>
+  <div class="tx"><b>Изкуството на словото и образа в Рим</b><span>Аудио · около 2 минути</span></div>
+  <audio controls preload="metadata" src="audio.mp3"></audio>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="pravo" class="rev">
+ <h2><span class="n">VI.</span>Римското право и наследството на Империята</h2>
+ <p>Най-оригиналният принос на Рим към световната цивилизация е <b>римското право</b> – стройна система от норми, които уреждат обществените отношения.</p>
+ <h3>Развитие на законодателството</h3>
+ <div class="cards">
+  <div class="card"><div class="t">450 г. пр. Хр.</div><div class="h">Законите на 12-те таблици</div><p>Първата писмена кодификация; за нея пращат делегати в Атина.</p></div>
+  <div class="card"><div class="t">Републиката</div><div class="h">Преторско право</div><p>Преторите издават едикти за новите житейски случаи.</p></div>
+  <div class="card"><div class="t">130 г.</div><div class="h">Салвий Юлиан</div><p>Систематизира преторските едикти в един сборник.</p></div>
+  <div class="card"><div class="t">529 – 534 г.</div><div class="h">Corpus Juris Civilis</div><p>По заповед на <b>Юстиниан I</b>, изработен от юриста <b>Трибониан</b>: Кодекс, Дигести, Новели, Институции.</p></div>
+ </div>
+ <h3>Частно и публично право</h3>
+ <div class="cpt">
+  <button><b>частно право (ius privatum)</b><span>Натиснете за обяснение</span><em>„ползата на отделните лица“ – собственост, договори, семейство, наследство</em></button>
+  <button><b>публично право (ius publicum)</b><span>Натиснете за обяснение</span><em>„състоянието на Римската държава“ – нейните органи, власт, религия и сигурност</em></button>
+ </div>
+ <figure><img src="nadpis.jpg" width="1200" height="675" alt="Латински надпис"><figcaption>Латински надпис върху камък</figcaption></figure>
+ <h3>Наследството на Рим днес</h3>
+ <ol>
+  <li><b>Език и писменост:</b> от латинския произлизат романските езици – френски, италиански, испански, португалски, румънски; <b>латинската азбука</b> използват над 2 милиарда души.</li>
+  <li><b>Право и държавност:</b> разделението на властите, изборността, равенството пред закона и договорите стъпват на римския модел.</li>
+  <li><b>Градоустройство:</b> водопроводите, канализацията, павираните улици и многоетажните сгради повтарят римския град.</li>
+ </ol>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="kraj" class="rev">
+ <h2><span class="n">VII.</span>Обобщение</h2>
+ <p>Древноримската култура е синтез между елинското духовно вдъхновение и римската практическа воля. Гърция дарява на света философските идеи и идеалната красота, а Рим – трайните институции, инженерните чудеса и правото, върху които стъпва съвременната държава.</p>
+ <h3>Гърци и римляни</h3>
+ <div class="tw"><table>
+  <tr><th></th><th>Елини</th><th>Римляни</th></tr>
+  <tr><td>Главна ценност</td><td>човекът – „мяра за всички неща“</td><td>гражданинът патриот и държавата</td></tr>
+  <tr><td>Наука</td><td>теоретичен ум, знание заради знанието</td><td>практическа воля, полезно знание</td></tr>
+  <tr><td>Архитектура</td><td>красота и хармония – храмът с колони</td><td>полезност и грандиозност – арка, свод, купол, бетон</td></tr>
+  <tr><td>Скулптура</td><td>идеализиране</td><td>реализъм на портрета</td></tr>
+  <tr><td>Най-голям принос</td><td>философия, театър, изкуство</td><td>право, строителство, държава</td></tr>
+ </table></div>
+ <h3>Кой го е казал?</h3>
+ <div class="quotes">
+  <button class="qt" data-w="Секст Юлий Фронтин">„…не бива да се сравняват с безполезните пирамиди на Египет…“<span class="who"></span></button>
+  <button class="qt" data-w="Страбон">„…цели реки протичат през града…“<span class="who"></span></button>
+  <button class="qt" data-w="Плиний Стари">„По отношение на големите сгради ние, римляните, сме на първо място в света.“<span class="who"></span></button>
+ </div>
+ <div class="deck" id="deck">
+  <div class="hd"><b>Архитектурният и инженерен гений на Рим</b><span id="cnt" style="font-size:15px;color:var(--soft)">1 / 11</span></div>
+  <div class="stage" id="stage"></div>
+  <div class="ctr"><button id="prev" aria-label="Предишен слайд">‹</button><div class="dots" id="dots"></div><button id="next" aria-label="Следващ слайд">›</button></div>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="vaprosi" class="rev">
+ <h2><span class="n">VIII.</span>Въпроси за проверка</h2>
+ <p style="color:var(--soft);font-style:italic">Отговорете устно, после натиснете въпроса, за да видите отговора.</p>
+ <div id="qs"></div>
+ <h3>Още материали (NotebookLM)</h3>
+ <div class="links">
+  <a href="https://notebook.google.com/notebook/863310c9-23d6-45ae-b03f-d39b58af4566/artifact/b357718e-4ab0-4c99-9adc-76f814e72185" target="_blank" rel="noopener">Материал 1<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/863310c9-23d6-45ae-b03f-d39b58af4566/artifact/a2b9169c-79f3-4f15-8d6c-21c61ea2466c" target="_blank" rel="noopener">Материал 2<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/863310c9-23d6-45ae-b03f-d39b58af4566/artifact/4c14d510-83ea-4b13-b12d-2b89bc02c55d" target="_blank" rel="noopener">Материал 3<span>Отваря се в NotebookLM</span></a>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<footer>Древноримската култура · урок по История и цивилизации</footer>
+</main>
+<div id="lb"><img alt=""></div>
+<script>
+{
+let lock=0;
+const Q=[
+["Каква е главната ценност за римлянина и с какво се различава от елинската?","За римлянина – <i>гражданинът патриот</i>, посветил живота си на родината; за елина – <i>човекът</i>, „мяра за всички неща“."],
+["Какво означава „Рим е покорен от елинската култура“?","Рим завладява Гърция военно, но <i>възприема гръцката литература, театър, философия и изкуство</i>."],
+["Кои занимания са достойни за знатния римлянин?","Само <i>политиката, войната и правото</i>; занаятите и изкуствата са „робски занятия“."],
+["Какво означава „do ut des“?","„Давам, за да ми дадеш“ – римляните изпълняват обредите и очакват от боговете <i>закрила и победа</i>."],
+["Кои са Гений, Лари и Мани?","Гений – личният дух пазител; Лари – покровителите на дома; Мани – <i>душите на мъртвите предци</i>."],
+["Кои са четирите строителни нововъведения на римляните?","<i>Арката, сводът, куполът и бетонът</i>."],
+["Какво е хипокауст и какво е инсула?","Хипокаустът е <i>подовото отопление</i> в термите; инсулата е <i>многоетажен жилищен блок</i>."],
+["С какво се отличава римският скулптурен портрет?","С <i>реализъм</i> – показва бръчки, белези и възрастта на човека."],
+["Кои са петте стъпки на оратора според Цицерон?","<i>Подбор, подреждане, украсяване, запомняне, произнасяне</i>."],
+["Каква е разликата между частното и публичното право?","Частното право урежда <i>ползата на отделните лица</i> – собственост, договори, наследство; публичното – <i>състоянието на държавата</i>."]
+];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="qa"><button aria-expanded="false"><span class="num">${i+1}</span><span>${q[0]}</span></button><div class="ans">${q[1]}</div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.wl button').forEach(b=>b.addEventListener('click',()=>{const n=b.querySelector('.nm');const q=n.textContent;const o=b.classList.toggle('open');if(o){n.dataset.q=q;n.textContent=n.dataset.n}else n.textContent=n.dataset.q}));
+document.querySelectorAll('.pyr button,.cpt button').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+const HINT='Кой го е казал? Натиснете';
+document.querySelectorAll('.qt').forEach(b=>{const w=b.querySelector('.who');w.textContent=HINT;b.addEventListener('click',()=>{const o=b.classList.toggle('open');w.textContent=o?'— '+b.dataset.w:HINT})});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();lock=Date.now()+1200;scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:document.querySelector('nav').offsetHeight+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+const N=11,stage=document.getElementById('stage'),dots=document.getElementById('dots'),cnt=document.getElementById('cnt');let cur=0;
+stage.innerHTML=Array.from({length:N},(_,i)=>`<img src="s-${i+1}.jpg" alt="Слайд ${i+1}" loading="lazy"${i?'':' class="on"'}>`).join('');
+dots.innerHTML=Array.from({length:N},(_,i)=>`<button aria-label="Слайд ${i+1}"${i?'':' class="on"'}></button>`).join('');
+const imgs=stage.querySelectorAll('img'),db=dots.querySelectorAll('button');
+const go=i=>{cur=(i+N)%N;imgs.forEach((m,k)=>m.classList.toggle('on',k===cur));db.forEach((d,k)=>d.classList.toggle('on',k===cur));cnt.textContent=(cur+1)+' / '+N};
+document.getElementById('prev').addEventListener('click',()=>go(cur-1));
+document.getElementById('next').addEventListener('click',()=>go(cur+1));
+db.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('figure')||t.closest('.stage')||t.closest('.doc'))){lbi.src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight'&&!lb.classList.contains('on'))go(cur+1);if(e.key==='ArrowLeft'&&!lb.classList.contains('on'))go(cur-1)});
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&Date.now()>lock){const n=document.getElementById('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}})}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>navObs.observe(s));
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>

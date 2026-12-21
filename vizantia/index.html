@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Византийската империя</title>
+<style>
+:root{color-scheme:light;--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#4a3f33;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{animation:none!important}}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip;background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.28);z-index:0}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--wine);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,233,210,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--wine);color:#fff}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:0 18px 60px}
+h1{font-size:clamp(40px,7.5vw,76px);line-height:1.02;margin:.15em 0;font-weight:normal}
+.orn{color:var(--gold);font-size:26px;letter-spacing:.4em;margin:14px 0}
+.start{display:inline-block;margin-top:18px;padding:12px 26px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;border-radius:30px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,46px);margin:28px 0;box-shadow:0 2px 0 #e6d6b0,0 10px 30px rgba(90,60,20,.1)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:normal;margin:0 0 .6em;text-wrap:balance}
+h2 .n{display:block;font-size:16px;color:var(--wine);font-style:italic;margin-bottom:6px}
+h3{font-size:23px;font-weight:normal;font-style:italic;color:var(--wine);margin:1.4em 0 .5em;clear:both}
+b,strong{color:#000}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}
+.goals{background:#f1e4c3;border-left:4px solid var(--gold);padding:14px 20px;margin-top:18px;border-radius:0 6px 6px 0}
+figure{margin:26px 0}
+figure img{width:100%;height:auto;display:block;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);cursor:zoom-in;border-radius:2px;background:#fff}
+figcaption{font-size:15px;color:var(--soft);text-align:center;font-style:italic;margin-top:10px}
+.big{margin-left:clamp(-60px,-6vw,0px);margin-right:clamp(-60px,-6vw,0px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0}
+.card{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card .t{font-size:13px;color:var(--wine);font-style:italic}
+.card .h{font-size:20px;margin:2px 0 6px}
+.card p{margin:0;font-size:16px}
+button{font:inherit;cursor:pointer}
+.stage{position:relative;aspect-ratio:1376/768;background:#111;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;cursor:zoom-in}
+.stage img.on{opacity:1}
+.deck{margin:26px 0}
+.deck .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.deck .hd b{font-weight:normal;font-size:20px;font-style:italic;color:var(--wine)}
+.ctr{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.ctr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);background:#fff;color:var(--wine);font-size:20px}
+.ctr button:hover{background:var(--wine);color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots button{width:13px;height:13px;padding:0;border-radius:50%;border:1px solid var(--wine);background:transparent}
+.dots button.on{background:var(--wine)}
+.qa{margin:14px 0;border:1px solid var(--line);border-radius:6px;background:#fff9ea;overflow:hidden;clear:both}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:14px 18px;font-size:17px;color:var(--ink);display:flex;gap:12px;align-items:flex-start;min-height:44px}
+.qa button .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:14px}
+.qa button:after{content:"＋";margin-left:auto;color:var(--wine)}
+.qa.open button:after{content:"－"}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;padding:0 18px 0 58px;font-size:16px;color:#2b2016}
+.qa.open .ans{max-height:500px;padding-bottom:16px}
+.qa .ans i{color:var(--wine)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0}
+.qt{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:18px;text-align:left;font-size:17px;font-style:italic;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.qt .who{font-style:normal;color:var(--wine);margin-top:12px;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{flex:1 1 220px;display:block;padding:16px 18px;border:1.5px solid var(--wine);border-radius:8px;color:var(--wine);text-decoration:none;background:#fff9ea}
+.links a:hover{background:var(--wine);color:#fff}
+.links a span{display:block;font-size:14px;font-style:italic;opacity:.85}
+.top{display:block;text-align:right;font-size:15px;margin-top:20px;clear:both}.top a{color:var(--wine)}
+.rev{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;box-shadow:0 0 40px #000}
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:10px 0 40px}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#2a1a10}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%,rgba(20,12,6,.25) 45%,rgba(20,12,6,.88) 100%)}
+.hero .box{position:relative;z-index:1;padding:0 20px clamp(26px,5vw,56px);max-width:900px}
+.hero .k{color:#f6e3b4;text-shadow:0 1px 6px #000;font-size:16px}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{color:#f3e6c8;text-shadow:0 1px 8px #000;font-size:19px;font-style:italic;max-width:640px;margin:10px auto 0}
+.hero .orn{color:#d9b36a}
+.hero .start{color:#fff;border-color:#f0d9a0}.hero .start:hover{background:#f0d9a0;color:#2a1a10}
+.hero .cap{position:absolute;z-index:1;right:12px;top:10px;font-size:13px;font-style:italic;color:#f3e6c8;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:12px;max-width:70%}
+.hero .who{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hero .who span{font-size:14px;border:1px solid rgba(240,217,160,.6);border-radius:16px;padding:3px 12px;color:#f3e6c8}
+figure.side{float:right;width:min(38%,300px);margin:4px 0 16px 24px}
+figure.side.l{float:left;margin:4px 24px 16px 0}
+section:after{content:"";display:block;clear:both}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:22px 0;clear:both}
+.pair figure{margin:0}.pair img{aspect-ratio:3/4;object-fit:cover}
+.doc{clear:both;background:#efe2bf;border:1px solid #cdb37a;border-radius:6px;padding:22px clamp(16px,3vw,30px);margin:28px 0;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.doc .dh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.doc .dh img{width:72px;height:88px;object-fit:cover;border-radius:50%/42%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none;cursor:zoom-in;background:#fff}
+.doc .lbl{display:block;font-size:13px;color:var(--wine);font-style:italic}
+.doc .dh b{display:block;font-size:21px;font-weight:normal;line-height:1.25}
+.doc .who2{font-size:15px;color:var(--soft)}
+.doc blockquote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--wine);font-size:17px;line-height:1.7;font-style:italic}
+.doc .src{text-align:right;font-size:14px;font-style:italic;color:var(--soft);margin:8px 0 14px}
+.doc .qh{font-weight:bold;margin:0 0 4px}
+.doc .qa{background:#fbf5e3}
+.who-game{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start;margin:24px 0;clear:both}
+.who-game figure{margin:0}
+.wl button{display:block;width:100%;text-align:left;min-height:44px;margin:0 0 8px;padding:10px 14px;border:1px solid var(--line);border-radius:6px;background:#fff9ea;font-size:16px;color:var(--ink)}
+.wl button b{color:var(--wine);margin-right:6px}
+.wl button .h{display:none;font-size:15px;color:var(--soft)}
+.wl button.open .h{display:block}.wl button .nm{color:var(--soft);font-style:italic}.wl button.open .nm{color:var(--ink);font-style:normal;font-weight:bold}
+/* пирамида */
+.pyr{margin:24px auto;max-width:620px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pyr button{border:0;color:#fff;padding:12px 16px;text-align:center;font-size:17px;border-radius:4px;min-height:48px}
+.pyr button small{display:none;font-size:15px;font-style:italic;margin-top:4px}
+.pyr button.open small{display:block}
+.pyr .l1{width:34%;background:#7a1f1f}.pyr .l2{width:56%;background:#8a6a2a}.pyr .l3{width:78%;background:#4a5a3a}.pyr .l4{width:100%;background:#4a3f33}
+.pyr p{font-size:15px;color:var(--soft);font-style:italic;text-align:center;margin:6px 0 0}
+/* таблица */
+.tw{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;background:#fff9ea}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+th{background:#efe2bf;font-weight:normal;color:var(--wine);font-style:italic}
+td:first-child{font-weight:bold;width:20%}
+.cpt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:18px 0}
+.cpt button{text-align:left;background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:14px 16px;color:var(--ink);min-height:44px}
+.cpt button b{display:block;color:var(--wine);font-weight:normal;font-size:19px}
+.cpt button span{display:block;font-size:15px;color:var(--soft);font-style:italic}
+.cpt button em{display:none;font-style:normal;font-size:16px;margin-top:6px}
+.cpt button.open em{display:block}.cpt button.open span{display:none}
+.operas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.operas span{background:#fff9ea;border:1px solid var(--gold);border-radius:20px;padding:6px 14px;font-style:italic}
+@media(max-width:700px){body{font-size:17px}figure.side,figure.side.l{float:none;width:100%;max-width:340px;margin:16px auto}.who-game{grid-template-columns:1fr}.big{margin:20px 0}section{padding:20px 16px}}
+.pair img{aspect-ratio:auto;object-fit:contain;height:auto;width:100%}
+.pyr .l0{width:22%;background:#3a2a5a}
+.pyr .l1{width:40%}.pyr .l2{width:60%}.pyr .l3{width:80%}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="top" class="hero">
+ <img src="justinian.jpg" alt="Император Юстиниан със свитата си – мозайка от Равена" style="object-position:50% 25%">
+ <span class="cap">Император Юстиниан със свитата си – мозайка, „Сан Витале“, Равена, VI в.</span>
+ <div class="box">
+  <div class="k">История и цивилизации</div>
+  <h1>Византийската империя</h1>
+  <div class="k" style="font-size:18px;font-style:italic;margin-top:6px">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="orn">✦ ✦ ✦</div>
+  <p>Наследницата на Рим – от златния век на Юстиниан до падането на Константинопол (330 – 1453)</p>
+  <div class="who"><span>Юстиниан</span><span>Теодора</span><span>Ираклий</span><span>Василий II</span><span>Михаил Псел</span></div>
+  <a class="start" href="#vavedenie">Започваме ↓</a>
+ </div>
+</header>
+<nav><div class="in" id="nav">
+ <a href="#vavedenie">Въведение</a><a href="#rim">Наследницата на Рим</a><a href="#justinian">Юстиниан</a><a href="#vlast">Власт и общество</a><a href="#izpitania">Изпитания</a><a href="#kultura">Културата</a><a href="#zalez">Залезът</a><a href="#obshtnost">Общността</a><a href="#kraj">Обобщение</a><a href="#vaprosi">Въпроси</a>
+</div></nav>
+<main>
+<section id="vavedenie" class="rev">
+ <h2><span class="n">I.</span>Въведение</h2>
+ <figure class="side"><img src="sofia_ext.jpg" width="784" height="778" alt="Храмът „Св. София“ в Константинопол (дн. Истанбул)" loading="lazy"><figcaption>Храмът „Св. София“ в Константинопол (дн. Истанбул)</figcaption></figure>
+ <p>Знаете ли, че държавата, която днес наричаме <b>„Византия“</b>, никога не е съществувала под това име за своите жители? За тях тя е била просто <b>Римската империя</b>, а самите те са се наричали <b>„ромеи“</b> (римляни) – и са съхранили античната цивилизация цяло хилядолетие след падането на Древния Рим!</p>
+ <p>В този урок ще проследим драматичния път на Източната Римска империя – от златния ѝ век при Юстиниан I до трагичния залез през 1453 г. Съчетала античната философия с християнската вяра, Византия създава културен и институционален модел, който оформя цяла Източна Европа.</p>
+ <div class="goals"><p><b>След урока ще можете да:</b></p><ul>
+  <li><b>Разберете</b> как Източната Римска империя оцелява и се реорганизира при Юстиниан I и Ираклий.</li>
+  <li><b>Анализирате</b> „симфонията“ между държава и Църква и кризата на иконоборството.</li>
+  <li><b>Изследвате</b> постиженията на византийската култура, образование, архитектура и наука.</li>
+  <li><b>Проследите</b> причините за отслабването на империята и оформянето на Византийската православна общност.</li>
+ </ul></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="rim" class="rev">
+ <h2><span class="n">II.</span>Наследницата на Рим</h2>
+ <p>През <b>330 г.</b> император Константин Велики пренася столицата на Римската империя на изток – в <b>Константинопол</b> („Новия Рим“). Когато през <b>395 г.</b> империята окончателно се разделя, а през <b>476 г.</b> западната ѝ половина пада под ударите на варварите, Източната империя оцелява.</p>
+ <figure class="big"><img src="map395.jpg" width="563" height="406" alt="Римската империя през 395 г.: червено – Западна, лилаво – Източна" loading="lazy"><figcaption>Римската империя през 395 г.: червено – Западна, лилаво – Източна</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо Източната империя оцелява, а Западната пада?</span></button><div class="ans">Има по-богати градове, развита търговия, по-гъсто население и невиждано защитена столица на кръстопътя между Европа и Азия.</div></div>
+ <div class="pair"><figure><img src="map476.jpg" width="1069" height="797" alt="476 г. – краят на Западната Римска империя" loading="lazy"><figcaption>476 г. – краят на Западната Римска империя</figcaption></figure><figure><img src="map555.jpg" width="1024" height="555" alt="555 г. – империята след завоеванията на Юстиниан" loading="lazy"><figcaption>555 г. – империята след завоеванията на Юстиниан</figcaption></figure></div>
+ <p>Поданиците наричат империята си <b>„Ромейска“</b> (Римска), а себе си – <b>„ромеи“</b>. Своя владетел смятат за единствен законен приемник на римските цезари.</p>
+ <figure class="side"><img src="const_aerial.jpg" width="640" height="360" alt="Историческият полуостров на Константинопол – между Златния рог и Мраморно море" loading="lazy"><figcaption>Историческият полуостров на Константинопол – между Златния рог и Мраморно море</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Разгледайте снимката. Защо Константинопол е почти непревземаем?</span></button><div class="ans">Обграден е от вода от три страни, а по суша го пазят мощните Теодосиеви стени.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="justinian" class="rev">
+ <h2><span class="n">III.</span>Златният век на Юстиниан I (527 – 565)</h2>
+ <figure class="side"><img src="justinian_face.jpg" width="933" height="1400" alt="Император Юстиниан – детайл от мозайката в Равена" loading="lazy"><figcaption>Император Юстиниан – детайл от мозайката в Равена</figcaption></figure>
+ <p>Мечтата на Юстиниан I е да възстанови Римската империя в древните ѝ граници (<i>renovatio imperii</i>). Водени от талантливия пълководец <b>Велизарий</b>, византийските войски предприемат мащабни походи:</p>
+ <div class="cards">
+  <div class="card"><div class="t">533 г.</div><div class="h">Северна Африка</div><p>Унищожено е Вандалското кралство, Картаген е върнат на империята.</p></div>
+  <div class="card"><div class="t">550 г.</div><div class="h">Южна Испания</div><p>Крайбрежието е отнето от вестготите.</p></div>
+  <div class="card"><div class="t">552 г.</div><div class="h">Италия</div><p>Остготите са разгромени, властта е възстановена с център <b>Равена</b>.</p></div>
+ </div>
+ <figure class="big"><img src="map_justinian.jpg" width="1400" height="711" alt="Византийската империя през VI – началото на VII в. Натиснете, за да увеличите." loading="lazy"><figcaption>Византийската империя през VI – началото на VII в. Натиснете, за да увеличите.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Каква е целта на военните кампании на Юстиниан?</span></button><div class="ans">Да възстанови Римската империя в старите ѝ граници – Италия, Северна Африка, Испания.</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо победите водят до криза?</span></button><div class="ans">Войните изискват гигантски средства, изтощават хазната и довеждат до икономическа криза.</div></div>
+ <h3>Законите и „Св. София“</h3>
+ <p><b>1. Сборникът от закони (534 г.)</b> обединява древното римско право с християнските ценности. Той залага в основата на съвременното европейско право.</p>
+ <p><b>2. Храмът „Св. София“</b>, издигнат от архитектите <b>Антемий и Исидор</b>, е архитектурен феномен: гигантският купол (31 м) стъпва върху 40 прозореца и създава илюзията, че се рее във въздуха.</p>
+ <figure class="big"><img src="info.jpg" width="1800" height="1013" alt="Инфографика: Златният век на Юстиниан I. Натиснете, за да увеличите." loading="lazy"><figcaption>Инфографика: Златният век на Юстиниан I. Натиснете, за да увеличите.</figcaption></figure>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Управлението на Юстиниан</b><span class="who2">Прокопий Кесарийски</span></div></div><blockquote>„Юстиниан прие властта над държавата, разтърсена от вълнения и доведена до позорна слабост. Той увеличи размерите ѝ и я приведе в блестящо състояние, като прогони нахлуващите варвари… Града (Константинопол), който дотогава бе малък, той направи голям и могъщ… Разбирайки, че законите не трябва да са неясни и да си противоречат… императорът ги прочисти и съхрани правилните закони… Така той постигна в Империята да се възцари радостен живот.“</blockquote><p class="src">Прокопий Кесарийски, „За строежите“, VI в.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Какви са приносите на Юстиниан според автора?</span></button><div class="ans">разширява империята, прогонва варварите, прави Константинопол голям и могъщ, подрежда законите</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Обективен ли е авторът? Защо?</span></button><div class="ans">едва ли – съчинението е хвалебствено, писано за императора</div></div></div>
+ <h3>Императрица Теодора (ок. 500 – 548)</h3>
+ <figure class="side"><img src="theodora.jpg" width="629" height="838" alt="Императрица Теодора – мозайка, Равена, VI в." loading="lazy"><figcaption>Императрица Теодора – мозайка, Равена, VI в.</figcaption></figure>
+ <p>Родена в бедно семейство и работила като актриса, Теодора привлича Юстиниан с ума и чара си, става негова съпруга и равен политически съуправител. Тя показва изключителна мъдрост по време на държавни кризи. Самата тя казва: „(Юстиниан) не привежда в изпълнение нито едно решение, преди да се посъветва с мен.“</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво показва съдбата на Теодора за византийското общество?</span></button><div class="ans">Във Византия е възможно социално издигане – дори от най-ниските слоеве до трона.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="vlast" class="rev">
+ <h2><span class="n">IV.</span>Власт и общество</h2>
+ <p>Властта на императора (<b>василевса</b>) е абсолютна: той е върховен съдия, законодател, военачалник и „оживотворен закон“. Според идеята за <b>ойкуменизма</b> василевсът е Божи наместник с право да властва над целия християнски свят.</p>
+ <div class="pair"><figure><img src="constantine7.jpg" width="390" height="870" alt="Христос коронясва Константин VII – слонова кост, X в." loading="lazy"><figcaption>Христос коронясва Константин VII – слонова кост, X в.</figcaption></figure><figure><img src="alexios.jpg" width="810" height="858" alt="Алексий I Комнин, благословен от Христос – XII в." loading="lazy"><figcaption>Алексий I Комнин, благословен от Христос – XII в.</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Каква идея за властта предават двете изображения?</span></button><div class="ans">Императорът получава властта си направо от Бога и е негов наместник на земята.</div></div>
+ <h3>Държава и Църква: „симфония“</h3>
+ <p>Отношенията между светската и духовната власт се изразяват с термина <b>„симфония“</b> – съгласие, равноправие и сътрудничество. Василевсът се грижи за „телата“, а патриархът – за „душите“ на поданиците. Коронацията от патриарха прави Църквата посредник между Бога и владетеля.</p>
+ <h3>Обществото</h3>
+ <figure class="side"><img src="kantakouzenos.jpg" width="696" height="847" alt="Йоан VI Кантакузин председателства църковен събор – XIV в." loading="lazy"><figcaption>Йоан VI Кантакузин председателства църковен събор – XIV в.</figcaption></figure>
+ <p>За разлика от затворената феодална система на Запад, византийското общество е <b>динамично</b>: няма кръвнородствена аристокрация, фамилиите се издигат и падат. Аристокрацията дължи богатството си на <b>земята</b>; от X в. се развива военна аристокрация – <b>динати</b>. Духовенството се оглавява от <b>Константинополския патриарх</b>, когото назначава императорът.</p>
+ <p>Нисшите слоеве са чиновниците, търговците, занаятчиите в <b>гилдии</b> и най-многобройната група – <b>селяните</b>. Империята е <b>космополитна</b> – в нея живеят наемници, чужди търговци, роби и евнуси.</p>
+ <div class="pair"><figure><img src="hierarchy.jpg" width="908" height="815" alt="Църковната йерархия" loading="lazy"><figcaption>Църковната йерархия</figcaption></figure><figure><img src="olives.jpg" width="1034" height="845" alt="Бране на маслини – миниатюра, XI в." loading="lazy"><figcaption>Бране на маслини – миниатюра, XI в.</figcaption></figure></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Мерки срещу динатите</b><span class="who2">Константин VII Багренородни</span></div></div><blockquote>„Като видя императорът (Константин Багренородни), че голяма алчност се проявява от страна на ненаситните архонти… и че динатите придобиват имения чрез грабеж… реши да им ги отнеме… решил… да бъдат изгонени безвъзмездно тези богати, които… са закупили или са получили като подарък, или са завзели чрез насилие места и ниви по селата.“</blockquote><p class="src">Из „Продължителя на Теофан“, X в.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Кои са динатите и как се сдобиват със земя?</span></button><div class="ans">богатите земевладелци; купуват, получават като подарък или завземат земи с насилие</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Защо императорът взема мерки срещу тях?</span></button><div class="ans">селяните губят земите си, а държавата губи данъци и войници</div></div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="izpitania" class="rev">
+ <h2><span class="n">V.</span>Изпитания и реформи (VII – IX в.)</h2>
+ <p>През VII в. империята е притисната от авари, славяни, лангобарди, перси и араби, които отнемат <b>Сирия, Палестина и Египет</b>. За да спаси държавата, император <b>Ираклий (610 – 641)</b> въвежда <b>темите</b>:</p>
+ <div class="cards">
+  <div class="card"><div class="t">Управление</div><div class="h">Теми</div><p>Военно-административни области, управлявани от <b>стратези</b> с военна и гражданска власт.</p></div>
+  <div class="card"><div class="t">Армия</div><div class="h">Селяни войници</div><p>Получават земя от държавата срещу задължителна военна служба.</p></div>
+  <div class="card"><div class="t">Език</div><div class="h">Гръцки</div><p>Гръцкият окончателно измества латинския; императорът е „василевс“.</p></div>
+ </div>
+ <div class="pair"><figure><img src="map_heraclius.jpg" width="1024" height="569" alt="Войните на Ираклий с Персия (611 – 628)" loading="lazy"><figcaption>Войните на Ираклий с Персия (611 – 628)</figcaption></figure><figure><img src="heraclius_enamel.jpg" width="1024" height="514" alt="Херувим помага на Ираклий да победи шах Хозрой – емайл, XII в." loading="lazy"><figcaption>Херувим помага на Ираклий да победи шах Хозрой – емайл, XII в.</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо войната с Персия е представена като свещена?</span></button><div class="ans">Персите отнемат Светия кръст от Йерусалим (614), а Ираклий го връща (630).</div></div>
+ <h3>Иконоборството (726 – 843)</h3>
+ <figure class="side"><img src="iconoclasm.jpg" width="744" height="849" alt="Унищожаване на икони – византийски ръкопис, IX в." loading="lazy"><figcaption>Унищожаване на икони – византийски ръкопис, IX в.</figcaption></figure>
+ <p>През VIII в. императорите иконоборци обявяват почитането на икони за <b>идолопоклонничество</b>. Манастири са закривани, а земите им – раздавани на армията. В църкви като <b>„Св. Ирина“</b> в Константинопол образите са заменени с обикновен кръст. Едва през <b>843 г.</b> култът към иконите е възстановен.</p>
+ <figure class="side"><img src="irene.jpg" width="380" height="512" alt="Апсидата на „Св. Ирина“ – кръст вместо образи" loading="lazy"><figcaption>Апсидата на „Св. Ирина“ – кръст вместо образи</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво виждате в апсидата на „Св. Ирина“ и защо?</span></button><div class="ans">Само голям кръст – иконоборците смятат изобразяването на Бог и светците за идолопоклонничество.</div></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Иконоборци срещу иконопочитатели</b><span class="who2">Теофан Изповедник</span></div></div><blockquote>„През 772 г. стратегът на тема Тракезион Михаил… продали всички манастири, и мъжките, и женските, заедно с всички свещени съдове, книги и стада… Събраните пари изпратил на императора. Той изгорил всички книги, писани от монаси и от светите отци… Много монаси погубил с бой с камшик, други – с меч… Накрая не оставил в своята тема нито един човек в монашеска дреха.“</blockquote><p class="src">Теофан Изповедник, „Хронография“, VIII в.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Каква е политиката на иконоборците към монасите?</span></button><div class="ans">продават манастирите, горят книги и реликви, преследват и убиват монаси</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Богословски или политически характер има този конфликт?</span></button><div class="ans">и двата – спор за вярата, но и борба за земите и богатството на манастирите</div></div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="kultura" class="rev">
+ <h2><span class="n">VI.</span>Византийската култура</h2>
+ <p>Византия е <b>мостът</b> между античното наследство и средновековния свят. Нейната култура слива античната и християнската традиция.</p>
+ <h3>Образованието</h3>
+ <figure class="side"><img src="theodosius2.jpg" width="641" height="845" alt="Император Теодосий II – основател на висшето училище (425 г.)" loading="lazy"><figcaption>Император Теодосий II – основател на висшето училище (425 г.)</figcaption></figure>
+ <div class="cards">
+  <div class="card"><div class="t">Начално</div><div class="h">Пропедейя</div><p>Четене, писане и смятане при учител граматист – от 6 – 7 години.</p></div>
+  <div class="card"><div class="t">Средно</div><div class="h">Енкиклос пайдея</div><p>Седемте свободни изкуства: <b>тривиум</b> (граматика, логика, риторика) и <b>квадривиум</b> (аритметика, геометрия, астрономия, музика).</p></div>
+  <div class="card"><div class="t">Висше</div><div class="h">Аудиториум, Магнаура</div><p>425 г. – „Аудиториум“; IX в. – Магнаурската школа; XII в. – първото медицинско училище в Европа.</p></div>
+ </div>
+ <figure class="big"><img src="school.jpg" width="1400" height="718" alt="Византийско висше училище – миниатюра от хрониката на Йоан Скилица, XII в." loading="lazy"><figcaption>Византийско висше училище – миниатюра от хрониката на Йоан Скилица, XII в.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Опишете сцената. Как е организирано обучението?</span></button><div class="ans">Учениците седят около маса с отворени книги; преподавателите водят групите си и обсъждат текстове.</div></div>
+ <h3>Наука и технологии</h3>
+ <figure class="side"><img src="psellos.jpg" width="560" height="552" alt="Михаил Псел (вляво) с император Михаил VII Дука" loading="lazy"><figcaption>Михаил Псел (вляво) с император Михаил VII Дука</figcaption></figure>
+ <p>Византийските учени не само пазят текстовете на Аристотел и Птолемей, но ги развиват. <b>Михаил Псел</b> (XI в.) доказва кълбовидната форма на Земята с наблюдения. <b>Лъв Математик</b> (IX в.) създава <b>светлинен телеграф</b>. <b>„Гръцкият огън“</b> – смес от смола и сяра, изхвърляна през медни сифони, гори дори върху вода и дава на флота надмощие над арабите.</p>
+ <figure class="big"><img src="greekfire.jpg" width="1400" height="717" alt="„Гръцки огън“ – миниатюра от хрониката на Йоан Скилица, XII в." loading="lazy"><figcaption>„Гръцки огън“ – миниатюра от хрониката на Йоан Скилица, XII в.</figcaption></figure>
+ <div class="doc"><div class="dh"><img src="psellos.jpg" width="560" height="552" alt="Михаил Псел"><div><span class="lbl">Документ</span><b>Кълбовидната форма на Земята</b><span class="who2">Михаил Псел</span></div></div><blockquote>„Има много доказателства за кълбовидната форма на Земята. Най-главното е това, че слънцето осветява източните страни по-напред, отколкото тези на запад… Това се доказва и от слънчевото и лунното затъмнение… Когато плаваме по морската шир, пред нас се показват най-напред краищата на планините, а когато се приближим, виждат се и най-ниските части на сушата… Също и по звездите се доказва, че формата на Земята е кълбовидна.“</blockquote><p class="src">Михаил Псел, „За всякаква наука“, XI в.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>С какви доказателства авторът потвърждава кълбовидната форма на Земята?</span></button><div class="ans">изгревът е по-рано на изток, затъмненията, планините при плаване, звездите</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Емпирични или теоретични са аргументите му?</span></button><div class="ans">емпирични – основани на наблюдения</div></div></div>
+ <h3>Архитектура</h3>
+ <p>От IX в. правоъгълната <b>базилика</b> (като „Св. Димитър“ в Солун) отстъпва място на <b>кръстокуполния храм</b> (като „Панагия Халкеон“). В плана му е вписан кръст, а куполът символизира небесната вселена.</p>
+ <div class="pair"><figure><img src="demetrius.jpg" width="888" height="592" alt="Базиликата „Св. Димитър“, Солун" loading="lazy"><figcaption>Базиликата „Св. Димитър“, Солун</figcaption></figure><figure><img src="chalkeon.jpg" width="892" height="592" alt="„Панагия Халкеон“, Солун, XI в." loading="lazy"><figcaption>„Панагия Халкеон“, Солун, XI в.</figcaption></figure></div>
+ <div class="pair"><figure><img src="plan_dem.jpg" width="636" height="496" alt="План на базилика" loading="lazy"><figcaption>План на базилика</figcaption></figure><figure><img src="plan_chalk.jpg" width="792" height="496" alt="План на кръстокуполен храм" loading="lazy"><figcaption>План на кръстокуполен храм</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>По какво се различават двата плана?</span></button><div class="ans">Базиликата е издължен правоъгълник с кораби; кръстокуполният храм е квадрат с вписан кръст и купол в центъра.</div></div>
+ <div class="pair"><figure><img src="sofia_int.jpg" width="656" height="592" alt="Интериорът на „Св. София“" loading="lazy"><figcaption>Интериорът на „Св. София“</figcaption></figure><figure><img src="sofia_recon.jpg" width="1288" height="855" alt="Реконструкция на „Св. София“: 1 – купол, 2 – наос, 3 – апсида" loading="lazy"><figcaption>Реконструкция на „Св. София“: 1 – купол, 2 – наос, 3 – апсида</figcaption></figure></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>„Повест за миналите времена“</b><span class="who2">Пратениците на киевския княз Владимир</span></div></div><blockquote>„И пристигнахме в земята на гърците, и ни въведоха там, където служат на своя Бог, и не знаехме дали сме на небето, или на земята: защото няма такова зрелище и такава красота и не знаем как да разкажем за това – знаем само, че там Бог пребивава с хората и тяхната литургия е най-добра от тази във всички други страни.“</blockquote><p class="src">Руски летопис „Повест за миналите времена“, XII в.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Какво въздействие оказва „Св. София“ на пратениците?</span></button><div class="ans">смятат, че са на небето; Киевска Рус приема християнството от Византия (988)</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Каква е ролята на изкуството за разпространението на православието?</span></button><div class="ans">красотата на храмовете привлича народите към православието</div></div></div>
+ <h3>Живопис: мозайки и икони</h3>
+ <p>Живописта следва строг <b>иконографски канон</b>: образите не са реалистични, а духовни и плоски; <b>златният фон</b> изолира фигурите от реалния свят и символизира божествената светлина. Иконите са наричани <b>„Библия за неграмотните“</b>.</p>
+ <figure class="big"><img src="sofia_mosaic.jpg" width="1165" height="835" alt="Христос с император Константин IX Мономах и императрица Зоя – мозайка, „Св. София“, XI в." loading="lazy"><figcaption>Христос с император Константин IX Мономах и императрица Зоя – мозайка, „Св. София“, XI в.</figcaption></figure>
+ <div class="pair"><figure><img src="christ.jpg" width="616" height="832" alt="Исус Христос – мозайка, „Св. София“, XIII в." loading="lazy"><figcaption>Исус Христос – мозайка, „Св. София“, XIII в.</figcaption></figure><figure><img src="transfig.jpg" width="725" height="870" alt="Преображение Господне – икона от Метеора, XV в." loading="lazy"><figcaption>Преображение Господне – икона от Метеора, XV в.</figcaption></figure><figure><img src="theotokos.jpg" width="843" height="1195" alt="Богородица с Младенеца – „Св. София“, IX в." loading="lazy"><figcaption>Богородица с Младенеца – „Св. София“, IX в.</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо е използван златен фон? Реалистични ли са образите?</span></button><div class="ans">Златото е божествената светлина; образите не са реалистични – показват духовния, а не земния свят.</div></div>
+ <div class="pair"><figure><img src="copying.jpg" width="660" height="855" alt="Преписване на книги – миниатюра, XI в." loading="lazy"><figcaption>Преписване на книги – миниатюра, XI в.</figcaption></figure><figure><img src="gospel.jpg" width="729" height="855" alt="Обковка на Евангелие, X в." loading="lazy"><figcaption>Обковка на Евангелие, X в.</figcaption></figure><figure><img src="codex.jpg" width="1195" height="870" alt="Илюстрован кодекс, XIV в." loading="lazy"><figcaption>Илюстрован кодекс, XIV в.</figcaption></figure></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="zalez" class="rev">
+ <h2><span class="n">VII.</span>Възход и залез (IX – XV в.)</h2>
+ <figure class="side"><img src="basil2.jpg" width="720" height="894" alt="Император Василий II Българоубиец – миниатюра от „Минология“, XI в." loading="lazy"><figcaption>Император Василий II Българоубиец – миниатюра от „Минология“, XI в.</figcaption></figure>
+ <p>При <b>Македонската династия (867 – 1056)</b> Византия достига втория си голям възход. <b>Василий II (976 – 1025)</b> покорява Българското царство (<b>1018 г.</b>) и пълни съкровищницата. Златната монета <b>номизма</b> („безант“) става „доларът“ на Средновековието.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо императорът е представен като победоносен воин?</span></button><div class="ans">Прославен е с военните си победи; в краката му са покорените народи.</div></div>
+ <figure class="big"><img src="map1025.jpg" width="1400" height="812" alt="Византийската империя при смъртта на Василий II (1025)" loading="lazy"><figcaption>Византийската империя при смъртта на Василий II (1025)</figcaption></figure>
+ <h3>Бавното отслабване (XI – XII в.)</h3>
+ <div class="pair"><figure><img src="manzikert.jpg" width="415" height="439" alt="Битката при Манцикерт (1071) – миниатюра, XV в." loading="lazy"><figcaption>Битката при Манцикерт (1071) – миниатюра, XV в.</figcaption></figure><figure><img src="map1081.jpg" width="550" height="375" alt="Византия в края на XI в." loading="lazy"><figcaption>Византия в края на XI в.</figcaption></figure></div>
+ <p><b>1071 г.</b> – при Манцикерт селджукските турци разгромяват византийците и завземат вътрешността на Мала Азия – главния източник на войници и данъци. Император <b>Алексий I Комнин</b> освобождава венецианските търговци от мита и такси – търговията минава в ръцете на <b>Венеция и Генуа</b>.</p>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Привилегии за венецианските търговци</b><span class="who2">Анна Комнина</span></div></div><blockquote>„Василевсът (Алексий Комнин)… заповядва всяка година една огромна сума в злато от императорската хазна да бъде изсипвана върху всички църкви във Венето… но основното бяха привилегиите за тяхната търговия във всички области на Ромейската империя, така че те да могат да търгуват свободно в своя полза, без да плащат нито за мито, нито за каквато и да била друга такса.“</blockquote><p class="src">Анна Комнина, „Алексиада“, XII в.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>В какво се състоят привилегиите на Венеция?</span></button><div class="ans">свободна търговия в цялата империя без мита и такси</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Защо привилегиите отслабват империята?</span></button><div class="ans">приходите намаляват, а търговията и богатството минават в ръцете на Венеция</div></div></div>
+ <h3>Катастрофата от 1204 г. и краят</h3>
+ <p>През <b>1204 г.</b> Венеция отклонява Четвъртия кръстоносен поход към Константинопол. Латинците превземат и опожаряват града. Империята се разпада на гръцки държави – <b>Никейска империя, Епирско деспотство, Трапезундска империя</b>. През <b>1261 г.</b> Михаил VIII Палеолог възстановява Византия, но тя никога не възвръща мощта си. На <b>29 май 1453 г.</b> Константинопол пада под ударите на султан <b>Мехмед II Завоевателя</b>.</p>
+ <div class="pair"><figure><img src="sack1204.jpg" width="752" height="850" alt="Превземането на Константинопол през 1204 г. – Тинторето" loading="lazy"><figcaption>Превземането на Константинопол през 1204 г. – Тинторето</figcaption></figure><figure><img src="map1204.jpg" width="1052" height="860" alt="Латинската империя и гръцките държави, 1204 – 1261 г." loading="lazy"><figcaption>Латинската империя и гръцките държави, 1204 – 1261 г.</figcaption></figure></div>
+ <div class="pair"><figure><img src="fall1453.jpg" width="800" height="616" alt="Османците превземат Константинопол – миниатюра, XV в." loading="lazy"><figcaption>Османците превземат Константинопол – миниатюра, XV в.</figcaption></figure><figure><img src="eagle.jpg" width="559" height="610" alt="Двуглавият орел – последният герб на Византия" loading="lazy"><figcaption>Двуглавият орел – последният герб на Византия</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Кой наследява двуглавия орел след 1453 г.?</span></button><div class="ans">Московското княжество – „Третият Рим“.</div></div>
+ <div class="deck" id="deck">
+  <div class="hd"><b>От империя към общност (XIII – XV в.)</b><span id="cnt" style="font-size:15px;color:var(--soft)">1 / 12</span></div>
+  <div class="stage" id="stage"></div>
+  <div class="ctr"><button id="prev" aria-label="Предишен слайд">‹</button><div class="dots" id="dots"></div><button id="next" aria-label="Следващ слайд">›</button></div>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="obshtnost" class="rev">
+ <h2><span class="n">VIII.</span>Византийската православна общност</h2>
+ <figure class="side"><img src="map14.jpg" width="552" height="704" alt="Източна Европа и Балканите през XIV в." loading="lazy"><figcaption>Източна Европа и Балканите през XIV в.</figcaption></figure>
+ <p>Въпреки че държавата пада, нейният културен и духовен модел живее. Чрез християнизацията и мисионерското дело империята изгражда <b>Византийската общност</b>: <b>България, Сърбия, Киевска Рус</b> (по-късно Московското княжество), <b>Грузия, Влахия и Молдова</b>. Във Влахия и Молдова държавен и книжовен език е <b>старобългарският</b>.</p>
+ <p>Учените бежанци от Константинопол пренасят древните ръкописи в Италия и дават тласък на <b>Ренесанса</b>.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Посочете държавите от византийската общност. Кое ги обединява?</span></button><div class="ans">България, Сърбия, Русия, Грузия, Влахия, Молдова – православието, византийското изкуство и старобългарската писменост.</div></div>
+ <figure class="big"><img src="sanmarco.jpg" width="928" height="488" alt="Византийски мозайки в катедралата „Сан Марко“, Венеция" loading="lazy"><figcaption>Византийски мозайки в катедралата „Сан Марко“, Венеция</figcaption></figure>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="kraj" class="rev">
+ <h2><span class="n">IX.</span>Обобщение</h2>
+ <p>Византийската империя съществува <b>1123 години</b> като мост между Древността и Новото време, обединявайки римското право, гръцката просвета и православната вяра.</p>
+ <div class="tw"><table>
+  <tr><th>Година</th><th>Събитие</th></tr>
+  <tr><td>330</td><td>Константинопол става столица</td></tr>
+  <tr><td>395</td><td>Разделяне на Римската империя</td></tr>
+  <tr><td>527 – 565</td><td>Юстиниан I; 534 г. – сборникът от закони; „Св. София“</td></tr>
+  <tr><td>610 – 641</td><td>Ираклий – темите</td></tr>
+  <tr><td>726 – 843</td><td>Иконоборството</td></tr>
+  <tr><td>867 – 1056</td><td>Македонската династия; 1018 г. – Василий II покорява България</td></tr>
+  <tr><td>1071</td><td>Битката при Манцикерт</td></tr>
+  <tr><td>1204</td><td>Четвъртият кръстоносен поход превзема Константинопол</td></tr>
+  <tr><td>1261</td><td>Михаил VIII Палеолог възстановява Византия</td></tr>
+  <tr><td>29 май 1453</td><td>Мехмед II превзема Константинопол</td></tr>
+ </table></div>
+ <h3>Основни понятия</h3>
+ <div class="cpt"><button><b>ромеи</b><span>Натиснете за обяснение</span><em>„римляни“ – така се наричат жителите на Византия</em></button><button><b>василевс</b><span>Натиснете за обяснение</span><em>гръцката титла на византийския император</em></button><button><b>ойкуменизъм</b><span>Натиснете за обяснение</span><em>идеята за власт на василевса над целия християнски свят</em></button><button><b>симфония</b><span>Натиснете за обяснение</span><em>съгласие и сътрудничество между държава и Църква</em></button><button><b>теми</b><span>Натиснете за обяснение</span><em>военно-административни области със селяни войници</em></button><button><b>иконоборство</b><span>Натиснете за обяснение</span><em>движение срещу почитането на иконите (726 – 843)</em></button><button><b>динати</b><span>Натиснете за обяснение</span><em>силни земевладелци – военна аристокрация</em></button><button><b>иконографски канон</b><span>Натиснете за обяснение</span><em>строги правила за изобразяване на свещените образи</em></button></div>
+ <h3>Кой го е казал?</h3>
+ <div class="quotes">
+  <button class="qt" data-w="Прокопий Кесарийски за „Св. София“">„…като златен похлупак, спуснат от небето…“<span class="who"></span></button>
+  <button class="qt" data-w="императрица Теодора за Юстиниан">„Не привежда в изпълнение нито едно решение, преди да се посъветва с мен.“<span class="who"></span></button>
+  <button class="qt" data-w="пратениците на княз Владимир („Повест за миналите времена“)">„Не знаехме дали сме на небето, или на земята.“<span class="who"></span></button>
+  <button class="qt" data-w="Касия, поетеса и монахиня, IX в.">„Ненавиждам невежеството, като Юда.“<span class="who"></span></button>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="vaprosi" class="rev">
+ <h2><span class="n">X.</span>Въпроси за проверка</h2>
+ <p style="color:var(--soft);font-style:italic">Отговорете устно, после натиснете въпроса, за да видите отговора.</p>
+ <div id="qs"></div>
+ <h3>Още материали (NotebookLM)</h3>
+ <div class="links">
+  <a href="https://notebook.google.com/notebook/f2a19dae-2219-41db-adcf-d22a8682a19f/artifact/bc08d320-78db-4301-881b-8aefec4433fb" target="_blank" rel="noopener">Материал 1<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/f2a19dae-2219-41db-adcf-d22a8682a19f/artifact/787a38c9-b84e-4126-9279-a46add253b96" target="_blank" rel="noopener">Материал 2<span>Отваря се в NotebookLM</span></a>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<footer>Византийската империя · урок по История и цивилизации</footer>
+</main>
+<div id="lb"><img alt=""></div>
+
+<script>
+{
+let lock=0;
+const Q=[
+["Защо Източната Римска империя оцелява след 476 г.?","По-богати градове, търговия, гъсто население и <i>непревземаема столица</i> – Константинопол."],
+["Какви са приносите на Юстиниан I?","Походи на запад (533, 550, 552 г.), <i>сборникът от закони (534)</i>, храмът <i>„Св. София“</i>."],
+["Какво е „симфония“?","Съгласие и сътрудничество между <i>василевса и патриарха</i> – държава и Църква."],
+["Какви са темите и кой ги въвежда?","Военно-административни области със <i>селяни войници</i>; въвежда ги <i>Ираклий</i>."],
+["Какво е иконоборството и кога завършва?","Борба срещу почитането на иконите (726 – <i>843 г.</i>)."],
+["Какви са степените на образованието във Византия?","<i>Начално</i> (пропедейя), <i>средно</i> (седемте свободни изкуства), <i>висше</i> (Аудиториум, Магнаура)."],
+["Какво е „гръцкият огън“?","Запалителна смес от смола и сяра, изхвърляна през медни сифони; гори и върху вода."],
+["С какво кръстокуполният храм се различава от базиликата?","В плана е вписан <i>кръст</i>, а в центъра се издига <i>купол</i>."],
+["Кои събития отслабват Византия през XI – XIII в.?","<i>Манцикерт (1071)</i>, привилегиите на Венеция, <i>превземането на Константинопол (1204)</i>."],
+["Кои държави влизат във Византийската общност?","България, Сърбия, Киевска Рус/Москва, Грузия, Влахия, Молдова."]
+];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="qa"><button aria-expanded="false"><span class="num">${i+1}</span><span>${q[0]}</span></button><div class="ans">${q[1]}</div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.wl button').forEach(b=>b.addEventListener('click',()=>{const n=b.querySelector('.nm');const q=n.textContent;const o=b.classList.toggle('open');if(o){n.dataset.q=q;n.textContent=n.dataset.n}else n.textContent=n.dataset.q}));
+document.querySelectorAll('.pyr button,.cpt button').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+const HINT='Кой го е казал? Натиснете';
+document.querySelectorAll('.qt').forEach(b=>{const w=b.querySelector('.who');w.textContent=HINT;b.addEventListener('click',()=>{const o=b.classList.toggle('open');w.textContent=o?'— '+b.dataset.w:HINT})});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();lock=Date.now()+1200;scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:document.querySelector('nav').offsetHeight+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+const N=12,stage=document.getElementById('stage'),dots=document.getElementById('dots'),cnt=document.getElementById('cnt');let cur=0;
+stage.innerHTML=Array.from({length:N},(_,i)=>`<img src="s-${i+1}.jpg" alt="Слайд ${i+1}" loading="lazy"${i?'':' class="on"'}>`).join('');
+dots.innerHTML=Array.from({length:N},(_,i)=>`<button aria-label="Слайд ${i+1}"${i?'':' class="on"'}></button>`).join('');
+const imgs=stage.querySelectorAll('img'),db=dots.querySelectorAll('button');
+const go=i=>{cur=(i+N)%N;imgs.forEach((m,k)=>m.classList.toggle('on',k===cur));db.forEach((d,k)=>d.classList.toggle('on',k===cur));cnt.textContent=(cur+1)+' / '+N};
+document.getElementById('prev').addEventListener('click',()=>go(cur-1));
+document.getElementById('next').addEventListener('click',()=>go(cur+1));
+db.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('figure')||t.closest('.stage')||t.closest('.doc'))){lbi.src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight'&&!lb.classList.contains('on'))go(cur+1);if(e.key==='ArrowLeft'&&!lb.classList.contains('on'))go(cur-1)});
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&Date.now()>lock){const n=document.getElementById('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}})}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>navObs.observe(s));
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>
