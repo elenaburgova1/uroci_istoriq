@@ -1,14 +1,393 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Раждането на една нова държава</title>
-  <meta http-equiv="refresh" content="0; url=https://claude.ai/artifact/7hLMGgA3EcUhr3AFwgZWQf">
-  <link rel="canonical" href="https://claude.ai/artifact/7hLMGgA3EcUhr3AFwgZWQf">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Раждането на една нова държава</title>
+<meta name="claude:search" content="Интерактивна урочна страница по история за раждането на САЩ – от 13-те колонии до Конституцията, на пергаментов фон. Ученикът превърта разделите, отваря отговори на въпроси, разглежда карти, картини, документи и слайдове. Подобна на онлайн учебник или урок с документи и въпроси.">
+<style>
+:root{color-scheme:light;--bg:#f3e9d2;--paper:#faf4e4;--ink:#1a1612;--soft:#4a3f33;--wine:#7a1f1f;--gold:#b08a3e;--line:#d8c7a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{animation:none!important}}
+body{margin:0;color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip;background:var(--bg) radial-gradient(ellipse at 50% 0,#fbf3dc 0,transparent 70%) fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 160px rgba(120,80,30,.28);z-index:0}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--wine);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,233,210,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--wine);color:#fff}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:0 18px 60px}
+h1{font-size:clamp(40px,7.5vw,76px);line-height:1.02;margin:.15em 0;font-weight:normal}
+.orn{color:var(--gold);font-size:26px;letter-spacing:.4em;margin:14px 0}
+.start{display:inline-block;margin-top:18px;padding:12px 26px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;border-radius:30px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,46px);margin:28px 0;box-shadow:0 2px 0 #e6d6b0,0 10px 30px rgba(90,60,20,.1)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:normal;margin:0 0 .6em;text-wrap:balance}
+h2 .n{display:block;font-size:16px;color:var(--wine);font-style:italic;margin-bottom:6px}
+h3{font-size:23px;font-weight:normal;font-style:italic;color:var(--wine);margin:1.4em 0 .5em;clear:both}
+b,strong{color:#000}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}
+.goals{background:#f1e4c3;border-left:4px solid var(--gold);padding:14px 20px;margin-top:18px;border-radius:0 6px 6px 0}
+figure{margin:26px 0}
+figure img{width:100%;height:auto;display:block;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);cursor:zoom-in;border-radius:2px;background:#fff}
+figcaption{font-size:15px;color:var(--soft);text-align:center;font-style:italic;margin-top:10px}
+.big{margin-left:clamp(-60px,-6vw,0px);margin-right:clamp(-60px,-6vw,0px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0}
+.card{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card .t{font-size:13px;color:var(--wine);font-style:italic}
+.card .h{font-size:20px;margin:2px 0 6px}
+.card p{margin:0;font-size:16px}
+button{font:inherit;cursor:pointer}
+.stage{position:relative;aspect-ratio:1376/768;background:#111;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 24px rgba(60,40,10,.25);overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;cursor:zoom-in}
+.stage img.on{opacity:1}
+.deck{margin:26px 0}
+.deck .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.deck .hd b{font-weight:normal;font-size:20px;font-style:italic;color:var(--wine)}
+.ctr{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.ctr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);background:#fff;color:var(--wine);font-size:20px}
+.ctr button:hover{background:var(--wine);color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots button{width:13px;height:13px;padding:0;border-radius:50%;border:1px solid var(--wine);background:transparent}
+.dots button.on{background:var(--wine)}
+.qa{margin:14px 0;border:1px solid var(--line);border-radius:6px;background:#fff9ea;overflow:hidden;clear:both}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:14px 18px;font-size:17px;color:var(--ink);display:flex;gap:12px;align-items:flex-start;min-height:44px}
+.qa button .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:14px}
+.qa button:after{content:"＋";margin-left:auto;color:var(--wine)}
+.qa.open button:after{content:"－"}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;padding:0 18px 0 58px;font-size:16px;color:#2b2016}
+.qa.open .ans{max-height:500px;padding-bottom:16px}
+.qa .ans i{color:var(--wine)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:16px 0}
+.qt{background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:18px;text-align:left;font-size:17px;font-style:italic;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.qt .who{font-style:normal;color:var(--wine);margin-top:12px;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{flex:1 1 220px;display:block;padding:16px 18px;border:1.5px solid var(--wine);border-radius:8px;color:var(--wine);text-decoration:none;background:#fff9ea}
+.links a:hover{background:var(--wine);color:#fff}
+.links a span{display:block;font-size:14px;font-style:italic;opacity:.85}
+.top{display:block;text-align:right;font-size:15px;margin-top:20px;clear:both}.top a{color:var(--wine)}
+.rev{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+#lb{position:fixed;inset:0;background:rgba(15,10,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;box-shadow:0 0 40px #000}
+footer{text-align:center;color:var(--soft);font-size:14px;font-style:italic;padding:10px 0 40px}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#2a1a10}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%,rgba(20,12,6,.25) 45%,rgba(20,12,6,.88) 100%)}
+.hero .box{position:relative;z-index:1;padding:0 20px clamp(26px,5vw,56px);max-width:900px}
+.hero .k{color:#f6e3b4;text-shadow:0 1px 6px #000;font-size:16px}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{color:#f3e6c8;text-shadow:0 1px 8px #000;font-size:19px;font-style:italic;max-width:640px;margin:10px auto 0}
+.hero .orn{color:#d9b36a}
+.hero .start{color:#fff;border-color:#f0d9a0}.hero .start:hover{background:#f0d9a0;color:#2a1a10}
+.hero .cap{position:absolute;z-index:1;right:12px;top:10px;font-size:13px;font-style:italic;color:#f3e6c8;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:12px;max-width:70%}
+.hero .who{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hero .who span{font-size:14px;border:1px solid rgba(240,217,160,.6);border-radius:16px;padding:3px 12px;color:#f3e6c8}
+figure.side{float:right;width:min(38%,300px);margin:4px 0 16px 24px}
+figure.side.l{float:left;margin:4px 24px 16px 0}
+section:after{content:"";display:block;clear:both}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin:22px 0;clear:both}
+.pair figure{margin:0}.pair img{aspect-ratio:3/4;object-fit:cover}
+.doc{clear:both;background:#efe2bf;border:1px solid #cdb37a;border-radius:6px;padding:22px clamp(16px,3vw,30px);margin:28px 0;box-shadow:inset 0 0 40px rgba(150,110,40,.18)}
+.doc .dh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.doc .dh img{width:72px;height:88px;object-fit:cover;border-radius:50%/42%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none;cursor:zoom-in;background:#fff}
+.doc .lbl{display:block;font-size:13px;color:var(--wine);font-style:italic}
+.doc .dh b{display:block;font-size:21px;font-weight:normal;line-height:1.25}
+.doc .who2{font-size:15px;color:var(--soft)}
+.doc blockquote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--wine);font-size:17px;line-height:1.7;font-style:italic}
+.doc .src{text-align:right;font-size:14px;font-style:italic;color:var(--soft);margin:8px 0 14px}
+.doc .qh{font-weight:bold;margin:0 0 4px}
+.doc .qa{background:#fbf5e3}
+.who-game{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start;margin:24px 0;clear:both}
+.who-game figure{margin:0}
+.wl button{display:block;width:100%;text-align:left;min-height:44px;margin:0 0 8px;padding:10px 14px;border:1px solid var(--line);border-radius:6px;background:#fff9ea;font-size:16px;color:var(--ink)}
+.wl button b{color:var(--wine);margin-right:6px}
+.wl button .h{display:none;font-size:15px;color:var(--soft)}
+.wl button.open .h{display:block}.wl button .nm{color:var(--soft);font-style:italic}.wl button.open .nm{color:var(--ink);font-style:normal;font-weight:bold}
+/* пирамида */
+.pyr{margin:24px auto;max-width:620px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pyr button{border:0;color:#fff;padding:12px 16px;text-align:center;font-size:17px;border-radius:4px;min-height:48px}
+.pyr button small{display:none;font-size:15px;font-style:italic;margin-top:4px}
+.pyr button.open small{display:block}
+.pyr .l1{width:34%;background:#7a1f1f}.pyr .l2{width:56%;background:#8a6a2a}.pyr .l3{width:78%;background:#4a5a3a}.pyr .l4{width:100%;background:#4a3f33}
+.pyr p{font-size:15px;color:var(--soft);font-style:italic;text-align:center;margin:6px 0 0}
+/* таблица */
+.tw{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;background:#fff9ea}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+th{background:#efe2bf;font-weight:normal;color:var(--wine);font-style:italic}
+td:first-child{font-weight:bold;width:20%}
+.cpt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:18px 0}
+.cpt button{text-align:left;background:#fff9ea;border:1px solid var(--line);border-radius:6px;padding:14px 16px;color:var(--ink);min-height:44px}
+.cpt button b{display:block;color:var(--wine);font-weight:normal;font-size:19px}
+.cpt button span{display:block;font-size:15px;color:var(--soft);font-style:italic}
+.cpt button em{display:none;font-style:normal;font-size:16px;margin-top:6px}
+.cpt button.open em{display:block}.cpt button.open span{display:none}
+.operas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.operas span{background:#fff9ea;border:1px solid var(--gold);border-radius:20px;padding:6px 14px;font-style:italic}
+@media(max-width:700px){body{font-size:17px}figure.side,figure.side.l{float:none;width:100%;max-width:340px;margin:16px auto}.who-game{grid-template-columns:1fr}.big{margin:20px 0}section{padding:20px 16px}}
+.pair img{aspect-ratio:auto;object-fit:contain;height:auto;width:100%}
+.pyr .l0{width:22%;background:#3a2a5a}
+.pyr .l1{width:40%}.pyr .l2{width:60%}.pyr .l3{width:80%}
+</style>
 </head>
-<body style="font-family: system-ui, sans-serif; text-align: center; padding: 3rem 1rem;">
-  <p>Отваряне на урока „Раждането на една нова държава“…</p>
-  <p>Ако не се отвори, <a href="https://claude.ai/artifact/7hLMGgA3EcUhr3AFwgZWQf">натисни тук</a>.</p>
+<body>
+<div id="prog"></div>
+<header id="top" class="hero">
+ <img src="declaration.jpg" alt="„Бащите основатели“ представят Декларацията за независимост" style="object-position:50% 55%">
+ <span class="cap">Джон Тръмбъл – „Декларацията за независимост“ (1819)</span>
+ <div class="box">
+  <div class="k">История и цивилизации</div>
+  <h1>Раждането на една нова държава</h1>
+  <div class="k" style="font-size:18px;font-style:italic;margin-top:6px">Елена Бургова, ЕГ „Пловдив“</div>
+  <div class="orn">✦ ✦ ✦</div>
+  <p>От 13 разпокъсани колонии до първата модерна президентска република – Съединените американски щати (1607 – 1791)</p>
+  <div class="who"><span>Вашингтон</span><span>Джеферсън</span><span>Франклин</span><span>Патрик Хенри</span></div>
+  <a class="start" href="#vavedenie">Започваме ↓</a>
+ </div>
+</header>
+<nav><div class="in" id="nav">
+ <a href="#vavedenie">Въведение</a><a href="#kolonii">13-те колонии</a><a href="#sever">Север и Юг</a><a href="#konflikt">Конфликтът</a><a href="#voina">Войната</a><a href="#deklaracia">Декларацията</a><a href="#konstitucia">Конституцията</a><a href="#kraj">Обобщение</a><a href="#vaprosi">Въпроси</a>
+</div></nav>
+<main>
+
+<section id="vavedenie" class="rev">
+ <h2><span class="n">I.</span>Въведение</h2>
+ <figure class="side"><img src="spirit.jpg" width="574" height="700" alt="„Духът на 1776 г.“ – Арчибалд Уилард" loading="lazy"><figcaption>„Духът на 1776 г.“ – Арчибалд Уилард</figcaption></figure>
+ <p>Представете си как през една пролетна утрин на <b>1607 г.</b> три малки английски кораба пускат котва на диви американски брегове. Шепа преселници слизат на сушата, за да оцеляват сред непознати болести и сурови условия. Само век и половина по-късно техните потомци дръзват да се опълчат на най-могъщата империя в света, извоюват своята свобода и създават <b>първата модерна президентска република</b> с конституция, действаща и до днес!</p>
+ <p>В този урок ще проследим как от 13 разпокъсани колонии се ражда нова световна сила.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Разгледайте картината „Духът на 1776 г.“. Какво настроение предава тя? Защо художникът рисува хора от три поколения?</span></button><div class="ans">Смелост, решителност, единство: старец, мъж и момче вървят с барабани и флейта пред войската – целият народ, стари и млади, се бори за свобода.</div></div>
+ <div class="goals"><p><b>След урока ще можете да:</b></p><ul>
+  <li><b>Анализирате</b> икономическите, религиозните и обществените разлики между Северните и Южните колонии.</li>
+  <li><b>Обясните</b> причините за конфликта с Великобритания и лозунга „Няма данъци без представителство“.</li>
+  <li><b>Проследите</b> ключовите събития от Войната за независимост и принципите на Декларацията от 1776 г.</li>
+  <li><b>Разгледате</b> държавното устройство на САЩ, разделението на властите и правата по Конституцията от 1787 г.</li>
+ </ul></div>
+</section>
+
+<section id="kolonii" class="rev">
+ <h2><span class="n">II.</span>Заселването на Тринайсетте колонии</h2>
+ <p>Докато Испания и Португалия завладяват Централна и Южна (Латинска) Америка, колонизирането на <b>Северна Америка</b> е дело на <b>Англия</b>. През <b>1607 г.</b> около 100 колонисти основават форта <b>Джеймстаун</b> във Вирджиния, наречен в чест на крал Джеймс I. Европейците са очаровани: ягоди, четири пъти по-големи от английските, нежни стриди, огромни есетри, невиждани плодове.</p>
+ <p>През <b>1620 г.</b> корабът <b>„Мейфлауър“</b> превозва група пуритани (пилигрими), които търсят свобода за своята вяра и основават колонии в Нова Англия. Към средата на XVIII век по Атлантическото крайбрежие вече се простират <b>13 английски колонии</b>.</p>
+ <figure class="big"><img src="mayflower.jpg" width="1200" height="616" alt="Корабът „Мейфлауър“ – худ. Уилям Халсал" loading="lazy"><figcaption>Корабът „Мейфлауър“ – худ. Уилям Халсал</figcaption></figure>
+ <h3>Защо хората прекосяват океана?</h3>
+ <div class="cards">
+  <div class="card"><div class="t">Религиозни причини</div><div class="h">Свобода за вярата</div><p>Пуритани и други протестанти бягат от <b>религиозни преследвания</b> в Европа.</p></div>
+  <div class="card"><div class="t">Икономически причини</div><div class="h">Нов шанс</div><p>Селяни, загубили земята си, търсят прехрана; изпратени са и престъпници, годни за работа.</p></div>
+  <div class="card"><div class="t">Социални причини</div><div class="h">Труд срещу билет</div><p>Бедните плащат пътуването си, като служат като <b>слуги 4 – 7 години</b>, после стават свободни фермери.</p></div>
+ </div>
+ <figure class="big"><img src="embarkation.jpg" width="1271" height="831" alt="Пилигримите на кораба преди отплаването – худ. Робърт Уир, 1843 г." loading="lazy"><figcaption>Пилигримите на кораба преди отплаването – худ. Робърт Уир, 1843 г.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Детективи на картината: какво правят хората на кораба? Какво символизира дъгата вляво?</span></button><div class="ans">Молят се – пасторът държи отворена Библия. Дъгата е знак за надежда и Божия закрила – новото начало.</div></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Споразумението от „Мейфлауър“ (1620)</b><span class="who2">Пилигримите, преди да слязат на брега</span></div></div><blockquote>„Ние … се обединяваме в гражданско политическо тяло, за по-добър ред и опазване … и по силата на това ще създаваме … такива справедливи и равни закони … каквито бъдат сметнати за най-подходящи и удобни за общото благо на колонията.“</blockquote><p class="src">Споразумението от „Мейфлауър“, 1620 г.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Кой израз е ключов за бъдещото устройство на колонията?</span></button><div class="ans">„справедливи и равни закони“ – първото споразумение за самоуправление в английска Америка</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Какво очакват колонистите от живота в новата земя?</span></button><div class="ans">ред, сигурност, равенство пред закона и общо благо – да се управляват сами</div></div></div>
+ <figure class="side"><img src="map.jpg" width="700" height="1000" alt="Тринайсетте колонии в средата на XVIII в." loading="lazy"><figcaption>Тринайсетте колонии в средата на XVIII в.</figcaption></figure>
+ <h3>Колонистите и индианците</h3>
+ <p>Отначало колонистите се учат от индианците да отглеждат <b>царевица и картофи</b>, да дълбаят лодки и да правят ски. Скоро обаче сблъсъците за земя и ловни полета, както и пренесените непознати <b>болести</b>, довеждат до трагичното унищожение на по-голямата част от коренното население. За всеки убит индианец в колониите се плащат от 50 до 100 паунда.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Разгледайте картата. Къде са разположени колониите и защо не се разширяват на запад?</span></button><div class="ans">На тясна ивица по Атлантическото крайбрежие; на запад са Апалачите и земите на индианците, а Англия забранява заселването там.</div></div>
+ <div class="pair"><figure><img src="penn.jpg" width="1600" height="1136" alt="Уилям Пен сключва договор с индианците – худ. Бенджамин Уест" loading="lazy"><figcaption>Уилям Пен сключва договор с индианците – худ. Бенджамин Уест</figcaption></figure><figure><img src="chief.jpg" width="956" height="657" alt="Индиански вожд – худ. Хенри Фарни" loading="lazy"><figcaption>Индиански вожд – худ. Хенри Фарни</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Сравнете двете картини. Как се променят отношенията между белите и индианците?</span></button><div class="ans">При Пен – мирни преговори и търговия (открити жестове, подаръци); по-късно индианците губят земята си и са изтласкани – вождът стои сам, с пушка, сред празната прерия.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="sever" class="rev">
+ <h2><span class="n">III.</span>Северът срещу Юга</h2>
+ <p>С течение на времето между отделните региони се оформят ярки стопански и обществени различия. <b>Климатът и природата</b> са в основата на различното им развитие.</p>
+ <figure class="big"><img src="info.jpg" width="2200" height="1228" alt="Инфографика: Северът срещу Юга. Натиснете, за да увеличите." loading="lazy"><figcaption>Инфографика: Северът срещу Юга. Натиснете, за да увеличите.</figcaption></figure>
+ <div class="cards">
+  <div class="card"><div class="t">Северните колонии</div><div class="h">Нова Англия</div><p>Пуритани; свободни семейни ферми; корабостроене, риболов, занаяти и търговия около пристанища като <b>Бостън</b>.</p></div>
+  <div class="card"><div class="t">Средните колонии</div><div class="h">Ню Йорк, Пенсилвания</div><p>„Житницата“ на колониите – пшеница и царевица; голямо разнообразие от народи и вери (квакери в Пенсилвания).</p></div>
+  <div class="card"><div class="t">Южните колонии</div><div class="h">Вирджиния, Каролина, Джорджия</div><p>Огромни <b>плантации</b> за тютюн, ориз, индиго и памук; масов внос на <b>роби от Африка</b>.</p></div>
+ </div>
+ <div class="pair"><figure><img src="farm_north.jpg" width="1600" height="995" alt="Семейство заселници във фермата си, Пенсилвания, ок. 1700 г." loading="lazy"><figcaption>Семейство заселници във фермата си, Пенсилвания, ок. 1700 г.</figcaption></figure><figure><img src="slaves_south.jpg" width="1600" height="1062" alt="Роби посрещат семейството на плантатора, Вирджиния, ок. 1700 г." loading="lazy"><figcaption>Роби посрещат семейството на плантатора, Вирджиния, ок. 1700 г.</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какъв тип стопанство виждате на първото изображение? Докажете с аргументи.</span></button><div class="ans">Семейна ферма на Севера: дървена къща, малко поле, добитък – собственикът работи сам със семейството си.</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Сравнете живота на семейството на плантатора с живота на робите.</span></button><div class="ans">Плантаторът е богат, елегантно облечен, пристига с кутия и слуги; робите живеят в колиби, без свобода, и работят за господаря.</div></div>
+ <h3>Структурата на колониалното общество</h3>
+ <div class="pyr">
+  <button class="l0">Губернатор<small>представител на краля – върховната власт в колонията</small></button>
+  <button class="l1">Плантатори<small>богатите собственици на плантации в южните колонии</small></button>
+  <button class="l2">Свободни фермери<small>обработват своята земя със семейството си – най-многобройни на Север</small></button>
+  <button class="l3">Занаятчии и слуги<small>бедни преселници, служат 4 – 7 години срещу пътуването</small></button>
+  <button class="l4">Роби<small>чернокожи от Африка – могат да бъдат купувани, продавани и убивани безнаказано</small></button>
+  <p>Натиснете всяко ниво. Сравнете с обществото в Европа – какво липсва в колониите?</p>
+ </div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво липсва в колониалното общество в сравнение с европейското?</span></button><div class="ans">Няма наследствена аристокрация и могъщо духовенство на върха; вместо това – губернатор и богати плантатори.</div></div>
+ <figure class="big"><img src="plantation.jpg" width="1200" height="796" alt="Плантация за памук – худ. Уилям Уокър, 1883 г." loading="lazy"><figcaption>Плантация за памук – худ. Уилям Уокър, 1883 г.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Кой работи и кой надзирава на плантацията? Как памукът стига до пазара?</span></button><div class="ans">Чернокожите роби берат памука, белият надзирател ги наблюдава; памукът се пресова на бали, товари се на каруци и параходът го откарва.</div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="konflikt" class="rev">
+ <h2><span class="n">IV.</span>Изостряне на конфликта: „Няма данъци без представителство!“</h2>
+ <figure class="side"><img src="boston.jpg" width="1034" height="800" alt="Пристанището на Бостън – най-голямото в колониите" loading="lazy"><figcaption>Пристанището на Бостън – най-голямото в колониите</figcaption></figure>
+ <p>Великобритания (<b>метрополията</b>) разглежда колониите като източник на евтини <b>суровини</b> и <b>пазар</b> за своите стоки. В Лондон умишлено се спъва местното производство – забранява се преработката на вълна и изработването на желязни продукти.</p>
+ <p>Идеите на Просвещението проникват в Америка – <b>Джон Лок</b> учи, че държавата трябва да пази живота, свободата и собствеността. <b>Бенджамин Франклин</b> говори за общите интереси на всички „американци“.</p>
+ <p>След скъпоструващата <b>Седемгодишна война (1756 – 1763)</b> Лондон налага нови данъци:</p>
+ <div class="cards">
+  <div class="card"><div class="t">1765 г.</div><div class="h">Гербовият налог</div><p>Данък върху всички печатни издания, книги, вестници и дори карти за игра.</p></div>
+  <div class="card"><div class="t">1773 г.</div><div class="h">Законът за чая</div><p>Монопол върху търговията с чай за британската Източноиндийска компания.</p></div>
+  <div class="card"><div class="t">Отговорът</div><div class="h">Бойкот</div><p>Колонистите отказват да купуват английски стоки и протестират.</p></div>
+ </div>
+ <p class="q" style="text-align:center;font-size:20px;color:var(--wine)">„Няма данъци без представителство!“</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какъв е основният аргумент на колонистите – размерът на данъка или нещо друго?</span></button><div class="ans">Принципът: според британските традиции гражданите не могат да се облагат с данъци без съгласието на избраните си представители, а колонистите нямат депутати в Лондон.</div></div>
+ <figure class="big"><img src="george3.jpg" width="960" height="781" alt="Крал Джордж III прави преглед на войските – худ. Уилям Бийчи" loading="lazy"><figcaption>Крал Джордж III прави преглед на войските – худ. Уилям Бийчи</figcaption></figure>
+ <h3>Протестите ескалират</h3>
+ <p><b>1770 г. – Бостънското клане:</b> момчета хвърлят снежни топки по британските часови, тълпата ги обижда, войниците откриват огън и убиват петима души.</p>
+ <p><b>Декември 1773 г. – Бостънското чаено парти:</b> колонисти, преоблечени като индианци, проникват на британските кораби и изхвърлят <b>342 сандъка чай</b> в морето. Лондон затваря пристанището на Бостън, а колониите се обединяват в масов бойкот.</p>
+ <figure class="big"><img src="teaparty.jpg" width="1257" height="825" alt="„Унищожаването на чая в пристанището на Бостън“ – литография от Н. Къриър, 1846 г." loading="lazy"><figcaption>„Унищожаването на чая в пристанището на Бостън“ – литография от Н. Къриър, 1846 г.</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Ролева игра: вие сте млад търговец в Бостън през декември 1773 г. Ще се присъедините ли към „чаеното парти“? Дайте аргумент „за“ и „против“.</span></button><div class="ans">За: данъкът е несправедлив, нямаме представители, защитаваме свободата си. Против: това е незаконно, ще последва наказание – затваряне на пристанището и загуба на търговията.</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо участниците са преоблечени като индианци? Какво изразяват хората на кея?</span></button><div class="ans">За да не бъдат разпознати и за да покажат, че са „американци“, а не англичани; хората на кея ликуват – подкрепят протеста.</div></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>„Свобода или смърт“</b><span class="who2">Патрик Хенри, реч от 23 март 1775 г.</span></div></div><blockquote>„Късно е да се оттеглим от борбата, без да признаем своето покорство и робство! Веригите ни вече са приготвени и техният грозен звън може да се чуе в равнините на Бостън! Войната е неизбежна, затова нека тя започне!… Нима животът е толкова скъп и мирът – толкова сладък, та да се купуват на цената на веригите и робството? Бог забранява това! Не зная какво ще направят другите, но що се отнася до мен, дайте ми свобода или смърт!“</blockquote><p class="src">Реч на Патрик Хенри, 23 март 1775 г.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>С какво сравнява ораторът властта на Англия?</span></button><div class="ans">с вериги и робство</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Защо според него войната е неизбежна?</span></button><div class="ans">Англия вече „кове веригите“ – в Бостън има войски; покорството означава робство</div></div><div class="qa"><button aria-expanded="false"><span class="num">3</span><span>Как би му отговорил лоялен към краля колонист?</span></button><div class="ans">мирът и търговията с Англия са по-ценни; промените могат да се постигнат с преговори, а не с война</div></div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="voina" class="rev">
+ <h2><span class="n">V.</span>Войната за независимост (1775 – 1783)</h2>
+ <p>На <b>19 април 1775 г.</b> при Лексингтън прозвучават първите изстрели. Във Филаделфия Континенталният конгрес създава обща армия и назначава богатия плантатор от Вирджиния <b>Джордж Вашингтон</b> за главнокомандващ. Колонистите вече се борят не за по-малки данъци, а за <b>независимост и свобода</b>.</p>
+ <figure class="big"><img src="lexington.jpg" width="1200" height="675" alt="Битката при Лексингтън, 19 април 1775 г. – худ. Уилям Уолън" loading="lazy"><figcaption>Битката при Лексингтън, 19 април 1775 г. – худ. Уилям Уолън</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Кои са бойците отляво и кои – в дъното вдясно? Какво ги отличава?</span></button><div class="ans">Отляво – колонистите, фермери в обикновени дрехи; в дъното – британските войници в червени униформи, строени в редици.</div></div>
+ <h3>Слабите срещу силните</h3>
+ <div class="tw"><table>
+  <tr><th></th><th>Британската армия</th><th>Американците</th></tr>
+  <tr><td>Сила</td><td>20 000 обучени професионални войници</td><td>малобройни доброволци, предимно фермери</td></tr>
+  <tr><td>Подкрепа</td><td>около 25 000 американци се бият за краля</td><td>Франция, по-късно Испания и Нидерландия</td></tr>
+  <tr><td>Предимство</td><td>опит, оръжие, флот</td><td>бият се на своя земя, за своите домове</td></tr>
+  <tr><td>Слабост</td><td>на хиляди километри от родината</td><td>лошо обучени, недисциплинирани в началото</td></tr>
+ </table></div>
+ <div class="pair"><figure><img src="saratoga.jpg" width="1272" height="840" alt="Британските генерали се предават след Саратога (1777) – худ. Джон Тръмбъл" loading="lazy"><figcaption>Британските генерали се предават след Саратога (1777) – худ. Джон Тръмбъл</figcaption></figure><figure><img src="yorktown.jpg" width="1600" height="940" alt="Капитулацията при Йорктаун (1781) – худ. Джон Тръмбъл" loading="lazy"><figcaption>Капитулацията при Йорктаун (1781) – худ. Джон Тръмбъл</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Как художникът Тръмбъл показва победата на американците?</span></button><div class="ans">Американските генерали са в центъра, британците (в червено) идват при тях да се предадат; над лагера се вее американското знаме.</div></div>
+ <figure class="big"><img src="cartoon_1778.jpg" width="1600" height="884" alt="Английска карикатура „Състоянието на нацията“, 1778 г.: кравата – британската търговия; индианецът (рязащ рогата) – Америка; доячът – холандец; двамата мъже – Франция и Испания; спящият лъв – Великобритания" loading="lazy"><figcaption>Английска карикатура „Състоянието на нацията“, 1778 г.: кравата – британската търговия; индианецът (рязащ рогата) – Америка; доячът – холандец; двамата мъже – Франция и Испания; спящият лъв – Великобритания</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво е посланието на карикатурата? Защо е публикувана в английски вестник?</span></button><div class="ans">Британия (лъвът) „спи“, докато другите държави използват търговията ѝ с Америка; вестникът критикува собственото правителство. Във Филаделфия (на заден план) заседава американският Конгрес – колониите са почти изгубени.</div></div>
+ <h3>Личност: Джордж Вашингтон (1732 – 1799)</h3>
+ <figure class="side"><img src="washington_ny.jpg" width="900" height="600" alt="Вашингтон триумфално влиза в Ню Йорк, 1783 г." loading="lazy"><figcaption>Вашингтон триумфално влиза в Ню Йорк, 1783 г.</figcaption></figure>
+ <p>Богат земевладелец от Вирджиния. Още като млад се сблъсква с арогантността на британските офицери, а като фермер изпитва на гърба си икономическите ограничения на Англия. Въпреки многото поражения той <b>блестящо печели</b> войната. От 1789 до 1797 г. е <b>първият президент на САЩ</b>.</p>
+ <p class="q" style="font-size:19px;color:var(--wine)">„Пътят към славата в една свободна страна е открит за всички.“</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Как разбирате думите на Вашингтон?</span></button><div class="ans">В свободната страна няма благородници по рождение – всеки може да успее чрез труд и заслуги.</div></div>
+ <div class="deck" id="deck">
+  <div class="hd"><b>Войната за независимост на САЩ (1775 – 1783)</b><span id="cnt" style="font-size:15px;color:var(--soft)">1 / 10</span></div>
+  <div class="stage" id="stage"></div>
+  <div class="ctr"><button id="prev" aria-label="Предишен слайд">‹</button><div class="dots" id="dots"></div><button id="next" aria-label="Следващ слайд">›</button></div>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="deklaracia" class="rev">
+ <h2><span class="n">VI.</span>Декларацията за независимост (4 юли 1776 г.)</h2>
+ <figure class="side"><img src="ferris.jpg" width="1007" height="1600" alt="Франклин, Адамс и Джеферсън пишат Декларацията – худ. Дж. Ферис" loading="lazy"><figcaption>Франклин, Адамс и Джеферсън пишат Декларацията – худ. Дж. Ферис</figcaption></figure>
+ <p>На <b>4 юли 1776 г.</b> Вторият континентален конгрес във Филаделфия приема <b>Декларацията за независимост</b>. 13-те бивши колонии се обединяват в нова държава – <b>Съединените американски щати</b>. Този ден е националният празник на САЩ.</p>
+ <p>Автор е главно <b>Томас Джеферсън</b> (1743 – 1826) – просветител, по-късно трети президент. Той смята робството за най-голямото зло и го осъжда в проекта, но с решение на Конгреса тази част е <b>премахната</b>.</p>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Защо Конгресът премахва осъждането на робството?</span></button><div class="ans">Южните колонии живеят от труда на роби и не биха подкрепили Декларацията.</div></div>
+ <div class="doc"><div class="dh"><img src="jefferson.jpg" width="537" height="570" alt="Томас Джеферсън и Конгресът, 4 юли 1776 г."><div><span class="lbl">Документ</span><b>Декларацията за независимост на САЩ</b><span class="who2">Томас Джеферсън и Конгресът, 4 юли 1776 г.</span></div></div><blockquote>„Ние приемаме за очевидни следните истини: всички хора са създадени равни; те са дарени от Създателя с известни неотменими права; сред тези права са животът, свободата и стремежът към щастие. Правителствата се създават от хората, за да гарантират тези права, и тяхната справедлива власт произтича от съгласието на управляваните. Всеки път, когато една форма на управление стане разрушителна по отношение на тази цел, народът има правото да я смени или премахне…“</blockquote><p class="src">Декларация за независимост, 4 юли 1776 г.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Запишете ключовите думи, които изразяват исканията на колонистите.</span></button><div class="ans">всички хора са създадени равни; неотменими права – живот, свобода, стремеж към щастие; власт със съгласието на управляваните; право да сменят управлението</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Кои идеи на Просвещението откривате в текста?</span></button><div class="ans">естествените права на човека (Джон Лок), общественият договор, народният суверенитет</div></div><div class="qa"><button aria-expanded="false"><span class="num">3</span><span>„Стремежът към щастие“ за пръв път е в държавен документ. Как го разбирате?</span></button><div class="ans">всеки човек има право сам да търси своето щастие, а държавата трябва да му го позволи</div></div><div class="qa"><button aria-expanded="false"><span class="num">4</span><span>Сравнете правото на щастие с „естествените права“ на човека у просветителите.</span></button><div class="ans">Лок говори за живот, свобода и собственост; Джеферсън заменя собствеността със стремежа към щастие – по-широко и лично право</div></div></div>
+ <figure class="big"><img src="declaration.jpg" width="1280" height="841" alt="„Бащите основатели“ представят Декларацията на Конгреса – худ. Джон Тръмбъл, 1819 г." loading="lazy"><figcaption>„Бащите основатели“ представят Декларацията на Конгреса – худ. Джон Тръмбъл, 1819 г.</figcaption></figure>
+ <p>В края на <b>1781 г.</b> британците капитулират при Йорктаун, а с <b>Парижкия мирен договор (1783 г.)</b>, сключен с посредничеството на Франция, Великобритания признава независимостта на САЩ.</p>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="konstitucia" class="rev">
+ <h2><span class="n">VII.</span>Новият модел: Конституцията и Законът за правата</h2>
+ <p>След войната щатите са разединени – няма обща власт, нито обща валута, някои водят самостоятелни преговори с чужди държави. През <b>май 1787 г.</b> във Филаделфия е свикан <b>Конституционен конвент</b>. Конституцията е приета в края на <b>септември 1787 г.</b></p>
+ <figure class="big"><img src="constitution.jpg" width="1280" height="825" alt="Подписването на Конституцията на САЩ – худ. Хауърд Чандлър Кристи" loading="lazy"><figcaption>Подписването на Конституцията на САЩ – худ. Хауърд Чандлър Кристи</figcaption></figure>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Кой ръководи събранието на картината? Как го разбирате?</span></button><div class="ans">Джордж Вашингтон – стои прав на подиума, всички погледи са насочени към него.</div></div>
+ <h3>Трите власти (по идеята на Монтескьо)</h3>
+ <div class="cards">
+  <div class="card"><div class="t">Законодателна</div><div class="h">Конгресът</div><p>Сенат (по 2 сенатори от щат, 6 г.) и Камара на представителите (2 г.) – приема законите и бюджета.</p></div>
+  <div class="card"><div class="t">Изпълнителна</div><div class="h">Президентът</div><p>Избира се за 4 години; глава на държавата и главнокомандващ; право на вето – <b>президентска република</b>.</p></div>
+  <div class="card"><div class="t">Съдебна</div><div class="h">Върховният съд</div><p>Съдиите са пожизнено; тълкува законите и решава конфликтите.</p></div>
+ </div>
+ <p>Трите власти се контролират взаимно – <b>система от възпирания и баланси</b> (вето на президента, Сенатът одобрява договорите и съдиите). Държавата е <b>федерация</b>: щатите имат свои правителства, закони и полиция, но се подчиняват на федералното правителство за външната политика, отбраната и валутата. През <b>1789 г.</b> Джордж Вашингтон е избран за пръв президент.</p>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>Разделението на властите</b><span class="who2">Конституция на САЩ, 1787 г.</span></div></div><blockquote>„Член 1. Цялата законодателна власт принадлежи на Конгреса на Съединените щати, който се състои от Сенат и Камара на представителите… Камарата се състои от членове, избирани всяка втора година от народа… Сенатът се състои от по двама представители на всеки щат… за срок от шест години… Член 2. Изпълнителната власт се възлага на президента… за срок от 4 години… Той е главнокомандващ на армията и флота… със съгласието на Сената сключва договори… Член 3. Съдебната власт се възлага на Върховния съд…“</blockquote><p class="src">Конституция на САЩ, 1787 г.</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Как се избират двете камари на Конгреса?</span></button><div class="ans">Камарата – от народа на всеки 2 години; Сенатът – по двама от всеки щат за 6 години</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>С какво Сенатът ограничава президента?</span></button><div class="ans">президентът сключва договори само със съгласието на Сената</div></div><div class="qa"><button aria-expanded="false"><span class="num">3</span><span>Защо властта е разделена на три?</span></button><div class="ans">за да не попадне цялата власт в ръцете на един човек – властите се контролират взаимно</div></div></div>
+ <figure class="side"><img src="wethepeople.jpg" width="693" height="558" alt="„We the People“ – „Ние, народът“ – първите думи на Конституцията" loading="lazy"><figcaption>„We the People“ – „Ние, народът“ – първите думи на Конституцията</figcaption></figure>
+ <p><b>1791 г. – Законът за правата</b> (първите 10 поправки): свобода на вероизповеданието, словото, печата и събранията, неприкосновеност на собствеността, право да се носи оръжие, тайна на кореспонденцията, съд със съдебни заседатели.</p>
+ <p>За първи път в света е установен <b>републикански модел</b>, който съчетава разделение на властите, гаранции за правата на човека и федерализъм.</p>
+ <div class="pair"><figure><img src="flag1.jpg" width="1085" height="742" alt="Първото знаме, 1775 – 1777" loading="lazy"><figcaption>Първото знаме, 1775 – 1777</figcaption></figure><figure><img src="flag2.jpg" width="1049" height="542" alt="Знамето от 1777 г." loading="lazy"><figcaption>Знамето от 1777 г.</figcaption></figure><figure><img src="dollar.jpg" width="1356" height="1030" alt="Първият американски долар, 1779 г." loading="lazy"><figcaption>Първият американски долар, 1779 г.</figcaption></figure></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво означават 13-те ивици и 13-те звезди? Защо в ъгъла на първото знаме има британски флаг?</span></button><div class="ans">13-те колонии; в началото колонистите още се смятат за поданици на краля.</div></div>
+ <div class="qa"><button aria-expanded="false"><span class="num">?</span><span>Какво символизира недовършената пирамида с 13 стъпала на банкнотата?</span></button><div class="ans">Новата държава, която тепърва се гради от 13-те щата.</div></div>
+ <div class="doc"><div class="dh"><div><span class="lbl">Документ</span><b>„Какво е американецът?“</b><span class="who2">Писма на един американски фермер, 1782 г.</span></div></div><blockquote>„Каква привързаност би могъл да има един беден европейски емигрант към страна, в която не притежава нищо?… Новата му родина сега му дава земя, хляб и защита… Мога да ви посоча семейство, в което дядото е англичанин, женен за холандка, синът е женен за французойка, а четиримата им синове имат жени от други народи… Американецът е този, който, оставяйки зад гърба си старите навици и предразсъдъци, се подчинява на новите закони и управление… Тук индивиди от всички краища на света се претопяват в едно цяло… Американецът е нов човек, който се опира на нови принципи.“</blockquote><p class="src">Дж. Кревкьор, „Писма на един американски фермер“</p><p class="qh">Въпроси към документа:</p><div class="qa"><button aria-expanded="false"><span class="num">1</span><span>Какво представлява американската идентичност според автора?</span></button><div class="ans">смесица от много народи, които се „претопяват“ в един нов народ с нови закони и принципи</div></div><div class="qa"><button aria-expanded="false"><span class="num">2</span><span>Може ли да се твърди, че в САЩ се ражда ново общество?</span></button><div class="ans">да – без благородници по рождение, с хора от всички народи, обединени от свободата и законите</div></div></div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+
+<section id="kraj" class="rev">
+ <h2><span class="n">VIII.</span>Обобщение</h2>
+ <p>Раждането на САЩ е събитие със световноисторическо значение: идеите на Просвещението се превръщат в реалност и създават стабилен републикански модел, вдъхновяващ демокрациите по целия свят.</p>
+ <div class="tw"><table>
+  <tr><th>Година</th><th>Събитие</th></tr>
+  <tr><td>1607</td><td>Джеймстаун – първата английска колония (Вирджиния)</td></tr>
+  <tr><td>1620</td><td>„Мейфлауър“ – пилигримите в Нова Англия</td></tr>
+  <tr><td>1765</td><td>Гербовият налог – „Няма данъци без представителство!“</td></tr>
+  <tr><td>1773</td><td>Бостънското чаено парти</td></tr>
+  <tr><td>19 април 1775</td><td>Лексингтън – началото на войната</td></tr>
+  <tr><td>4 юли 1776</td><td>Декларацията за независимост</td></tr>
+  <tr><td>1777 / 1781</td><td>Победите при Саратога и Йорктаун</td></tr>
+  <tr><td>1783</td><td>Парижкият мир – Великобритания признава САЩ</td></tr>
+  <tr><td>1787 / 1789</td><td>Конституцията; Вашингтон – първият президент</td></tr>
+  <tr><td>1791</td><td>Законът за правата</td></tr>
+ </table></div>
+ <h3>Основни понятия</h3>
+ <div class="cpt"><button><b>метрополия</b><span>Натиснете за обяснение</span><em>държавата, която владее колониите („градът майка“)</em></button><button><b>плантация</b><span>Натиснете за обяснение</span><em>голямо стопанство за тютюн, памук, ориз – с труда на роби</em></button><button><b>пуритани</b><span>Натиснете за обяснение</span><em>английски протестанти, преследвани заради вярата си</em></button><button><b>бойкот</b><span>Натиснете за обяснение</span><em>отказ да се купуват стоки като знак на протест</em></button><button><b>федерализъм</b><span>Натиснете за обяснение</span><em>съюз на щати с обща централна власт, при запазване на тяхната самостоятелност</em></button><button><b>президентска република</b><span>Натиснете за обяснение</span><em>президентът е глава на държавата и на изпълнителната власт</em></button><button><b>разделение на властите</b><span>Натиснете за обяснение</span><em>законодателна, изпълнителна и съдебна власт, които се контролират взаимно</em></button><button><b>Закон за правата</b><span>Натиснете за обяснение</span><em>първите 10 поправки в Конституцията (1791) – основните свободи на гражданите</em></button></div>
+ <h3>Кой го е казал?</h3>
+ <div class="quotes">
+  <button class="qt" data-w="Патрик Хенри, 1775 г.">„Дайте ми свобода или смърт!“<span class="who"></span></button>
+  <button class="qt" data-w="Декларацията за независимост (Томас Джеферсън), 1776 г.">„Всички хора са създадени равни.“<span class="who"></span></button>
+  <button class="qt" data-w="Джордж Вашингтон">„Пътят към славата в една свободна страна е открит за всички.“<span class="who"></span></button>
+  <button class="qt" data-w="лозунгът на колонистите">„Няма данъци без представителство!“<span class="who"></span></button>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<section id="vaprosi" class="rev">
+ <h2><span class="n">IX.</span>Въпроси за проверка</h2>
+ <p style="color:var(--soft);font-style:italic">Отговорете устно, после натиснете въпроса, за да видите отговора.</p>
+ <div id="qs"></div>
+ <h3>Още материали (NotebookLM)</h3>
+ <div class="links">
+  <a href="https://notebook.google.com/notebook/0c5be266-6891-4d8e-ba07-84f979f61dda/artifact/dc40e427-9427-490f-876a-301c085f4108" target="_blank" rel="noopener">Материал 1<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/0c5be266-6891-4d8e-ba07-84f979f61dda/artifact/afedd1b7-2770-47bc-a80e-ac98e9ed1959" target="_blank" rel="noopener">Материал 2<span>Отваря се в NotebookLM</span></a>
+  <a href="https://notebook.google.com/notebook/0c5be266-6891-4d8e-ba07-84f979f61dda/artifact/147c3bc1-9a3a-416f-988c-be498519212a" target="_blank" rel="noopener">Материал 3<span>Отваря се в NotebookLM</span></a>
+ </div>
+ <a class="top" href="#top">↑ към плана</a>
+</section>
+<footer>Раждането на една нова държава · урок по История и цивилизации</footer>
+</main>
+<div id="lb"><img alt=""></div>
+
+<script>
+{
+let lock=0;
+const Q=[
+["Кога и къде е основана първата английска колония в Северна Америка?","През <i>1607 г.</i> – Джеймстаун във Вирджиния."],
+["Кои са трите основни причини за преселването в Америка?","<i>Религиозни</i> (преследвания), <i>икономически</i> (загубена земя) и <i>социални</i> (труд като слуги срещу пътуването)."],
+["С какво се различават стопанствата на Севера и Юга?","Север – <i>свободни ферми, корабостроене, търговия</i>; Юг – <i>плантации с роби</i> за тютюн, памук, ориз, индиго."],
+["Какво означава „Няма данъци без представителство“?","Колонистите не приемат данъци, гласувани от парламент, в който <i>нямат свои представители</i>."],
+["Какво е Бостънското чаено парти и какви са последиците?","През <i>декември 1773 г.</i> колонистите изхвърлят 342 сандъка чай в морето; Лондон затваря пристанището, колониите обявяват <i>бойкот</i>."],
+["Кога започва Войната за независимост и кой е главнокомандващ?","<i>19 април 1775 г.</i> при Лексингтън; главнокомандващ – <i>Джордж Вашингтон</i>."],
+["Кои са главните идеи на Декларацията за независимост?","<i>Всички хора са равни</i>; неотменими права – живот, свобода, стремеж към щастие; властта идва от <i>съгласието на управляваните</i>."],
+["Кои са предимствата на американците във войната?","Бият се <i>за своята земя</i>, висок морал, водачът Вашингтон, британците са далеч, <i>помощта на Франция</i>."],
+["Как е разделена властта според Конституцията от 1787 г.?","<i>Законодателна</i> – Конгресът; <i>изпълнителна</i> – президентът; <i>съдебна</i> – Върховният съд."],
+["Какво гарантира Законът за правата (1791 г.)?","Свобода на <i>вероизповеданието, словото, печата и събранията</i>, собствеността, справедлив съд."]
+];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="qa"><button aria-expanded="false"><span class="num">${i+1}</span><span>${q[0]}</span></button><div class="ans">${q[1]}</div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.querySelectorAll('.wl button').forEach(b=>b.addEventListener('click',()=>{const n=b.querySelector('.nm');const q=n.textContent;const o=b.classList.toggle('open');if(o){n.dataset.q=q;n.textContent=n.dataset.n}else n.textContent=n.dataset.q}));
+document.querySelectorAll('.pyr button,.cpt button').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+const HINT='Кой го е казал? Натиснете';
+document.querySelectorAll('.qt').forEach(b=>{const w=b.querySelector('.who');w.textContent=HINT;b.addEventListener('click',()=>{const o=b.classList.toggle('open');w.textContent=o?'— '+b.dataset.w:HINT})});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();lock=Date.now()+1200;scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:document.querySelector('nav').offsetHeight+12),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+const N=10,stage=document.getElementById('stage'),dots=document.getElementById('dots'),cnt=document.getElementById('cnt');let cur=0;
+stage.innerHTML=Array.from({length:N},(_,i)=>`<img src="s-${i+1}.jpg" alt="Слайд ${i+1}" loading="lazy"${i?'':' class="on"'}>`).join('');
+dots.innerHTML=Array.from({length:N},(_,i)=>`<button aria-label="Слайд ${i+1}"${i?'':' class="on"'}></button>`).join('');
+const imgs=stage.querySelectorAll('img'),db=dots.querySelectorAll('button');
+const go=i=>{cur=(i+N)%N;imgs.forEach((m,k)=>m.classList.toggle('on',k===cur));db.forEach((d,k)=>d.classList.toggle('on',k===cur));cnt.textContent=(cur+1)+' / '+N};
+document.getElementById('prev').addEventListener('click',()=>go(cur-1));
+document.getElementById('next').addEventListener('click',()=>go(cur+1));
+db.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName==='IMG'&&(t.closest('figure')||t.closest('.stage')||t.closest('.doc'))){lbi.src=t.src;lb.classList.add('on')}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight'&&!lb.classList.contains('on'))go(cur+1);if(e.key==='ArrowLeft'&&!lb.classList.contains('on'))go(cur-1)});
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+const navObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&Date.now()>lock){const n=document.getElementById('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}})}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>navObs.observe(s));
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+}
+</script>
 </body>
 </html>
